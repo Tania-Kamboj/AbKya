@@ -1,0 +1,50 @@
+aliases:
+  - ca
+  - chartered accountant
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects:
+  - Accounting
+  - Business laws
+  - Quantitative aptitude
+  - Business economics
+interests:
+  - accounts
+  - finance
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: ca-foundation
+name: CA Foundation
+shortName: CA Foundation
+fullName: Chartered Accountancy Foundation Examination
+summary: The first exam on the route to becoming a Chartered Accountant.
+conductingBody: Institute of Chartered Accountants of India (ICAI)
+officialWebsite: https://www.icai.org
+scope: professional
+levels:
+  - after-12th
+frequency: More than once a year
+usualMonths: See the ICAI exam calendar.
+mode: Pen and paper
+eligibility: Register with ICAI after Class 10; write the exam after appearing in Class 12, as per ICAI rules.
+bestIf:
+  - "You want to pursue chartered accountancy (CA)"
+prepStrategy:
+  - Start with ICAI's own study material.
+  - Practise full papers by writing, not just reading.
+status: draft
+sources:
+  - label: CA Foundation official website
+    url: https://www.icai.org
+    type: official
+lastVerified: null
+verifiedBy: null

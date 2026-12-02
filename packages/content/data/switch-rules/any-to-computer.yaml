@@ -1,0 +1,18 @@
+slug: any-to-computer
+from:
+  - commerce
+  - arts
+  - pcb
+to: computer-applications
+toLabel: Computer Applications (BCA)
+verdict: extra-step
+explanation: Many universities accept any stream, while others require Mathematics or a computer subject.
+steps:
+  - Check each university's eligibility before applying.
+status: draft
+sources:
+  - label: University Grants Commission
+    url: https://www.ugc.gov.in
+    type: regulator
+lastVerified: null
+verifiedBy: null

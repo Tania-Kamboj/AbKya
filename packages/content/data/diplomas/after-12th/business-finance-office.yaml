@@ -1,0 +1,690 @@
+# Diplomas after-12th: Business, Finance & Office
+# One list. Each course starts with "- slug:".
+
+- slug: dip-accounting-tally
+  name: Diploma in Financial Accounting with Tally
+  shortName: Accounting & Tally
+  summary: A diploma in bookkeeping and GST software. Leads to work such as accounts assistant and billing executive.
+  aliases: []
+  interests:
+    - accounts
+  bestIf:
+    - You are interested in accounts
+    - You want to work as accounts assistant or billing executive
+  notForYouIf: []
+  coreSubjects:
+    - Bookkeeping
+    - Tally
+    - GST basics
+    - Payroll
+  careers:
+    - title: Accounts assistant
+    - title: Billing executive
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-banking-finance
+  name: Diploma in Banking and Finance
+  shortName: Banking & Finance
+  summary: A diploma in bank work and financial services. Leads to work such as banking associate and cash
+    officer trainee.
+  aliases: []
+  interests:
+    - banking
+  bestIf:
+    - You are interested in banking
+    - You want to work as banking associate or cash officer trainee
+  notForYouIf: []
+  coreSubjects:
+    - Banking
+    - Loans
+    - Digital payments
+    - Customer service
+  careers:
+    - title: Banking associate
+    - title: Cash officer trainee
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-business-admin
+  name: Diploma in Business Administration
+  shortName: Business Administration
+  summary: A diploma in how an office and business are run. Leads to work such as office executive and sales
+    associate.
+  aliases: []
+  interests:
+    - business
+  bestIf:
+    - You are interested in business
+    - You want to work as office executive or sales associate
+  notForYouIf: []
+  coreSubjects:
+    - Management
+    - Accounts
+    - Marketing
+    - Communication
+  careers:
+    - title: Office executive
+    - title: Sales associate
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-digital-marketing
+  name: Diploma in Digital Marketing
+  shortName: Digital Marketing
+  summary: A diploma in search, social media and online ads. Leads to work such as digital marketing executive
+    and social media manager.
+  aliases: []
+  interests:
+    - internet
+    - marketing
+  bestIf:
+    - You are interested in internet and marketing
+    - You want to work as digital marketing executive or social media manager
+  notForYouIf: []
+  coreSubjects:
+    - SEO
+    - Social media
+    - Analytics
+    - Content
+  careers:
+    - title: Digital marketing executive
+    - title: Social media manager
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-ecommerce
+  name: Diploma in E-Commerce
+  shortName: E-Commerce
+  summary: A diploma in selling online. Leads to work such as E-commerce executive and online seller.
+  aliases: []
+  interests:
+    - online business
+  bestIf:
+    - You are interested in online business
+    - You want to work as E-commerce executive or online seller
+  notForYouIf: []
+  coreSubjects:
+    - Online marketplaces
+    - Payments
+    - Logistics
+    - Marketing
+  careers:
+    - title: E-commerce executive
+    - title: Online seller
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-hospital-admin
+  name: Diploma in Hospital Administration
+  shortName: Hospital Administration
+  summary: A diploma in front desk and records in hospitals. Leads to work such as hospital executive and
+    records assistant.
+  aliases: []
+  interests:
+    - hospitals
+    - management
+  bestIf:
+    - You are interested in hospitals and management
+    - You want to work as hospital executive or records assistant
+  notForYouIf: []
+  coreSubjects:
+    - Hospital operations
+    - Records
+    - Billing
+    - Communication
+  careers:
+    - title: Hospital executive
+    - title: Records assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-hr
+  name: Diploma in Human Resource Management
+  shortName: Human Resource
+  summary: A diploma in hiring and employee records. Leads to work such as HR assistant and recruiter.
+  aliases: []
+  interests:
+    - people
+  bestIf:
+    - You are interested in people
+    - You want to work as HR assistant or recruiter
+  notForYouIf: []
+  coreSubjects:
+    - Recruitment
+    - Payroll
+    - Labour law
+    - Training
+  careers:
+    - title: HR assistant
+    - title: Recruiter
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-import-export
+  name: Diploma in Export Import Management
+  shortName: Import Export
+  summary: A diploma in trade paperwork and procedures. Leads to work such as export executive and documentation
+    officer.
+  aliases: []
+  interests:
+    - trade
+  bestIf:
+    - You are interested in trade
+    - You want to work as export executive or documentation officer
+  notForYouIf: []
+  coreSubjects:
+    - Trade documents
+    - Customs
+    - Shipping
+    - Finance
+  careers:
+    - title: Export executive
+    - title: Documentation officer
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-insurance
+  name: Diploma in Insurance
+  shortName: Insurance
+  summary: A diploma in insurance products and claims. Leads to work such as insurance executive and adviser.
+  aliases: []
+  interests:
+    - insurance
+    - finance
+  bestIf:
+    - You are interested in insurance and finance
+    - You want to work as insurance executive or adviser
+  notForYouIf: []
+  coreSubjects:
+    - Insurance principles
+    - Products
+    - Claims
+    - Regulation
+  careers:
+    - title: Insurance executive
+    - title: Adviser
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-logistics
+  name: Diploma in Logistics and Supply Chain
+  shortName: Logistics
+  summary: A diploma in warehouses and delivery. Leads to work such as logistics assistant and warehouse supervisor.
+  aliases: []
+  interests:
+    - operations
+  bestIf:
+    - You are interested in operations
+    - You want to work as logistics assistant or warehouse supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Warehousing
+    - Transport
+    - Inventory
+    - Documentation
+  careers:
+    - title: Logistics assistant
+    - title: Warehouse supervisor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-marketing
+  name: Diploma in Marketing and Sales
+  shortName: Marketing
+  summary: A diploma in selling products and services. Leads to work such as sales executive and marketing assistant.
+  aliases: []
+  interests:
+    - sales
+    - people
+  bestIf:
+    - You are interested in sales and people
+    - You want to work as sales executive or marketing assistant
+  notForYouIf: []
+  coreSubjects:
+    - Sales
+    - Consumer behaviour
+    - Branding
+    - Negotiation
+  careers:
+    - title: Sales executive
+    - title: Marketing assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-office-management
+  name: Diploma in Office Management and Secretarial Practice
+  shortName: Office Management
+  summary: A diploma in office and secretarial work. Leads to work such as office assistant and stenographer trainee.
+  aliases: []
+  interests:
+    - office
+    - typing
+  bestIf:
+    - You are interested in office and typing
+    - You want to work as office assistant or stenographer trainee
+  notForYouIf: []
+  coreSubjects:
+    - Typing
+    - Shorthand
+    - Office software
+    - Communication
+  careers:
+    - title: Office assistant
+    - title: Stenographer trainee
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-retail
+  name: Diploma in Retail Management
+  shortName: Retail Management
+  summary: A diploma in store operations. Leads to work such as store executive and floor supervisor.
+  aliases: []
+  interests:
+    - retail
+  bestIf:
+    - You are interested in retail
+    - You want to work as store executive or floor supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Merchandising
+    - Billing
+    - Inventory
+    - Service
+  careers:
+    - title: Store executive
+    - title: Floor supervisor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-stock-market
+  name: Diploma in Financial Markets
+  shortName: Stock Market
+  summary: A diploma in shares, mutual funds and market rules. Leads to work such as market operations assistant
+    and research trainee.
+  aliases: []
+  interests:
+    - markets
+    - finance
+  bestIf:
+    - You are interested in markets and finance
+    - You want to work as market operations assistant or research trainee
+  notForYouIf: []
+  coreSubjects:
+    - Markets
+    - Investment basics
+    - Regulations
+    - Analysis
+  careers:
+    - title: Market operations assistant
+    - title: Research trainee
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-taxation
+  name: Diploma in Taxation
+  shortName: Taxation
+  summary: A diploma in income tax and GST filing. Leads to work such as tax assistant and accounts executive.
+  aliases: []
+  interests:
+    - tax
+    - accounts
+  bestIf:
+    - You are interested in tax and accounts
+    - You want to work as tax assistant or accounts executive
+  notForYouIf: []
+  coreSubjects:
+    - Income tax
+    - GST
+    - Returns
+    - Software
+  careers:
+    - title: Tax assistant
+    - title: Accounts executive
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Business, Finance & Office
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

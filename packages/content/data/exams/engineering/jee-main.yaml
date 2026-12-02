@@ -1,0 +1,61 @@
+aliases:
+  - jee
+  - engineering entrance
+  - nit
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcmb
+subjects:
+  - Physics
+  - Chemistry
+  - Mathematics
+interests:
+  - engineering
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: jee-main
+name: JEE Main
+shortName: JEE Main
+fullName: Joint Entrance Examination (Main)
+summary: National entrance exam for B.Tech at NITs, IIITs and many colleges, and the step before JEE
+  Advanced.
+conductingBody: National Testing Agency (NTA)
+officialWebsite: https://jeemain.nta.nic.in
+scope: national
+levels:
+  - after-12th
+frequency: Usually two sessions a year
+usualMonths: Sessions usually in January and April. Check the official site for this year's dates.
+mode: Computer-based
+eligibility: Class 12 passed or appearing with the subjects in the information bulletin. Admission
+  to NITs and similar institutes has extra marks criteria.
+pattern:
+  duration: 3 hours (B.E./B.Tech paper)
+  sections:
+    - subject: Mathematics
+      questions: "25"
+      marks: "100"
+    - subject: Physics
+      questions: "25"
+      marks: "100"
+    - subject: Chemistry
+      questions: "25"
+      marks: "100"
+  marking: +4 for a correct answer, -1 for a wrong answer
+bestIf:
+  - "You want to pursue engineering (B.Tech / B.E.) at NITs, IIITs and other colleges"
+prepStrategy:
+  - Finish NCERT concepts for Class 11 and 12 first.
+  - Solve previous years' official papers with a timer.
+  - Take free mock tests on NTA's practice platform and review every mistake.
+status: draft
+sources:
+  - label: JEE Main official website
+    url: https://jeemain.nta.nic.in
+    type: official
+lastVerified: null
+verifiedBy: null

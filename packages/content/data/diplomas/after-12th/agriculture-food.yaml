@@ -1,0 +1,317 @@
+# Diplomas after-12th: Agriculture & Food
+# One list. Each course starts with "- slug:".
+
+- slug: dip-agriculture
+  name: Diploma in Agriculture
+  shortName: Agriculture
+  summary: A diploma in crop farming and farm management. Leads to work such as agriculture assistant and farm
+    manager.
+  aliases: []
+  interests:
+    - farming
+  bestIf:
+    - You are interested in farming
+    - You want to work as agriculture assistant or farm manager
+  notForYouIf: []
+  coreSubjects:
+    - Crops
+    - Soil
+    - Irrigation
+    - Fieldwork
+  careers:
+    - title: Agriculture assistant
+    - title: Farm manager
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry:
+    - degree: bsc-agriculture
+      joinYear: 2nd year
+      yearsLeft: As set by the university
+      requirements:
+        - Pass a diploma recognised by the state agricultural university
+        - Minimum marks set by the university
+      admission: State agricultural university admission, where seats for diploma holders exist.
+
+- slug: dip-dairy
+  name: Diploma in Dairy Technology
+  shortName: Dairy Technology
+  summary: A diploma in milk processing. Leads to work such as dairy plant technician and quality assistant.
+  aliases: []
+  interests:
+    - dairy
+    - food
+  bestIf:
+    - You are interested in dairy and food
+    - You want to work as dairy plant technician or quality assistant
+  notForYouIf: []
+  coreSubjects:
+    - Milk chemistry
+    - Processing
+    - Hygiene
+    - Plant work
+  careers:
+    - title: Dairy plant technician
+    - title: Quality assistant
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry: []
+
+- slug: dip-fisheries
+  name: Diploma in Fisheries
+  shortName: Fisheries
+  summary: A diploma in fish farming. Leads to work such as fish farm supervisor and hatchery assistant.
+  aliases: []
+  interests:
+    - fish
+    - water
+  bestIf:
+    - You are interested in fish and water
+    - You want to work as fish farm supervisor or hatchery assistant
+  notForYouIf: []
+  coreSubjects:
+    - Aquaculture
+    - Feed
+    - Disease
+    - Fieldwork
+  careers:
+    - title: Fish farm supervisor
+    - title: Hatchery assistant
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 1 to 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry: []
+
+- slug: dip-food-processing
+  name: Diploma in Food Processing
+  shortName: Food Processing
+  summary: A diploma in preserving and packing food. Leads to work such as food process operator and entrepreneur.
+  aliases: []
+  interests:
+    - food
+  bestIf:
+    - You are interested in food
+    - You want to work as food process operator or entrepreneur
+  notForYouIf: []
+  coreSubjects:
+    - Processing
+    - Safety
+    - Packaging
+    - Plant work
+  careers:
+    - title: Food process operator
+    - title: Entrepreneur
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 1 to 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry: []
+
+- slug: dip-horticulture
+  name: Diploma in Horticulture
+  shortName: Horticulture
+  summary: A diploma in fruit, vegetable and flower growing. Leads to work such as horticulture assistant and
+    nursery owner.
+  aliases: []
+  interests:
+    - plants
+  bestIf:
+    - You are interested in plants
+    - You want to work as horticulture assistant or nursery owner
+  notForYouIf: []
+  coreSubjects:
+    - Nursery
+    - Fruit crops
+    - Vegetables
+    - Protection
+  careers:
+    - title: Horticulture assistant
+    - title: Nursery owner
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry: []
+
+- slug: dip-organic-farming
+  name: Diploma in Organic Farming
+  shortName: Organic Farming
+  summary: A diploma in farming without synthetic chemicals. Leads to work such as organic farm manager and
+    field officer.
+  aliases: []
+  interests:
+    - farming
+    - nature
+  bestIf:
+    - You are interested in farming and nature
+    - You want to work as organic farm manager or field officer
+  notForYouIf: []
+  coreSubjects:
+    - Soil health
+    - Composting
+    - Certification
+    - Marketing
+  careers:
+    - title: Organic farm manager
+    - title: Field officer
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 1 to 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry: []
+
+- slug: dip-poultry
+  name: Diploma in Poultry Management
+  shortName: Poultry Farming
+  summary: A diploma in poultry farm management. Leads to work such as poultry farm manager and supervisor.
+  aliases: []
+  interests:
+    - birds
+    - farming
+  bestIf:
+    - You are interested in birds and farming
+    - You want to work as poultry farm manager or supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Poultry breeds
+    - Feed
+    - Health
+    - Business
+  careers:
+    - title: Poultry farm manager
+    - title: Supervisor
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Agriculture & Food
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 1 to 2 years
+  eligibility: Class 12 science or agriculture subjects. Rules vary by state university.
+  admissionRoute: State agricultural university or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Agriculture and horticulture assistant recruitment
+  lateralEntry: []

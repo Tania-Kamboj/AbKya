@@ -1,0 +1,585 @@
+# Degrees: design
+# One list. Each course starts with "- slug:".
+
+- slug: bdes
+  name: Bachelor of Design
+  shortName: B.Des
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  summary: A degree in product, fashion, communication or digital design.
+  aliases:
+    - design
+    - fashion
+    - drawing
+    - ui ux
+  notForYouIf: []
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance: []
+  governmentExamsAfter:
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+  interests:
+    - drawing
+    - design
+    - fashion
+  bestIf:
+    - You sketch, make things and notice details
+  eligibility: Class 12 pass. Accepted streams depend on the institute (UCEED has its own subject rules).
+  coreSubjects:
+    - Design fundamentals
+    - Drawing and visualisation
+    - Materials
+    - Design projects
+  careers:
+    - title: Product designer
+      description: Designs objects people use.
+    - title: Fashion designer
+      description: Designs clothing and accessories.
+    - title: UI/UX designer
+      description: Designs apps and websites.
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+
+- slug: bdes-accessory
+  name: B.Des in Accessory Design
+  shortName: B.Des Accessory Design
+  summary: A degree in bags, footwear and jewellery design. Leads to work such as accessory designer and
+    footwear designer.
+  aliases: []
+  interests:
+    - craft
+    - fashion
+  bestIf:
+    - You are interested in craft and fashion
+    - You want to work as accessory designer or footwear designer
+  notForYouIf: []
+  coreSubjects:
+    - Materials
+    - Product drawing
+    - Prototyping
+    - Trends
+  careers:
+    - title: Accessory designer
+    - title: Footwear designer
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-communication
+  name: B.Des in Communication Design
+  shortName: B.Des Communication Design
+  summary: A degree in posters, brands and visual storytelling. Leads to work such as graphic designer and brand
+    designer.
+  aliases: []
+  interests:
+    - drawing
+    - storytelling
+  bestIf:
+    - You are interested in drawing and storytelling
+    - You want to work as graphic designer or brand designer
+  notForYouIf: []
+  coreSubjects:
+    - Typography
+    - Illustration
+    - Branding
+    - Film basics
+  careers:
+    - title: Graphic designer
+    - title: Brand designer
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-fashion
+  name: B.Des in Fashion Design
+  shortName: B.Des Fashion
+  summary: A degree in designing clothes and collections. Leads to work such as fashion designer and stylist.
+  aliases: []
+  interests:
+    - fashion
+    - drawing
+  bestIf:
+    - You are interested in fashion and drawing
+    - You want to work as fashion designer or stylist
+  notForYouIf: []
+  coreSubjects:
+    - Illustration
+    - Pattern making
+    - Garment construction
+    - Textiles
+  careers:
+    - title: Fashion designer
+    - title: Stylist
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-fashion-communication
+  name: B.Des in Fashion Communication
+  shortName: B.Des Fashion Communication
+  summary: A degree in visuals, styling and promotion for fashion. Leads to work such as visual merchandiser and
+    fashion stylist.
+  aliases: []
+  interests:
+    - fashion
+    - media
+  bestIf:
+    - You are interested in fashion and media
+    - You want to work as visual merchandiser or fashion stylist
+  notForYouIf: []
+  coreSubjects:
+    - Styling
+    - Photography
+    - Graphic design
+    - Visual merchandising
+  careers:
+    - title: Visual merchandiser
+    - title: Fashion stylist
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-game
+  name: B.Des in Game Design
+  shortName: B.Des Game Design
+  summary: A degree in creating video game worlds and rules. Leads to work such as game designer and level designer.
+  aliases: []
+  interests:
+    - games
+    - art
+  bestIf:
+    - You are interested in games and art
+    - You want to work as game designer or level designer
+  notForYouIf: []
+  coreSubjects:
+    - Game mechanics
+    - 2D and 3D art
+    - Scripting
+    - Story
+  careers:
+    - title: Game designer
+    - title: Level designer
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-industrial
+  name: B.Des in Industrial Design
+  shortName: B.Des Industrial Design
+  summary: A degree in designing products made in factories. Leads to work such as industrial designer and CAD
+    specialist.
+  aliases: []
+  interests:
+    - machines
+    - design
+  bestIf:
+    - You are interested in machines and design
+    - You want to work as industrial designer or CAD specialist
+  notForYouIf: []
+  coreSubjects:
+    - Engineering drawing
+    - Materials
+    - CAD
+    - Prototyping
+  careers:
+    - title: Industrial designer
+    - title: CAD specialist
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-interior
+  name: B.Des in Interior Design
+  shortName: B.Des Interior Design
+  summary: A degree in planning indoor spaces. Leads to work such as interior designer and site coordinator.
+  aliases: []
+  interests:
+    - spaces
+    - design
+  bestIf:
+    - You are interested in spaces and design
+    - You want to work as interior designer or site coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Space planning
+    - Materials
+    - Lighting
+    - Drawing software
+  careers:
+    - title: Interior designer
+    - title: Site coordinator
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-product
+  name: B.Des in Product Design
+  shortName: B.Des Product Design
+  summary: A degree in designing everyday objects. Leads to work such as product designer and design researcher.
+  aliases: []
+  interests:
+    - making
+    - drawing
+  bestIf:
+    - You are interested in making and drawing
+    - You want to work as product designer or design researcher
+  notForYouIf: []
+  coreSubjects:
+    - Sketching
+    - Materials
+    - Ergonomics
+    - Model making
+  careers:
+    - title: Product designer
+    - title: Design researcher
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-textile
+  name: B.Des in Textile Design
+  shortName: B.Des Textile Design
+  summary: A degree in prints, weaves and fabric design. Leads to work such as textile designer and print designer.
+  aliases: []
+  interests:
+    - fabric
+    - colour
+  bestIf:
+    - You are interested in fabric and colour
+    - You want to work as textile designer or print designer
+  notForYouIf: []
+  coreSubjects:
+    - Weaving
+    - Printing
+    - Colour
+    - Textile history
+  careers:
+    - title: Textile designer
+    - title: Print designer
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des
+
+- slug: bdes-ux
+  name: B.Des in Interaction and UI/UX Design
+  shortName: B.Des UI/UX
+  summary: A degree in designing apps and websites that are easy to use. Leads to work such as UX designer and
+    UI designer.
+  aliases: []
+  interests:
+    - apps
+    - people
+  bestIf:
+    - You are interested in apps and people
+    - You want to work as UX designer or UI designer
+  notForYouIf: []
+  coreSubjects:
+    - User research
+    - Wireframing
+    - Prototyping
+    - Visual design
+  careers:
+    - title: UX designer
+    - title: UI designer
+  status: draft
+  sources:
+    - label: National Institute of Design
+      url: https://www.nid.edu
+      type: official
+    - label: National Institute of Fashion Technology
+      url: https://www.nift.ac.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: design
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass. Accepted streams depend on the institute and its entrance exam.
+  entranceExams:
+    - nid-dat
+    - nift
+    - uceed
+  otherEntrance:
+    - Institute design tests
+  governmentExamsAfter:
+    - Design posts in government craft and handloom bodies
+    - Graduate-level government exams
+  higherStudies:
+    - M.Des

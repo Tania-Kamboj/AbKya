@@ -1,0 +1,157 @@
+slug: college
+title: Arts, Science and Commerce Colleges
+year: 2025
+note: This is an overall degree-college ranking, not a course ranking. Check that the college offers your
+  course. Some are women's colleges. Private here includes privately managed colleges that receive government
+  aid.
+sources:
+  - label: NIRF 2025 Arts, Science and Commerce Colleges ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/college
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: college-hindu-college-delhi
+    name: Hindu College
+    city: Delhi
+    state: Delhi
+    rank: 1
+    ownership: government
+    admission: CUET-UG
+  - slug: college-miranda-house-women-delhi
+    name: Miranda House (women)
+    city: Delhi
+    state: Delhi
+    rank: 2
+    ownership: government
+    admission: CUET-UG
+  - slug: college-hans-raj-college-delhi
+    name: Hans Raj College
+    city: Delhi
+    state: Delhi
+    rank: 3
+    ownership: government
+    admission: CUET-UG
+  - slug: college-kirori-mal-college-delhi
+    name: Kirori Mal College
+    city: Delhi
+    state: Delhi
+    rank: 4
+    ownership: government
+    admission: CUET-UG
+  - slug: college-atma-ram-sanatan-dharma-college-new-delhi
+    name: Atma Ram Sanatan Dharma College
+    city: New Delhi
+    state: Delhi
+    rank: 7
+    ownership: government
+    admission: CUET-UG
+  - slug: college-sri-venkateswara-college-delhi
+    name: Sri Venkateswara College
+    city: Delhi
+    state: Delhi
+    rank: 11
+    ownership: government
+    admission: CUET-UG
+  - slug: college-deshbandhu-college-new-delhi
+    name: Deshbandhu College
+    city: New Delhi
+    state: Delhi
+    rank: 13
+    ownership: government
+    admission: CUET-UG
+  - slug: college-presidency-college-chennai
+    name: Presidency College
+    city: Chennai
+    state: Tamil Nadu
+    rank: 15
+    ownership: government
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-lady-shri-ram-college-for-women-new-delhi
+    name: Lady Shri Ram College for Women
+    city: New Delhi
+    state: Delhi
+    rank: 17
+    ownership: government
+    admission: CUET-UG
+  - slug: college-shri-ram-college-of-commerce-delhi
+    name: Shri Ram College of Commerce
+    city: Delhi
+    state: Delhi
+    rank: 18
+    ownership: government
+    admission: CUET-UG
+  - slug: college-ramakrishna-mission-vivekananda-centenary-college-kolkata
+    name: Ramakrishna Mission Vivekananda Centenary College
+    city: Kolkata
+    state: West Bengal
+    rank: 6
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-st-xavier-s-college-kolkata
+    name: St. Xavier's College
+    city: Kolkata
+    state: West Bengal
+    rank: 8
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-psgr-krishnammal-college-for-women-coimbatore
+    name: PSGR Krishnammal College for Women
+    city: Coimbatore
+    state: Tamil Nadu
+    rank: 9
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-psg-college-of-arts-and-science-coimbatore
+    name: PSG College of Arts and Science
+    city: Coimbatore
+    state: Tamil Nadu
+    rank: 10
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-rajagiri-college-of-social-sciences-ernakulam
+    name: Rajagiri College of Social Sciences
+    city: Ernakulam
+    state: Kerala
+    rank: 12
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-loyola-college-chennai
+    name: Loyola College
+    city: Chennai
+    state: Tamil Nadu
+    rank: 14
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-madras-christian-college-chennai
+    name: Madras Christian College
+    city: Chennai
+    state: Tamil Nadu
+    rank: 16
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-ramakrishna-mission-vidyamandira-howrah
+    name: Ramakrishna Mission Vidyamandira
+    city: Howrah
+    state: West Bengal
+    rank: 19
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-thiagarajar-college-madurai
+    name: Thiagarajar College
+    city: Madurai
+    state: Tamil Nadu
+    rank: 20
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.
+  - slug: college-v-o-chidambaram-college-thoothukudi
+    name: V. O. Chidambaram College
+    city: Thoothukudi
+    state: Tamil Nadu
+    rank: 22
+    ownership: private
+    admission: Merit or the college's own process. Check the current admission notice.

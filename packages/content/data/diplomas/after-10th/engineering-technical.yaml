@@ -1,0 +1,273 @@
+# Diplomas after-10th: Engineering & Technical
+# One list. Each course starts with "- slug:".
+
+- aliases:
+    - iti
+    - wireman
+  notForYouIf: []
+  eligibleStreams: []
+  entranceExams: []
+  governmentExamsAfter:
+    - Railway technician and apprentice recruitment
+    - State electricity board posts
+  interests:
+    - electricity
+    - repair
+  slug: iti-electrician
+  name: "ITI Trade: Electrician"
+  shortName: ITI Electrician
+  level: after-10th
+  duration: 2 years
+  summary: A hands-on ITI trade course on wiring, motors and electrical repair.
+  bestIf:
+    - You like practical work and want to earn sooner
+  eligibility: Class 10 pass with Science and Mathematics for this trade.
+  admissionRoute: State ITI admission portal, usually merit-based.
+  coreSubjects:
+    - Electrical safety
+    - Wiring
+    - Motors and transformers
+    - Workshop calculation
+  careers:
+    - title: Electrician
+      description: Works in buildings and industry; a licence may be needed.
+    - title: Apprentice
+      description: Paid training with companies.
+  sources:
+    - label: Directorate General of Training (ITI)
+      url: https://dgt.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Engineering & Technical
+  lateralEntry: []
+
+- aliases:
+    - polytechnic
+  notForYouIf: []
+  eligibleStreams: []
+  entranceExams:
+    - polytechnic-entrance
+  governmentExamsAfter:
+    - SSC Junior Engineer (for eligible branches)
+    - Railway and state technical recruitment
+  interests:
+    - construction
+    - buildings
+  slug: polytechnic-civil
+  name: Polytechnic Diploma in Civil Engineering
+  shortName: Diploma Civil
+  level: after-10th
+  duration: 3 years
+  summary: A 3-year technical diploma after Class 10. Leads to technician jobs or 2nd-year B.Tech through
+    lateral entry.
+  bestIf:
+    - You like practical technical work
+    - You want to start technical study right after Class 10
+  eligibility: Class 10 pass with Mathematics and Science. Minimum marks and age rules differ by state.
+  admissionRoute: State polytechnic entrance exam or merit-based counselling, depending on your state.
+  coreSubjects:
+    - Surveying
+    - Building materials
+    - Estimation
+    - Construction
+  careers:
+    - title: Junior engineer
+      description: Through government recruitment for diploma holders.
+    - title: Technician or supervisor
+      description: Works in industry.
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Engineering & Technical
+  lateralEntry:
+    - degree: btech-civil
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: &a1
+        - Pass the 3-year diploma in the same or a related branch
+        - Minimum marks as per AICTE and your state (commonly 45%, with relaxation for reserved categories)
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+    - degree: btech-environmental
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: *a1
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+
+- aliases:
+    - polytechnic
+  notForYouIf: []
+  eligibleStreams: []
+  entranceExams:
+    - polytechnic-entrance
+  governmentExamsAfter:
+    - SSC Junior Engineer (for eligible branches)
+    - Railway and state technical recruitment
+  interests:
+    - computers
+    - coding
+  slug: polytechnic-computer
+  name: Polytechnic Diploma in Computer Engineering
+  shortName: Diploma Computer
+  level: after-10th
+  duration: 3 years
+  summary: A 3-year technical diploma after Class 10. Leads to technician jobs or 2nd-year B.Tech through
+    lateral entry.
+  bestIf:
+    - You like practical technical work
+    - You want to start technical study right after Class 10
+  eligibility: Class 10 pass with Mathematics and Science. Minimum marks and age rules differ by state.
+  admissionRoute: State polytechnic entrance exam or merit-based counselling, depending on your state.
+  coreSubjects:
+    - Programming
+    - Computer hardware
+    - Networks
+    - Databases
+  careers:
+    - title: Junior engineer
+      description: Through government recruitment for diploma holders.
+    - title: Technician or supervisor
+      description: Works in industry.
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Engineering & Technical
+  lateralEntry:
+    - degree: btech-cse
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: &a1
+        - Pass the 3-year diploma in the same or a related branch
+        - Minimum marks as per AICTE and your state (commonly 45%, with relaxation for reserved categories)
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+    - degree: btech-it
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: *a1
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+
+- aliases:
+    - polytechnic
+  notForYouIf: []
+  eligibleStreams: []
+  entranceExams:
+    - polytechnic-entrance
+  governmentExamsAfter:
+    - SSC Junior Engineer (for eligible branches)
+    - Railway and state technical recruitment
+  interests:
+    - electronics
+    - circuits
+  slug: polytechnic-electronics
+  name: Polytechnic Diploma in Electronics Engineering
+  shortName: Diploma Electronics
+  level: after-10th
+  duration: 3 years
+  summary: A 3-year technical diploma after Class 10. Leads to technician jobs or 2nd-year B.Tech through
+    lateral entry.
+  bestIf:
+    - You like practical technical work
+    - You want to start technical study right after Class 10
+  eligibility: Class 10 pass with Mathematics and Science. Minimum marks and age rules differ by state.
+  admissionRoute: State polytechnic entrance exam or merit-based counselling, depending on your state.
+  coreSubjects:
+    - Basic electronics
+    - Digital circuits
+    - Communication
+    - Microcontrollers
+  careers:
+    - title: Junior engineer
+      description: Through government recruitment for diploma holders.
+    - title: Technician or supervisor
+      description: Works in industry.
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Engineering & Technical
+  lateralEntry:
+    - degree: btech-ece
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: &a1
+        - Pass the 3-year diploma in the same or a related branch
+        - Minimum marks as per AICTE and your state (commonly 45%, with relaxation for reserved categories)
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+    - degree: btech-instrumentation
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: *a1
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+
+- aliases:
+    - polytechnic
+  notForYouIf: []
+  eligibleStreams: []
+  entranceExams:
+    - polytechnic-entrance
+  governmentExamsAfter:
+    - SSC Junior Engineer (for eligible branches)
+    - Railway and state technical recruitment
+  interests:
+    - machines
+    - automobile
+  slug: polytechnic-mechanical
+  name: Polytechnic Diploma in Mechanical Engineering
+  shortName: Diploma Mechanical
+  level: after-10th
+  duration: 3 years
+  summary: A 3-year technical diploma after Class 10. Leads to technician jobs or 2nd-year B.Tech through
+    lateral entry.
+  bestIf:
+    - You like practical technical work
+    - You want to start technical study right after Class 10
+  eligibility: Class 10 pass with Mathematics and Science. Minimum marks and age rules differ by state.
+  admissionRoute: State polytechnic entrance exam or merit-based counselling, depending on your state.
+  coreSubjects:
+    - Engineering drawing
+    - Workshop practice
+    - Thermal engineering
+    - Machine elements
+  careers:
+    - title: Junior engineer
+      description: Through government recruitment for diploma holders.
+    - title: Technician or supervisor
+      description: Works in industry.
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Engineering & Technical
+  lateralEntry:
+    - degree: btech-mechanical
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: &a1
+        - Pass the 3-year diploma in the same or a related branch
+        - Minimum marks as per AICTE and your state (commonly 45%, with relaxation for reserved categories)
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+    - degree: btech-automobile
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: *a1
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+    - degree: btech-production
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements: *a1
+      admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.

@@ -1,0 +1,394 @@
+# Degrees: media
+# One list. Each course starts with "- slug:".
+
+- slug: ba-advertising-pr
+  name: B.A. in Advertising and Public Relations
+  shortName: BA Advertising & PR
+  summary: A degree in campaigns and public image. Leads to work such as public relations executive and ad copywriter.
+  aliases: []
+  interests:
+    - ads
+    - communication
+  bestIf:
+    - You are interested in ads and communication
+    - You want to work as public relations executive or ad copywriter
+  notForYouIf: []
+  coreSubjects:
+    - Copywriting
+    - Campaign planning
+    - Public relations
+    - Media buying
+  careers:
+    - title: Public relations executive
+    - title: Ad copywriter
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA
+
+- slug: ba-film-making
+  name: B.A. / B.Sc in Film Making
+  shortName: BA Film Making
+  summary: A degree in direction, camera and editing. Leads to work such as assistant director and video editor.
+  aliases: []
+  interests:
+    - films
+    - storytelling
+  bestIf:
+    - You are interested in films and storytelling
+    - You want to work as assistant director or video editor
+  notForYouIf: []
+  coreSubjects:
+    - Direction
+    - Cinematography
+    - Editing
+    - Screenwriting
+  careers:
+    - title: Assistant director
+    - title: Video editor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA
+
+- slug: ba-photography
+  name: B.A. in Photography
+  shortName: BA Photography
+  summary: A degree in photography as a profession. Leads to work such as photographer and photo editor.
+  aliases: []
+  interests:
+    - photography
+    - art
+  bestIf:
+    - You are interested in photography and art
+    - You want to work as photographer or photo editor
+  notForYouIf: []
+  coreSubjects:
+    - Camera
+    - Lighting
+    - Editing
+    - Photojournalism
+  careers:
+    - title: Photographer
+    - title: Photo editor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA
+
+- slug: bjmc
+  name: Bachelor of Journalism and Mass Communication
+  shortName: BJMC
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  summary: A degree on news, writing, video and communication for media.
+  aliases:
+    - journalism
+    - reporter
+    - media
+    - anchor
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service posts through UPSC and government media bodies
+  higherStudies:
+    - MA in Mass Communication
+  interests:
+    - writing
+    - news
+    - video
+  bestIf:
+    - You like stories, current affairs and talking to people
+  eligibility: Class 12 pass in any stream.
+  coreSubjects:
+    - Reporting
+    - Editing
+    - Broadcast media
+    - Media law and ethics
+    - Digital media
+  careers:
+    - title: Reporter
+      description: Gathers and reports news.
+    - title: Content producer
+      description: Makes video and written content.
+    - title: Public relations executive
+      description: Manages an organisation's communication.
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+
+- slug: bmm
+  name: Bachelor of Mass Media
+  shortName: BMM
+  summary: A degree in advertising, journalism and media production. Leads to work such as media executive and
+    copywriter.
+  aliases: []
+  interests:
+    - media
+    - ideas
+  bestIf:
+    - You are interested in media and ideas
+    - You want to work as media executive or copywriter
+  notForYouIf: []
+  coreSubjects:
+    - Media studies
+    - Advertising
+    - Journalism
+    - Production
+  careers:
+    - title: Media executive
+    - title: Copywriter
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA
+
+- slug: bsc-animation
+  name: B.Sc in Animation and VFX
+  shortName: B.Sc Animation
+  summary: A degree in animated films and visual effects. Leads to work such as animator and VFX artist.
+  aliases: []
+  interests:
+    - animation
+    - drawing
+  bestIf:
+    - You are interested in animation and drawing
+    - You want to work as animator or VFX artist
+  notForYouIf: []
+  coreSubjects:
+    - Drawing
+    - 2D animation
+    - 3D modelling
+    - Compositing
+  careers:
+    - title: Animator
+    - title: VFX artist
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA
+
+- slug: bsc-multimedia
+  name: B.Sc in Multimedia
+  shortName: B.Sc Multimedia
+  summary: A degree in design, video, audio and web content. Leads to work such as multimedia designer and editor.
+  aliases: []
+  interests:
+    - media
+    - computers
+  bestIf:
+    - You are interested in media and computers
+    - You want to work as multimedia designer or editor
+  notForYouIf: []
+  coreSubjects:
+    - Graphics
+    - Video
+    - Audio
+    - Web design
+  careers:
+    - title: Multimedia designer
+    - title: Editor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA
+
+- slug: bsc-sound-engineering
+  name: B.Sc in Sound Recording and Engineering
+  shortName: B.Sc Sound Engineering
+  summary: A degree in recording and mixing sound. Leads to work such as sound engineer and audio editor.
+  aliases: []
+  interests:
+    - sound
+    - music
+  bestIf:
+    - You are interested in sound and music
+    - You want to work as sound engineer or audio editor
+  notForYouIf: []
+  coreSubjects:
+    - Acoustics
+    - Recording
+    - Mixing
+    - Studio equipment
+  careers:
+    - title: Sound engineer
+    - title: Audio editor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: media
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Information service and public broadcaster posts
+    - Graduate-level government exams
+  higherStudies:
+    - MA in Mass Communication
+    - MBA

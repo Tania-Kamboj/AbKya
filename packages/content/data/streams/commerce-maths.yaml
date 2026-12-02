@@ -1,0 +1,83 @@
+slug: commerce-maths
+name: Commerce with Maths
+shortName: Commerce + Maths
+aliases:
+  - commerce maths
+  - ca stream
+summary: Accounts, Business, Economics and Maths. The widest choice within commerce.
+bestIf:
+  - You like numbers and how businesses work
+  - You may want finance, economics or management later
+notForYouIf:
+  - You strongly dislike Maths
+interests:
+  - business
+  - finance
+  - maths
+  - banking
+subjects:
+  compulsory:
+    - Accountancy
+    - Business Studies
+    - Economics
+    - Mathematics
+    - English
+  optional:
+    - Informatics Practices
+    - Physical Education
+    - Entrepreneurship
+coreTopics:
+  - subject: Accountancy
+    topics:
+      - Recording transactions
+      - Partnership accounts
+      - Company accounts
+      - Financial statement analysis
+  - subject: Business Studies
+    topics:
+      - Principles of management
+      - Business environment
+      - Marketing
+      - Finance basics
+  - subject: Economics
+    topics:
+      - Microeconomics
+      - Macroeconomics
+      - Indian economy
+      - Statistics
+  - subject: Mathematics
+    topics:
+      - Algebra
+      - Calculus
+      - Coordinate geometry
+      - Vectors and 3D geometry
+      - Probability
+examsToPrepare:
+  - cuet-ug
+  - ca-foundation
+  - ipmat
+  - clat
+degreeCategories:
+  - commerce-management
+  - computer-applications
+  - law
+  - design
+  - arts-humanities
+  - media
+careers:
+  - title: Chartered accountant
+    description: Audits accounts and advises on tax and finance.
+  - title: Banker
+    description: Works in banking and financial services.
+  - title: Manager or founder
+    description: Runs teams or your own business.
+status: draft
+sources:
+  - label: CBSE curriculum
+    url: https://cbseacademic.nic.in
+    type: regulator
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+lastVerified: null
+verifiedBy: null

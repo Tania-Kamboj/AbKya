@@ -1,0 +1,120 @@
+slug: pharmacy
+title: Pharmacy
+year: 2025
+note: Institutes that offer only postgraduate pharmacy are left out, so the government list is shorter than ten.
+sources:
+  - label: NIRF 2025 Pharmacy ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/pharmacy
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: pharmacy-panjab-university-chandigarh
+    name: Panjab University
+    city: Chandigarh
+    state: Chandigarh
+    rank: 3
+    ownership: government
+    admission: State or university entrance counselling. Check the current admission notice.
+  - slug: pharmacy-institute-of-chemical-technology-mumbai
+    name: Institute of Chemical Technology
+    city: Mumbai
+    state: Maharashtra
+    rank: 6
+    ownership: government
+    admission: State entrance (MHT CET) and other routes listed by the institute
+  - slug: pharmacy-delhi-pharmaceutical-sciences-and-research-university-delhi
+    name: Delhi Pharmaceutical Sciences and Research University
+    city: Delhi
+    state: Delhi
+    rank: 19
+    ownership: government
+    admission: State or university entrance counselling. Check the current admission notice.
+  - slug: pharmacy-babasaheb-bhimrao-ambedkar-university-lucknow
+    name: Babasaheb Bhimrao Ambedkar University
+    city: Lucknow
+    state: Uttar Pradesh
+    rank: 23
+    ownership: government
+    admission: CUET-UG
+  - slug: pharmacy-jadavpur-university-kolkata
+    name: Jadavpur University
+    city: Kolkata
+    state: West Bengal
+    rank: 24
+    ownership: government
+    admission: State or university entrance counselling. Check the current admission notice.
+  - slug: pharmacy-jamia-hamdard-new-delhi
+    name: Jamia Hamdard
+    city: New Delhi
+    state: Delhi
+    rank: 1
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-birla-institute-of-technology-and-science-pilani-pilani
+    name: Birla Institute of Technology and Science, Pilani
+    city: Pilani
+    state: Rajasthan
+    rank: 2
+    ownership: private
+    admission: BITSAT
+  - slug: pharmacy-jss-college-of-pharmacy-ooty-ooty
+    name: JSS College of Pharmacy, Ooty
+    city: Ooty
+    state: Tamil Nadu
+    rank: 4
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-jss-college-of-pharmacy-mysuru-mysuru
+    name: JSS College of Pharmacy, Mysuru
+    city: Mysuru
+    state: Karnataka
+    rank: 7
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-manipal-college-of-pharmaceutical-sciences-manipal
+    name: Manipal College of Pharmaceutical Sciences
+    city: Manipal
+    state: Karnataka
+    rank: 8
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-srm-institute-of-science-and-technology-chennai
+    name: SRM Institute of Science and Technology
+    city: Chennai
+    state: Tamil Nadu
+    rank: 10
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-svkm-s-narsee-monjee-institute-of-management-studies-mumbai
+    name: SVKM's Narsee Monjee Institute of Management Studies
+    city: Mumbai
+    state: Maharashtra
+    rank: 11
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-lovely-professional-university-phagwara
+    name: Lovely Professional University
+    city: Phagwara
+    state: Punjab
+    rank: 13
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-amrita-vishwa-vidyapeetham-coimbatore
+    name: Amrita Vishwa Vidyapeetham
+    city: Coimbatore
+    state: Tamil Nadu
+    rank: 14
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: pharmacy-chandigarh-university-mohali
+    name: Chandigarh University
+    city: Mohali
+    state: Punjab
+    rank: 15
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.

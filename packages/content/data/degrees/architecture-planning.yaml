@@ -1,0 +1,94 @@
+# Degrees: architecture-planning
+# One list. Each course starts with "- slug:".
+
+- slug: barch
+  name: Bachelor of Architecture
+  shortName: B.Arch
+  category: architecture-planning
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 5 years
+  summary: A 5-year degree to design buildings and spaces. Needs an aptitude test in architecture.
+  aliases:
+    - architect
+  notForYouIf: []
+  entranceExams:
+    - nata
+    - jee-main
+  otherEntrance: []
+  governmentExamsAfter:
+    - Architect posts in government departments
+  higherStudies:
+    - M.Arch
+    - M.Plan
+  interests:
+    - drawing
+    - design
+    - buildings
+  bestIf:
+    - You like drawing and design
+    - You are comfortable with Maths
+  eligibility: Class 12 with Mathematics and the subject combination set by the Council of Architecture, plus a
+    valid architecture aptitude score. Check the current rules.
+  coreSubjects:
+    - Architectural design
+    - Building construction
+    - History of architecture
+    - Structures
+  careers:
+    - title: Architect
+      description: Registers with the Council of Architecture and designs buildings.
+    - title: Urban designer
+      description: Plans public spaces.
+  sources:
+    - label: Council of Architecture
+      url: https://www.coa.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: architecture
+
+- slug: bplan
+  name: Bachelor of Planning
+  shortName: B.Planning
+  summary: A degree in planning towns, transport and land use. Leads to work such as town planner and GIS analyst.
+  aliases: []
+  interests:
+    - cities
+    - maps
+  bestIf:
+    - You are interested in cities and maps
+    - You want to work as town planner or GIS analyst
+  notForYouIf: []
+  coreSubjects:
+    - Urban planning
+    - Transport
+    - Housing
+    - Mapping and GIS
+  careers:
+    - title: Town planner
+    - title: GIS analyst
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: architecture-planning
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 with Mathematics and the subjects and marks the institute asks for.
+  entranceExams:
+    - jee-main
+  otherEntrance: []
+  governmentExamsAfter:
+    - Planner posts in government departments
+    - GATE
+  higherStudies:
+    - M.Plan
+  collegeList: architecture

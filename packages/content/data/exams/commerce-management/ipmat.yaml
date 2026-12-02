@@ -1,0 +1,45 @@
+aliases:
+  - iim after 12th
+  - ipm
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects: []
+interests:
+  - management
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: ipmat
+name: IPMAT (IIM Indore)
+shortName: IPMAT
+fullName: Integrated Programme in Management Aptitude Test
+summary: Entrance for the 5-year integrated management programme at IIM Indore.
+conductingBody: IIM Indore
+officialWebsite: https://www.iimidr.ac.in
+scope: institute
+levels:
+  - after-12th
+frequency: Once a year
+usualMonths: Usually May.
+mode: Computer-based, then interview
+eligibility: Class 12 passed or appearing with the marks and age limit in the notification.
+bestIf:
+  - "You want to pursue management studies right after Class 12"
+prepStrategy:
+  - Strengthen school-level Maths.
+  - Read daily to improve verbal ability.
+status: draft
+sources:
+  - label: IPMAT official website
+    url: https://www.iimidr.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

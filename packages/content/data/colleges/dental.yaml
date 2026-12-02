@@ -1,0 +1,155 @@
+slug: dental
+title: Dental
+year: 2025
+note: Institutes that offer only postgraduate dentistry are left out.
+sources:
+  - label: NIRF 2025 Dental ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/dental
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: dental-maulana-azad-institute-of-dental-sciences-delhi
+    name: Maulana Azad Institute of Dental Sciences
+    city: Delhi
+    state: Delhi
+    rank: 3
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-king-george-s-medical-university-lucknow
+    name: King George's Medical University
+    city: Lucknow
+    state: Uttar Pradesh
+    rank: 7
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-postgraduate-institute-of-dental-sciences-rohtak
+    name: Postgraduate Institute of Dental Sciences
+    city: Rohtak
+    state: Haryana
+    rank: 12
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-banaras-hindu-university-varanasi
+    name: Banaras Hindu University
+    city: Varanasi
+    state: Uttar Pradesh
+    rank: 15
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-jamia-millia-islamia-new-delhi
+    name: Jamia Millia Islamia
+    city: New Delhi
+    state: Delhi
+    rank: 17
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-nair-hospital-dental-college-mumbai
+    name: Nair Hospital Dental College
+    city: Mumbai
+    state: Maharashtra
+    rank: 19
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-government-dental-college-nagpur-nagpur
+    name: Government Dental College, Nagpur
+    city: Nagpur
+    state: Maharashtra
+    rank: 20
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-government-dental-college-mumbai-mumbai
+    name: Government Dental College, Mumbai
+    city: Mumbai
+    state: Maharashtra
+    rank: 21
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-mahatma-gandhi-postgraduate-institute-of-dental-sciences-puducherry
+    name: Mahatma Gandhi Postgraduate Institute of Dental Sciences
+    city: Puducherry
+    state: Puducherry
+    rank: 23
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-aligarh-muslim-university-aligarh
+    name: Aligarh Muslim University
+    city: Aligarh
+    state: Uttar Pradesh
+    rank: 28
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-saveetha-institute-of-medical-and-technical-sciences-chennai
+    name: Saveetha Institute of Medical and Technical Sciences
+    city: Chennai
+    state: Tamil Nadu
+    rank: 2
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-dr-d-y-patil-vidyapeeth-pune
+    name: Dr. D. Y. Patil Vidyapeeth
+    city: Pune
+    state: Maharashtra
+    rank: 4
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-manipal-college-of-dental-sciences-manipal-manipal
+    name: Manipal College of Dental Sciences, Manipal
+    city: Manipal
+    state: Karnataka
+    rank: 5
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-a-b-shetty-memorial-institute-of-dental-sciences-mangaluru
+    name: A. B. Shetty Memorial Institute of Dental Sciences
+    city: Mangaluru
+    state: Karnataka
+    rank: 6
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-srm-dental-college-chennai
+    name: SRM Dental College
+    city: Chennai
+    state: Tamil Nadu
+    rank: 8
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-siksha-o-anusandhan-bhubaneswar
+    name: Siksha 'O' Anusandhan
+    city: Bhubaneswar
+    state: Odisha
+    rank: 9
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-jss-dental-college-and-hospital-mysuru
+    name: JSS Dental College and Hospital
+    city: Mysuru
+    state: Karnataka
+    rank: 10
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-manipal-college-of-dental-sciences-mangalore-mangaluru
+    name: Manipal College of Dental Sciences, Mangalore
+    city: Mangaluru
+    state: Karnataka
+    rank: 11
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-sri-ramachandra-institute-of-higher-education-and-research-chennai
+    name: Sri Ramachandra Institute of Higher Education and Research
+    city: Chennai
+    state: Tamil Nadu
+    rank: 13
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: dental-amrita-vishwa-vidyapeetham-coimbatore
+    name: Amrita Vishwa Vidyapeetham
+    city: Coimbatore
+    state: Tamil Nadu
+    rank: 14
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling

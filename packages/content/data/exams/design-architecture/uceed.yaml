@@ -1,0 +1,43 @@
+aliases: []
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects: []
+interests:
+  - design
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: uceed
+name: UCEED
+shortName: UCEED
+fullName: Undergraduate Common Entrance Examination for Design
+summary: Entrance for B.Des at IITs and other participating institutes.
+conductingBody: IIT Bombay
+officialWebsite: https://uceed.iitb.ac.in
+scope: national
+levels:
+  - after-12th
+frequency: Yearly
+usualMonths: Usually in January. Check the official site.
+mode: See the current information bulletin
+eligibility: Class 12 passed or appearing. Subject, marks and age rules are in the current bulletin.
+bestIf:
+  - "You want to pursue design at the IITs and other participating institutes"
+prepStrategy:
+  - Practise drawing and observation a little every day.
+  - Solve sample papers from the official website.
+status: draft
+sources:
+  - label: UCEED official website
+    url: https://uceed.iitb.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

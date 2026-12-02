@@ -1,0 +1,86 @@
+slug: pcm
+name: Science with Maths (PCM)
+shortName: PCM
+aliases:
+  - non medical
+  - science maths
+  - engineering stream
+summary: Physics, Chemistry and Maths. Leads to engineering, architecture, pure sciences, defence and more.
+bestIf:
+  - Maths problems interest you more than they scare you
+  - You want to know how machines, electricity and computers work
+notForYouIf:
+  - You strongly dislike Maths
+  - You are picking it only because others say science is safe
+interests:
+  - technology
+  - maths
+  - machines
+  - computers
+  - defence
+subjects:
+  compulsory:
+    - Physics
+    - Chemistry
+    - Mathematics
+    - English
+  optional:
+    - Computer Science
+    - Informatics Practices
+    - Physical Education
+    - Economics
+coreTopics:
+  - subject: Physics
+    topics:
+      - Mechanics
+      - Heat and thermodynamics
+      - Electricity and magnetism
+      - Optics
+      - Modern physics
+  - subject: Chemistry
+    topics:
+      - Physical chemistry
+      - Organic chemistry
+      - Inorganic chemistry
+  - subject: Mathematics
+    topics:
+      - Algebra
+      - Calculus
+      - Coordinate geometry
+      - Vectors and 3D geometry
+      - Probability
+examsToPrepare:
+  - jee-main
+  - jee-advanced
+  - nda
+  - nata
+  - cuet-ug
+degreeCategories:
+  - engineering-technology
+  - architecture-planning
+  - pure-sciences
+  - computer-applications
+  - commerce-management
+  - law
+  - design
+  - arts-humanities
+  - media
+careers:
+  - title: Engineer
+    description: Designs and maintains software, machines or structures.
+  - title: Architect
+    description: Plans buildings and spaces.
+  - title: Defence officer
+    description: Serves in the Army, Navy or Air Force.
+  - title: Scientist
+    description: Does research in universities and labs.
+status: draft
+sources:
+  - label: CBSE curriculum
+    url: https://cbseacademic.nic.in
+    type: regulator
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+lastVerified: null
+verifiedBy: null

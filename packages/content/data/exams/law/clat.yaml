@@ -1,0 +1,52 @@
+aliases:
+  - law entrance
+  - nlu
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects: []
+interests:
+  - law
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: clat
+name: CLAT
+shortName: CLAT
+fullName: Common Law Admission Test
+summary: Entrance exam for 5-year law degrees at National Law Universities.
+conductingBody: Consortium of National Law Universities
+officialWebsite: https://consortiumofnlus.ac.in
+scope: national
+levels:
+  - after-12th
+frequency: Once a year
+usualMonths: Usually in December for the next academic year.
+mode: Pen and paper
+eligibility: Class 12 passed or appearing in any stream with the minimum marks in the current notification.
+pattern:
+  duration: 2 hours
+  sections:
+    - subject: English, current affairs, legal reasoning, logical reasoning, quantitative techniques
+      questions: About 120
+      marks: About 120
+  marking: +1 for a correct answer, -0.25 for a wrong answer
+bestIf:
+  - "You want to pursue law, through a 5-year degree at a National Law University"
+prepStrategy:
+  - Read a newspaper daily.
+  - Practise long reading passages against the clock.
+status: draft
+sources:
+  - label: CLAT official website
+    url: https://consortiumofnlus.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

@@ -1,0 +1,62 @@
+aliases:
+  - neet
+  - doctor exam
+  - mbbs entrance
+  - medical entrance
+notForYouIf: []
+eligibleStreams:
+  - pcb
+  - pcmb
+subjects:
+  - Physics
+  - Chemistry
+  - Biology
+interests:
+  - healthcare
+  - doctor
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: neet-ug
+name: NEET-UG
+shortName: NEET
+fullName: National Eligibility cum Entrance Test (Undergraduate)
+summary: The national entrance exam for MBBS, BDS, AYUSH and veterinary seats.
+conductingBody: National Testing Agency (NTA)
+officialWebsite: https://neet.nta.nic.in
+scope: national
+levels:
+  - after-12th
+frequency: Once a year
+usualMonths: Exam usually in early May. Check the official site for this year's dates.
+mode: Pen and paper
+eligibility: Class 12 passed or appearing with Physics, Chemistry, Biology or Biotechnology and
+  English, with the minimum marks and age in the bulletin.
+pattern:
+  duration: 3 hours
+  sections:
+    - subject: Physics
+      questions: "45"
+      marks: "180"
+    - subject: Chemistry
+      questions: "45"
+      marks: "180"
+    - subject: Biology (Botany and Zoology)
+      questions: "90"
+      marks: "360"
+  marking: +4 for a correct answer, -1 for a wrong answer
+bestIf:
+  - "You want to pursue a medical career as a doctor, dentist or AYUSH practitioner"
+prepStrategy:
+  - Read NCERT Biology line by line.
+  - Solve previous official papers in 3 hours.
+  - Keep a notebook of mistakes and revise it weekly.
+status: draft
+sources:
+  - label: NEET official website
+    url: https://neet.nta.nic.in
+    type: official
+lastVerified: null
+verifiedBy: null

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero text options</title>
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Manrope:wght@500;700&display=swap");
+  :root { --bg:#0d0f0c; --surface:#161a14; --line:#2e3429; --text:#ede8dc; --muted:#c6cbbb; --signal:#c8f560; --quartz:#f2b8c6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Manrope,"Segoe UI",sans-serif; }
+  .label { position:absolute; top:16px; left:16px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--signal); border:1px solid var(--line); border-radius:999px; padding:6px 12px; background:var(--surface); }
+  section { position:relative; min-height:88vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:72px 16px; border-bottom:1px solid var(--line); overflow:hidden;
+    background: repeating-radial-gradient(ellipse at 50% 120%, transparent 0 34px, rgba(237,232,220,.05) 35px 36px); }
+  h1 { font-family:Fraunces,Georgia,serif; font-weight:600; font-size:clamp(2.4rem,8vw,5.4rem); line-height:1.05; letter-spacing:-.02em; margin:0; }
+  em { color:var(--signal); font-weight:400; }
+  p.sub { max-width:36rem; font-size:clamp(1rem,2.4vw,1.25rem); color:var(--muted); margin:22px auto 0; line-height:1.5; }
+  .ctas { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:32px; }
+  .btn { min-height:46px; display:inline-flex; align-items:center; padding:0 22px; border-radius:999px; font-weight:700; text-decoration:none; }
+  .primary { background:var(--signal); color:#0d0f0c; } .ghost { border:1px solid var(--line); color:var(--text); background:var(--surface); }
+  .small { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-bottom:18px; }
+
+  /* 3: rotating questions */
+  .rotator { display:block; min-height:2.2em; color:var(--quartz); font-style:italic; font-weight:400; }
+  .rotator span { display:inline-block; animation:swap .45s ease-out; }
+  @keyframes swap { from { opacity:0; transform:translateY(14px); } }
+
+  /* 4: counter */
+  .big { font-size:clamp(4rem,16vw,10rem); color:var(--signal); font-family:Fraunces,Georgia,serif; line-height:1; }
+
+  /* 5: chat */
+  .chat { width:min(100%,28rem); display:flex; flex-direction:column; gap:12px; margin-bottom:30px; }
+  .msg { max-width:80%; padding:12px 16px; border-radius:20px; text-align:left; font-size:1.05rem; opacity:0; animation:pop .4s ease-out forwards; }
+  .them { align-self:flex-start; background:var(--surface); border:1px solid var(--line); border-bottom-left-radius:6px; }
+  .me { align-self:flex-end; background:var(--signal); color:#0d0f0c; font-weight:700; border-bottom-right-radius:6px; }
+  .who { display:block; font-size:11px; letter-spacing:.1em; text-transform:uppercase; opacity:.7; margin-bottom:2px; font-weight:700; }
+  @keyframes pop { from { opacity:0; transform:translateY(10px) scale(.96); } to { opacity:1; transform:none; } }
+
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } .msg { opacity:1; } }
+</style>
+</head>
+<body>
+
+<section>
+  <span class="label">Option 1 · Seedha aur sachcha</span>
+  <h1>Result aa gaya.<br><em>Ab kya?</em></h1>
+  <p class="sub">10th aur 12th ke baad ke saare raaste — stream, degree, diploma aur exam — ek hi naqshe pe. Saaf-saaf, bina kisi dabav ke.</p>
+  <div class="ctas"><a class="btn primary" href="#">Main 10th mein hoon</a><a class="btn ghost" href="#">Main 12th mein hoon</a></div>
+</section>
+
+<section>
+  <span class="label">Option 2 · Jo sab poochhte hain</span>
+  <p class="small">Mummy, papa, chacha, padosi…</p>
+  <h1>Sab poochh rahe hain<br><em>"aage kya?"</em></h1>
+  <p class="sub">Jawaab tumhara hoga. Hum bas har raasta saamne rakh dete hain — kya padhoge, kaunsa exam dena hai, aur aage kaunsi job milegi.</p>
+  <div class="ctas"><a class="btn primary" href="#">Raaste dekho</a><a class="btn ghost" href="#">Stream badalni hai?</a></div>
+</section>
+
+<section>
+  <span class="label">Option 3 · Dimaag mein chalte sawaal (animated)</span>
+  <h1>
+    <span class="rotator" id="rotator"><span>Science lun ya Commerce?</span></span>
+    <em style="color:var(--signal)">Ab kya?</em> Yahan dekho.
+  </h1>
+  <p class="sub">Har sawaal ka jawaab ek jagah: kya padhoge, kaunsa exam, kaunsa college, aur aage kya kaam.</p>
+  <div class="ctas"><a class="btn primary" href="#">Shuru karo</a></div>
+</section>
+
+<section>
+  <span class="label">Option 4 · Bada number</span>
+  <div class="big">300+</div>
+  <h1 style="font-size:clamp(2rem,6vw,3.6rem)">raaste. Aur <em>ek tum.</em></h1>
+  <p class="sub">10th ya 12th ke baad ka har stream, degree, diploma aur exam. Dhoondho, samjho, save karo — apni speed se.</p>
+  <div class="ctas"><a class="btn primary" href="#">After 10th</a><a class="btn ghost" href="#">After 12th</a></div>
+</section>
+
+<section>
+  <span class="label">Option 5 · Ghar wali baat-cheet (animated)</span>
+  <div class="chat">
+    <div class="msg them" style="animation-delay:.2s"><span class="who">Mummy</span>Beta, result aa gaya. Ab aage kya socha?</div>
+    <div class="msg them" style="animation-delay:1.1s"><span class="who">Chacha</span>Science le lo, safe hai.</div>
+    <div class="msg me" style="animation-delay:2.1s">Ruko, pehle khud dekh leti hoon.</div>
+  </div>
+  <h1 style="font-size:clamp(2.2rem,7vw,4.4rem)">Faisla tumhara.<br><em>Jaankari hamari.</em></h1>
+  <div class="ctas"><a class="btn primary" href="#">Khud dekho</a></div>
+</section>
+
+<script>
+  const questions = ["Science lun ya Commerce?", "Engineering ya Medical?", "Arts mein scope hai?", "Diploma karun ya degree?", "Stream badal sakti hoon?"];
+  let i = 0;
+  const box = document.getElementById("rotator");
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    setInterval(() => { i = (i + 1) % questions.length; box.innerHTML = `<span>${questions[i]}</span>`; }, 2200);
+  }
+</script>
+</body>
+</html>

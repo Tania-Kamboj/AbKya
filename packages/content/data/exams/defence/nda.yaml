@@ -1,0 +1,60 @@
+aliases:
+  - defence
+  - army
+  - navy
+  - air force
+  - fauj
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects: []
+interests:
+  - defence
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: nda
+name: NDA & NA Examination
+shortName: NDA
+fullName: National Defence Academy and Naval Academy Examination
+summary: Join the Army, Navy or Air Force as an officer cadet after Class 12.
+conductingBody: Union Public Service Commission (UPSC)
+officialWebsite: https://upsc.gov.in
+scope: defence
+levels:
+  - after-12th
+frequency: Twice a year
+usualMonths: Usually April and September. Check the UPSC calendar.
+mode: Pen and paper, then SSB interview and medical test
+eligibility: Unmarried candidates within the age limits in the notification. Army wing accepts Class
+  12 in any stream; Air Force, Navy and Naval Academy need Physics and Mathematics.
+pattern:
+  duration: Two papers of 2.5 hours each
+  sections:
+    - subject: Mathematics
+      questions: "120"
+      marks: "300"
+    - subject: General Ability Test
+      questions: "150"
+      marks: "600"
+  marking: Negative marking for wrong answers
+  notes: The written exam is followed by the SSB interview.
+bestIf:
+  - "You want to pursue a career as an officer in the Army, Navy or Air Force"
+prepStrategy:
+  - Revise school Maths and practise past UPSC papers.
+  - Stay fit and read current affairs.
+status: draft
+sources:
+  - label: NDA official website
+    url: https://upsc.gov.in
+    type: official
+lastVerified: null
+verifiedBy: null

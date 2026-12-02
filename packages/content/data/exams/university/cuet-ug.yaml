@@ -1,0 +1,46 @@
+aliases:
+  - cuet
+  - central university
+  - du admission
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects: []
+interests:
+  - university
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: cuet-ug
+name: CUET-UG
+shortName: CUET
+fullName: Common University Entrance Test (Undergraduate)
+summary: National test for undergraduate admission to central and many other universities.
+conductingBody: National Testing Agency (NTA)
+officialWebsite: https://cuet.nta.nic.in
+scope: national
+levels:
+  - after-12th
+frequency: Once a year
+usualMonths: Usually May to June. Check the official site.
+mode: Computer-based
+eligibility: Class 12 passed or appearing. Each university sets its own subject and marks rules.
+bestIf:
+  - "You want to pursue a degree at a central university or another participating university"
+prepStrategy:
+  - First list the universities and courses you want, then choose the test subjects they require.
+  - Prepare domain subjects from NCERT books.
+status: draft
+sources:
+  - label: CUET official website
+    url: https://cuet.nta.nic.in
+    type: official
+lastVerified: null
+verifiedBy: null

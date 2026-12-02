@@ -1,0 +1,33 @@
+{
+  "name": "abkyakarun",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "content:build": "npm run build -w @app/content",
+    "content:check": "npm run check -w @app/content",
+    "content:new": "npm run new -w @app/content --",
+    "dev": "npm run content:build && concurrently -k -n api,web -c green,cyan \"npm run dev -w @app/api\" \"npm run dev -w @app/web\"",
+    "dev:web": "npm run dev -w @app/web",
+    "dev:api": "npm run dev -w @app/api",
+    "typecheck": "tsc -p packages/shared && tsc -p packages/content && tsc -p apps/api && tsc -p apps/web",
+    "test": "vitest run",
+    "build": "npm run content:build && npm run build -w @app/web && npm run build -w @app/api",
+    "preview": "npm run preview -w @app/web",
+    "start": "npm start -w @app/api",
+    "mail:test": "npm run mail:test -w @app/api"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "concurrently": "^9.2.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.0"
+  }
+}

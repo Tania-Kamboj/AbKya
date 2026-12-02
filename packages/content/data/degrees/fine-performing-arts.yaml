@@ -1,0 +1,386 @@
+# Degrees: fine-performing-arts
+# One list. Each course starts with "- slug:".
+
+- slug: bfa-applied-art
+  name: Bachelor of Fine Arts in Applied Art
+  shortName: BFA Applied Art
+  summary: A degree in art used in advertising and design. Leads to work such as illustrator and art director.
+  aliases: []
+  interests:
+    - drawing
+    - advertising
+  bestIf:
+    - You are interested in drawing and advertising
+    - You want to work as illustrator or art director
+  notForYouIf: []
+  coreSubjects:
+    - Illustration
+    - Typography
+    - Advertising design
+    - Photography
+  careers:
+    - title: Illustrator
+    - title: Art director
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bfa-painting
+  name: Bachelor of Fine Arts in Painting
+  shortName: BFA Painting
+  summary: A degree in painting techniques and art history. Leads to work such as artist and art teacher.
+  aliases: []
+  interests:
+    - painting
+    - art
+  bestIf:
+    - You are interested in painting and art
+    - You want to work as artist or art teacher
+  notForYouIf: []
+  coreSubjects:
+    - Drawing
+    - Painting
+    - Art history
+    - Composition
+  careers:
+    - title: Artist
+    - title: Art teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bfa-printmaking
+  name: Bachelor of Fine Arts in Printmaking
+  shortName: BFA Printmaking
+  summary: A degree in etching, lithography and print art. Leads to work such as print artist and studio instructor.
+  aliases: []
+  interests:
+    - art
+    - craft
+  bestIf:
+    - You are interested in art and craft
+    - You want to work as print artist or studio instructor
+  notForYouIf: []
+  coreSubjects:
+    - Etching
+    - Lithography
+    - Screen printing
+    - Drawing
+  careers:
+    - title: Print artist
+    - title: Studio instructor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bfa-sculpture
+  name: Bachelor of Fine Arts in Sculpture
+  shortName: BFA Sculpture
+  summary: A degree in shaping clay, stone, wood and metal. Leads to work such as sculptor and exhibit designer.
+  aliases: []
+  interests:
+    - craft
+    - art
+  bestIf:
+    - You are interested in craft and art
+    - You want to work as sculptor or exhibit designer
+  notForYouIf: []
+  coreSubjects:
+    - Modelling
+    - Carving
+    - Casting
+    - Art history
+  careers:
+    - title: Sculptor
+    - title: Exhibit designer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bpa-dance
+  name: Bachelor of Performing Arts in Dance
+  shortName: BPA Dance
+  summary: A degree in classical and contemporary dance. Leads to work such as dancer and choreographer.
+  aliases: []
+  interests:
+    - dance
+    - performance
+  bestIf:
+    - You are interested in dance and performance
+    - You want to work as dancer or choreographer
+  notForYouIf: []
+  coreSubjects:
+    - Technique
+    - Choreography
+    - Dance history
+    - Performance
+  careers:
+    - title: Dancer
+    - title: Choreographer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bpa-music-instrumental
+  name: Bachelor of Performing Arts in Instrumental Music
+  shortName: BPA Instrumental Music
+  summary: A degree in mastering an instrument. Leads to work such as musician and music teacher.
+  aliases: []
+  interests:
+    - music
+    - instruments
+  bestIf:
+    - You are interested in music and instruments
+    - You want to work as musician or music teacher
+  notForYouIf: []
+  coreSubjects:
+    - Instrument practice
+    - Music theory
+    - Composition
+    - Performance
+  careers:
+    - title: Musician
+    - title: Music teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bpa-music-vocal
+  name: Bachelor of Performing Arts in Vocal Music
+  shortName: BPA Vocal Music
+  summary: A degree in classical and other singing styles. Leads to work such as singer and music teacher.
+  aliases: []
+  interests:
+    - music
+    - singing
+  bestIf:
+    - You are interested in music and singing
+    - You want to work as singer or music teacher
+  notForYouIf: []
+  coreSubjects:
+    - Ragas
+    - Voice training
+    - Music theory
+    - Performance
+  careers:
+    - title: Singer
+    - title: Music teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed
+
+- slug: bpa-theatre
+  name: Bachelor of Performing Arts in Theatre
+  shortName: BPA Theatre
+  summary: A degree in acting, direction and stagecraft. Leads to work such as actor and theatre trainer.
+  aliases: []
+  interests:
+    - acting
+    - stories
+  bestIf:
+    - You are interested in acting and stories
+    - You want to work as actor or theatre trainer
+  notForYouIf: []
+  coreSubjects:
+    - Acting
+    - Direction
+    - Stage design
+    - Script
+  careers:
+    - title: Actor
+    - title: Theatre trainer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: fine-performing-arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Most colleges hold a practical test or audition.
+  entranceExams: []
+  otherEntrance:
+    - Auditions or practical tests held by the college
+    - CUET-UG at some universities
+  governmentExamsAfter:
+    - Teacher recruitment after required teaching qualifications
+    - Cultural department posts
+  higherStudies:
+    - Master's in the same art
+    - B.Ed

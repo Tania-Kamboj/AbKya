@@ -1,0 +1,12 @@
+{
+  "name": "@app/content",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsx scripts/build.ts",
+    "check": "tsx scripts/build.ts --check",
+    "new": "tsx scripts/new-item.ts"
+  },
+  "dependencies": { "@app/shared": "*", "yaml": "^2.9.0", "zod": "^4.6.0" }
+}

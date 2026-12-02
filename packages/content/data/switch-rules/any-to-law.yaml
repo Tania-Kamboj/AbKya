@@ -1,0 +1,22 @@
+slug: any-to-law
+from:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+to: law
+toLabel: Law (5-year LL.B.)
+verdict: open
+explanation: Five-year law programmes accept students from any stream.
+steps:
+  - Check the minimum marks in the entrance notification.
+  - Prepare for CLAT or the university's own test.
+status: draft
+sources:
+  - label: Consortium of NLUs
+    url: https://consortiumofnlus.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

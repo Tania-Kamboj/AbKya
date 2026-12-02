@@ -1,0 +1,22 @@
+slug: nonpcm-to-engineering
+from:
+  - commerce
+  - arts
+to: engineering-technology
+toLabel: Engineering
+verdict: extra-step
+explanation: Engineering needs Physics and Maths and other subjects set by AICTE. Without them you
+  must first complete the required subjects.
+steps:
+  - Read the current AICTE and JEE Main subject rules.
+  - Ask NIOS whether you can add the required subjects, and confirm the exam body accepts them.
+status: draft
+sources:
+  - label: All India Council for Technical Education
+    url: https://www.aicte-india.org
+    type: regulator
+  - label: National Institute of Open Schooling
+    url: https://www.nios.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

@@ -1,0 +1,41 @@
+# Diplomas after-10th: Computers & IT
+# One list. Each course starts with "- slug:".
+
+- aliases:
+    - iti
+    - copa
+    - computer operator
+  notForYouIf: []
+  eligibleStreams: []
+  entranceExams: []
+  governmentExamsAfter:
+    - Data entry and computer operator posts
+  interests:
+    - computers
+  slug: iti-copa
+  name: "ITI Trade: Computer Operator and Programming Assistant"
+  shortName: ITI COPA
+  level: after-10th
+  duration: 1 year
+  summary: A 1-year ITI course in computer operation, office software and basic programming.
+  bestIf:
+    - You want a short computer course with a recognised certificate
+  eligibility: Class 10 pass.
+  admissionRoute: State ITI admission portal, usually merit-based.
+  coreSubjects:
+    - Computer basics
+    - Office software
+    - Internet
+    - Basic programming
+  careers:
+    - title: Computer operator
+      description: Data and office work.
+  sources:
+    - label: Directorate General of Training (ITI)
+      url: https://dgt.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Computers & IT
+  lateralEntry: []

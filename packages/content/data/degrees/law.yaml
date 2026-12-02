@@ -1,0 +1,211 @@
+# Degrees: law
+# One list. Each course starts with "- slug:".
+
+- slug: ba-llb
+  name: Integrated B.A. LL.B.
+  shortName: BA LLB
+  category: law
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 5 years
+  summary: A 5-year law degree you can join straight after Class 12 in any stream.
+  aliases:
+    - lawyer
+    - law
+    - vakil
+    - judge
+    - llb
+  notForYouIf: []
+  entranceExams:
+    - clat
+    - cuet-ug
+  otherEntrance:
+    - AILET for NLU Delhi
+    - University law tests
+  governmentExamsAfter:
+    - State Judicial Services
+    - UPSC Civil Services
+  higherStudies:
+    - LL.M
+  interests:
+    - law
+    - debate
+    - reading
+  bestIf:
+    - You like reading and reasoning
+    - You care about rights and public affairs
+  eligibility: Class 12 pass in any stream with the minimum marks set by the university.
+  coreSubjects:
+    - Constitutional law
+    - Contracts
+    - Criminal law
+    - Civil procedure
+    - Political science
+  careers:
+    - title: Advocate
+      description: Enrols with a State Bar Council and meets Bar Council requirements.
+    - title: Corporate legal associate
+      description: Handles company legal work.
+    - title: Judge
+      description: Through judicial service exams.
+  sources:
+    - label: Bar Council of India
+      url: https://www.barcouncilofindia.org
+      type: regulator
+    - label: Consortium of NLUs
+      url: https://consortiumofnlus.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: law
+
+- slug: bba-llb
+  name: Integrated B.B.A. LL.B.
+  shortName: BBA LL.B.
+  summary: A degree in management and law together. Leads to work such as corporate lawyer and compliance officer.
+  aliases: []
+  interests:
+    - law
+    - business
+  bestIf:
+    - You are interested in law and business
+    - You want to work as corporate lawyer or compliance officer
+  notForYouIf: []
+  coreSubjects:
+    - Business law
+    - Management
+    - Contracts
+    - Constitutional law
+  careers:
+    - title: Corporate lawyer
+    - title: Compliance officer
+  status: draft
+  sources:
+    - label: Bar Council of India
+      url: https://www.barcouncilofindia.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: law
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 5 years
+  eligibility: Class 12 pass in any stream with the minimum marks set by the university.
+  entranceExams:
+    - clat
+    - cuet-ug
+  otherEntrance:
+    - University law tests
+  governmentExamsAfter:
+    - State Judicial Services
+    - UPSC Civil Services
+    - Legal officer posts
+  higherStudies:
+    - LL.M
+  collegeList: law
+
+- slug: bcom-llb
+  name: Integrated B.Com. LL.B.
+  shortName: B.Com LL.B.
+  summary: A degree in commerce and law together. Leads to work such as tax lawyer and legal adviser.
+  aliases: []
+  interests:
+    - law
+    - accounts
+  bestIf:
+    - You are interested in law and accounts
+    - You want to work as tax lawyer or legal adviser
+  notForYouIf: []
+  coreSubjects:
+    - Accounting
+    - Tax law
+    - Company law
+    - Contracts
+  careers:
+    - title: Tax lawyer
+    - title: Legal adviser
+  status: draft
+  sources:
+    - label: Bar Council of India
+      url: https://www.barcouncilofindia.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: law
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 5 years
+  eligibility: Class 12 pass in any stream with the minimum marks set by the university.
+  entranceExams:
+    - clat
+    - cuet-ug
+  otherEntrance:
+    - University law tests
+  governmentExamsAfter:
+    - State Judicial Services
+    - UPSC Civil Services
+    - Legal officer posts
+  higherStudies:
+    - LL.M
+  collegeList: law
+
+- slug: bsc-llb
+  name: Integrated B.Sc. LL.B.
+  shortName: B.Sc LL.B.
+  summary: A degree in science and law together, useful for patents and cyber law. Leads to work such as patent
+    attorney assistant and lawyer.
+  aliases: []
+  interests:
+    - law
+    - science
+  bestIf:
+    - You are interested in law and science
+    - You want to work as patent attorney assistant or lawyer
+  notForYouIf: []
+  coreSubjects:
+    - Science subjects
+    - Intellectual property law
+    - Contracts
+    - Constitutional law
+  careers:
+    - title: Patent attorney assistant
+    - title: Lawyer
+  status: draft
+  sources:
+    - label: Bar Council of India
+      url: https://www.barcouncilofindia.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: law
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 5 years
+  eligibility: Class 12 in science with the minimum marks set by the university.
+  entranceExams:
+    - clat
+  otherEntrance: []
+  governmentExamsAfter:
+    - State Judicial Services
+    - Patent examiner and legal officer posts
+  higherStudies:
+    - LL.M
+  collegeList: law

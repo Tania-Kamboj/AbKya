@@ -1,0 +1,155 @@
+slug: law
+title: Law
+year: 2025
+note: For five-year integrated law courses. Institutes that offer law only after graduation are left out.
+sources:
+  - label: NIRF 2025 Law ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/law
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: law-national-law-school-of-india-university-bengaluru
+    name: National Law School of India University
+    city: Bengaluru
+    state: Karnataka
+    rank: 1
+    ownership: government
+    admission: CLAT
+  - slug: law-national-law-university-delhi-new-delhi
+    name: National Law University, Delhi
+    city: New Delhi
+    state: Delhi
+    rank: 2
+    ownership: government
+    admission: AILET
+  - slug: law-nalsar-university-of-law-hyderabad
+    name: NALSAR University of Law
+    city: Hyderabad
+    state: Telangana
+    rank: 3
+    ownership: government
+    admission: CLAT
+  - slug: law-west-bengal-national-university-of-juridical-sciences-kolkata
+    name: West Bengal National University of Juridical Sciences
+    city: Kolkata
+    state: West Bengal
+    rank: 4
+    ownership: government
+    admission: CLAT
+  - slug: law-gujarat-national-law-university-gandhinagar
+    name: Gujarat National Law University
+    city: Gandhinagar
+    state: Gujarat
+    rank: 5
+    ownership: government
+    admission: CLAT
+  - slug: law-jamia-millia-islamia-new-delhi
+    name: Jamia Millia Islamia
+    city: New Delhi
+    state: Delhi
+    rank: 8
+    ownership: government
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-aligarh-muslim-university-aligarh
+    name: Aligarh Muslim University
+    city: Aligarh
+    state: Uttar Pradesh
+    rank: 9
+    ownership: government
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-babasaheb-bhimrao-ambedkar-university-lucknow
+    name: Babasaheb Bhimrao Ambedkar University
+    city: Lucknow
+    state: Uttar Pradesh
+    rank: 12
+    ownership: government
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-cochin-university-of-science-and-technology-kochi
+    name: Cochin University of Science and Technology
+    city: Kochi
+    state: Kerala
+    rank: 13
+    ownership: government
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-national-law-university-odisha-cuttack
+    name: National Law University Odisha
+    city: Cuttack
+    state: Odisha
+    rank: 15
+    ownership: government
+    admission: CLAT
+  - slug: law-symbiosis-law-school-pune
+    name: Symbiosis Law School
+    city: Pune
+    state: Maharashtra
+    rank: 7
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-siksha-o-anusandhan-bhubaneswar
+    name: Siksha 'O' Anusandhan
+    city: Bhubaneswar
+    state: Odisha
+    rank: 10
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-sastra-deemed-university-thanjavur
+    name: SASTRA Deemed University
+    city: Thanjavur
+    state: Tamil Nadu
+    rank: 11
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-kalinga-institute-of-industrial-technology-bhubaneswar
+    name: Kalinga Institute of Industrial Technology
+    city: Bhubaneswar
+    state: Odisha
+    rank: 14
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-upes-dehradun
+    name: UPES
+    city: Dehradun
+    state: Uttarakhand
+    rank: 18
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-saveetha-institute-of-medical-and-technical-sciences-chennai
+    name: Saveetha Institute of Medical and Technical Sciences
+    city: Chennai
+    state: Tamil Nadu
+    rank: 19
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-alliance-university-bengaluru
+    name: Alliance University
+    city: Bengaluru
+    state: Karnataka
+    rank: 20
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-christ-university-bengaluru
+    name: Christ University
+    city: Bengaluru
+    state: Karnataka
+    rank: 24
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-srm-institute-of-science-and-technology-chennai
+    name: SRM Institute of Science and Technology
+    city: Chennai
+    state: Tamil Nadu
+    rank: 25
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.
+  - slug: law-lovely-professional-university-phagwara
+    name: Lovely Professional University
+    city: Phagwara
+    state: Punjab
+    rank: 26
+    ownership: private
+    admission: The university's own entrance test or merit. Check the current admission notice.

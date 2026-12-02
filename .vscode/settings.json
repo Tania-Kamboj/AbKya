@@ -1,0 +1,9 @@
+{
+  // Hide folders that are created automatically, so only real source files are visible.
+  "files.exclude": {
+    "**/dist": true,
+    "apps/web/dev-dist": true,
+    "apps/web/public/data": true
+  },
+  "explorer.compactFolders": false
+}

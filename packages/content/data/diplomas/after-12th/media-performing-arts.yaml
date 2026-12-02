@@ -1,0 +1,603 @@
+# Diplomas after-12th: Media & Performing Arts
+# One list. Each course starts with "- slug:".
+
+- slug: dip-animation-vfx
+  name: Diploma in Animation and VFX
+  shortName: Animation & VFX
+  summary: A diploma in animation and visual effects. Leads to work such as animator and VFX assistant.
+  aliases: []
+  interests:
+    - animation
+    - films
+  bestIf:
+    - You are interested in animation and films
+    - You want to work as animator or VFX assistant
+  notForYouIf: []
+  coreSubjects:
+    - Drawing
+    - 2D animation
+    - 3D
+    - Compositing
+  careers:
+    - title: Animator
+    - title: VFX assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry:
+    - degree: bsc-animation
+      joinYear: 2nd year
+      yearsLeft: Usually 2 years
+      requirements:
+        - Pass a recognised diploma that the university accepts
+      admission: Only some universities offer lateral entry.
+
+- slug: dip-dance
+  name: Diploma in Dance
+  shortName: Dance
+  summary: A diploma in dance training and choreography. Leads to work such as dancer and dance instructor.
+  aliases: []
+  interests:
+    - dance
+  bestIf:
+    - You are interested in dance
+    - You want to work as dancer or dance instructor
+  notForYouIf: []
+  coreSubjects:
+    - Technique
+    - Choreography
+    - Fitness
+    - Performance
+  careers:
+    - title: Dancer
+    - title: Dance instructor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-film-making
+  name: Diploma in Film Making
+  shortName: Film Making
+  summary: A diploma in making short films and videos. Leads to work such as assistant director and camera assistant.
+  aliases: []
+  interests:
+    - films
+    - stories
+  bestIf:
+    - You are interested in films and stories
+    - You want to work as assistant director or camera assistant
+  notForYouIf: []
+  coreSubjects:
+    - Direction
+    - Camera
+    - Editing
+    - Script
+  careers:
+    - title: Assistant director
+    - title: Camera assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-game-development
+  name: Diploma in Game Development
+  shortName: Game Development
+  summary: A diploma in building simple video games. Leads to work such as game developer assistant and game tester.
+  aliases: []
+  interests:
+    - games
+    - coding
+  bestIf:
+    - You are interested in games and coding
+    - You want to work as game developer assistant or game tester
+  notForYouIf: []
+  coreSubjects:
+    - Game engines
+    - Scripting
+    - Art basics
+    - Testing
+  careers:
+    - title: Game developer assistant
+    - title: Game tester
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-journalism
+  name: Diploma in Journalism
+  shortName: Journalism
+  summary: A diploma in reporting and writing news. Leads to work such as reporter and sub-editor.
+  aliases: []
+  interests:
+    - news
+    - writing
+  bestIf:
+    - You are interested in news and writing
+    - You want to work as reporter or sub-editor
+  notForYouIf: []
+  coreSubjects:
+    - Reporting
+    - Editing
+    - Media law
+    - Digital news
+  careers:
+    - title: Reporter
+    - title: Sub-editor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-mass-communication
+  name: Diploma in Mass Communication
+  shortName: Mass Communication
+  summary: A diploma in print, radio, TV and online media. Leads to work such as media assistant and content writer.
+  aliases: []
+  interests:
+    - media
+    - communication
+  bestIf:
+    - You are interested in media and communication
+    - You want to work as media assistant or content writer
+  notForYouIf: []
+  coreSubjects:
+    - Communication
+    - Journalism
+    - Advertising
+    - Production
+  careers:
+    - title: Media assistant
+    - title: Content writer
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-music
+  name: Diploma in Music
+  shortName: Music
+  summary: A diploma in singing or playing an instrument. Leads to work such as musician and music instructor.
+  aliases: []
+  interests:
+    - music
+  bestIf:
+    - You are interested in music
+    - You want to work as musician or music instructor
+  notForYouIf: []
+  coreSubjects:
+    - Practice
+    - Theory
+    - Performance
+    - Recording basics
+  careers:
+    - title: Musician
+    - title: Music instructor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-photography
+  name: Diploma in Photography
+  shortName: Photography
+  summary: A diploma in camera skills and photo editing. Leads to work such as photographer and photo editor.
+  aliases: []
+  interests:
+    - photography
+  bestIf:
+    - You are interested in photography
+    - You want to work as photographer or photo editor
+  notForYouIf: []
+  coreSubjects:
+    - Camera
+    - Lighting
+    - Editing
+    - Studio work
+  careers:
+    - title: Photographer
+    - title: Photo editor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-public-relations
+  name: Diploma in Advertising and Public Relations
+  shortName: Public Relations
+  summary: A diploma in campaigns and press communication. Leads to work such as PR assistant and copywriter.
+  aliases: []
+  interests:
+    - ads
+    - communication
+  bestIf:
+    - You are interested in ads and communication
+    - You want to work as PR assistant or copywriter
+  notForYouIf: []
+  coreSubjects:
+    - Copywriting
+    - Media relations
+    - Campaigns
+    - Social media
+  careers:
+    - title: PR assistant
+    - title: Copywriter
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-radio-anchoring
+  name: Diploma in Radio Jockeying and Anchoring
+  shortName: Anchoring & RJ
+  summary: A diploma in speaking on radio, stage and video. Leads to work such as radio jockey and anchor.
+  aliases: []
+  interests:
+    - speaking
+    - media
+  bestIf:
+    - You are interested in speaking and media
+    - You want to work as radio jockey or anchor
+  notForYouIf: []
+  coreSubjects:
+    - Voice training
+    - Script
+    - Interviewing
+    - Production
+  careers:
+    - title: Radio jockey
+    - title: Anchor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-sound-engineering
+  name: Diploma in Sound Engineering
+  shortName: Sound Engineering
+  summary: A diploma in recording and mixing audio. Leads to work such as sound assistant and audio editor.
+  aliases: []
+  interests:
+    - sound
+    - music
+  bestIf:
+    - You are interested in sound and music
+    - You want to work as sound assistant or audio editor
+  notForYouIf: []
+  coreSubjects:
+    - Acoustics
+    - Recording
+    - Mixing
+    - Equipment
+  careers:
+    - title: Sound assistant
+    - title: Audio editor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-theatre
+  name: Diploma in Theatre Arts
+  shortName: Theatre Arts
+  summary: A diploma in acting and stage work. Leads to work such as actor and theatre assistant.
+  aliases: []
+  interests:
+    - acting
+    - stage
+  bestIf:
+    - You are interested in acting and stage
+    - You want to work as actor or theatre assistant
+  notForYouIf: []
+  coreSubjects:
+    - Acting
+    - Voice
+    - Stagecraft
+    - Improvisation
+  careers:
+    - title: Actor
+    - title: Theatre assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-video-editing
+  name: Diploma in Video Editing
+  shortName: Video Editing
+  summary: A diploma in cutting and finishing videos. Leads to work such as video editor and content creator.
+  aliases: []
+  interests:
+    - video
+    - editing
+  bestIf:
+    - You are interested in video and editing
+    - You want to work as video editor or content creator
+  notForYouIf: []
+  coreSubjects:
+    - Editing software
+    - Sound
+    - Colour
+    - Storytelling
+  careers:
+    - title: Video editor
+    - title: Content creator
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Media & Performing Arts
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

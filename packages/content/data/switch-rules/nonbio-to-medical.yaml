@@ -1,0 +1,23 @@
+slug: nonbio-to-medical
+from:
+  - pcm
+  - commerce
+  - commerce-maths
+  - arts
+to: medical
+toLabel: MBBS and BDS
+verdict: extra-step
+explanation: NEET needs Physics, Chemistry, Biology and English at Class 12 level.
+steps:
+  - Read the current NMC rules on adding subjects after Class 12.
+  - Complete the missing subjects through a recognised board only if NMC accepts that route.
+status: draft
+sources:
+  - label: National Medical Commission
+    url: https://www.nmc.org.in
+    type: regulator
+  - label: National Institute of Open Schooling
+    url: https://www.nios.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

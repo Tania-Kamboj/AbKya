@@ -1,0 +1,158 @@
+# Degrees: professional
+# One list. Each course starts with "- slug:".
+
+- slug: ca
+  name: Chartered Accountancy (CA)
+  shortName: Chartered Accountancy
+  summary: A degree in accounting, audit and tax. Leads to work such as chartered accountant and auditor.
+  aliases: []
+  interests:
+    - accounts
+    - law
+  bestIf:
+    - You are interested in accounts and law
+    - You want to work as chartered accountant or auditor
+  notForYouIf: []
+  coreSubjects:
+    - Accounting
+    - Audit
+    - Taxation
+    - Corporate law
+  careers:
+    - title: Chartered accountant
+    - title: Auditor
+  status: draft
+  sources:
+    - label: Institute of Chartered Accountants of India
+      url: https://www.icai.org
+      type: regulator
+    - label: Institute of Company Secretaries of India
+      url: https://www.icsi.edu
+      type: regulator
+    - label: Institute of Cost Accountants of India
+      url: https://icmai.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: professional
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: About 4 to 5 years
+  eligibility: Class 12 pass in any stream. Register with the institute and clear its levels in order.
+  entranceExams: []
+  otherEntrance:
+    - Entry tests held by the institute
+  governmentExamsAfter:
+    - Accounts officer and audit posts
+    - Company law and finance posts
+  higherStudies:
+    - Can be studied alongside B.Com or another degree
+
+- slug: cma
+  name: Cost and Management Accountancy (CMA)
+  shortName: Cost & Management Accountancy
+  summary: A degree in costing and financial decisions. Leads to work such as cost accountant and finance manager.
+  aliases: []
+  interests:
+    - costing
+    - finance
+  bestIf:
+    - You are interested in costing and finance
+    - You want to work as cost accountant or finance manager
+  notForYouIf: []
+  coreSubjects:
+    - Cost accounting
+    - Financial management
+    - Taxation
+    - Strategy
+  careers:
+    - title: Cost accountant
+    - title: Finance manager
+  status: draft
+  sources:
+    - label: Institute of Chartered Accountants of India
+      url: https://www.icai.org
+      type: regulator
+    - label: Institute of Company Secretaries of India
+      url: https://www.icsi.edu
+      type: regulator
+    - label: Institute of Cost Accountants of India
+      url: https://icmai.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: professional
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: About 4 to 5 years
+  eligibility: Class 12 pass in any stream. Register with the institute and clear its levels in order.
+  entranceExams: []
+  otherEntrance:
+    - Entry tests held by the institute
+  governmentExamsAfter:
+    - Accounts officer and audit posts
+    - Company law and finance posts
+  higherStudies:
+    - Can be studied alongside B.Com or another degree
+
+- slug: cs
+  name: Company Secretary (CS)
+  shortName: Company Secretary
+  summary: A degree in company law and compliance. Leads to work such as company secretary and compliance officer.
+  aliases: []
+  interests:
+    - law
+    - business
+  bestIf:
+    - You are interested in law and business
+    - You want to work as company secretary or compliance officer
+  notForYouIf: []
+  coreSubjects:
+    - Company law
+    - Governance
+    - Securities law
+    - Tax
+  careers:
+    - title: Company secretary
+    - title: Compliance officer
+  status: draft
+  sources:
+    - label: Institute of Chartered Accountants of India
+      url: https://www.icai.org
+      type: regulator
+    - label: Institute of Company Secretaries of India
+      url: https://www.icsi.edu
+      type: regulator
+    - label: Institute of Cost Accountants of India
+      url: https://icmai.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: professional
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: About 4 to 5 years
+  eligibility: Class 12 pass in any stream. Register with the institute and clear its levels in order.
+  entranceExams: []
+  otherEntrance:
+    - Entry tests held by the institute
+  governmentExamsAfter:
+    - Accounts officer and audit posts
+    - Company law and finance posts
+  higherStudies:
+    - Can be studied alongside B.Com or another degree

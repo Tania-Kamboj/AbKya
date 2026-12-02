@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AbKyaKarun?">
+  <rect width="64" height="64" rx="18" fill="#0D0F0C"/>
+  <!-- map contour lines around the question: the land of options -->
+  <g fill="none" stroke="#EDE8DC" stroke-linecap="round">
+    <path d="M13.2 10.8 A23 23 0 0 1 50.8 10.8" stroke-width="1.4" opacity="0.14"/>
+    <path d="M15.1 17.8 A18 18 0 0 1 48.9 17.8" stroke-width="1.6" opacity="0.3"/>
+  </g>
+  <!-- the question: "ab kya karun?" -->
+  <path d="M20 24 A12 12 0 1 1 41.2 31.7" fill="none" stroke="#EDE8DC" stroke-width="5" stroke-linecap="round"/>
+  <!-- ...turns into a dotted route -->
+  <path d="M41.2 31.7 Q33.5 36 32.5 45" fill="none" stroke="#C8F560" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="0.1 5.6"/>
+  <!-- ...that ends at your point on the map -->
+  <circle cx="32.5" cy="53" r="7" fill="none" stroke="#C8F560" stroke-width="1.4" opacity="0.4"/>
+  <circle cx="32.5" cy="53" r="4" fill="#C8F560"/>
+</svg>

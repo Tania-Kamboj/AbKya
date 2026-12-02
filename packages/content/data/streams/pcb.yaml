@@ -1,0 +1,83 @@
+slug: pcb
+name: Science with Biology (PCB)
+shortName: PCB
+aliases:
+  - medical stream
+  - bio
+  - doctor stream
+summary: Physics, Chemistry and Biology. Leads to medicine, nursing, pharmacy, agriculture and life
+  sciences.
+bestIf:
+  - You enjoy learning about the human body, plants and animals
+  - You want to work in healthcare
+notForYouIf:
+  - You dislike memorising detail
+  - You want engineering through JEE, which needs Maths
+interests:
+  - biology
+  - healthcare
+  - doctor
+  - nature
+  - farming
+subjects:
+  compulsory:
+    - Physics
+    - Chemistry
+    - Biology
+    - English
+  optional:
+    - Psychology
+    - Physical Education
+    - Computer Science
+    - Home Science
+coreTopics:
+  - subject: Physics
+    topics:
+      - Mechanics
+      - Heat and thermodynamics
+      - Electricity and magnetism
+      - Optics
+      - Modern physics
+  - subject: Chemistry
+    topics:
+      - Physical chemistry
+      - Organic chemistry
+      - Inorganic chemistry
+  - subject: Biology
+    topics:
+      - Cell biology
+      - Human physiology
+      - Plant physiology
+      - Genetics and evolution
+      - Ecology
+examsToPrepare:
+  - neet-ug
+  - cuet-ug
+degreeCategories:
+  - medical
+  - nursing-allied
+  - agriculture
+  - law
+  - design
+  - commerce-management
+  - arts-humanities
+  - media
+careers:
+  - title: Doctor or dentist
+    description: Diagnoses and treats patients.
+  - title: Nurse
+    description: Cares for patients in hospitals and communities.
+  - title: Pharmacist
+    description: Works with medicines and their safe use.
+  - title: Agriculture officer
+    description: Supports farmers and crop research.
+status: draft
+sources:
+  - label: CBSE curriculum
+    url: https://cbseacademic.nic.in
+    type: regulator
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+lastVerified: null
+verifiedBy: null

@@ -1,0 +1,89 @@
+slug: pcmb
+name: Science with Maths and Biology (PCMB)
+shortName: PCMB
+aliases:
+  - pcm and pcb
+  - both maths and bio
+summary: All four sciences. Keeps both engineering and medical routes open, with a heavier study load.
+bestIf:
+  - You like both Maths and Biology
+  - You can manage one extra major subject
+notForYouIf:
+  - You already know you want only one side
+  - You struggle to manage heavy workloads
+interests:
+  - biology
+  - maths
+  - research
+  - healthcare
+  - technology
+subjects:
+  compulsory:
+    - Physics
+    - Chemistry
+    - Mathematics
+    - Biology
+    - English
+  optional:
+    - Physical Education
+    - Computer Science
+coreTopics:
+  - subject: Physics
+    topics:
+      - Mechanics
+      - Heat and thermodynamics
+      - Electricity and magnetism
+      - Optics
+      - Modern physics
+  - subject: Chemistry
+    topics:
+      - Physical chemistry
+      - Organic chemistry
+      - Inorganic chemistry
+  - subject: Mathematics
+    topics:
+      - Algebra
+      - Calculus
+      - Coordinate geometry
+      - Vectors and 3D geometry
+      - Probability
+  - subject: Biology
+    topics:
+      - Cell biology
+      - Human physiology
+      - Plant physiology
+      - Genetics and evolution
+      - Ecology
+examsToPrepare:
+  - jee-main
+  - neet-ug
+  - cuet-ug
+  - nda
+degreeCategories:
+  - engineering-technology
+  - medical
+  - nursing-allied
+  - pure-sciences
+  - agriculture
+  - architecture-planning
+  - computer-applications
+  - law
+  - design
+  - commerce-management
+  - arts-humanities
+  - media
+careers:
+  - title: Doctor or engineer
+    description: Both routes stay open until you choose an entrance exam.
+  - title: Biotechnology researcher
+    description: Uses biology with data and technology.
+status: draft
+sources:
+  - label: CBSE curriculum
+    url: https://cbseacademic.nic.in
+    type: regulator
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+lastVerified: null
+verifiedBy: null

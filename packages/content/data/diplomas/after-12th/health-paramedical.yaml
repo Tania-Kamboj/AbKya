@@ -1,0 +1,734 @@
+# Diplomas after-12th: Health & Paramedical
+# One list. Each course starts with "- slug:".
+
+- aliases:
+    - pharmacy
+    - medical store
+  notForYouIf: []
+  eligibleStreams:
+    - pcb
+    - pcmb
+    - pcm
+  entranceExams: []
+  governmentExamsAfter:
+    - Government pharmacist recruitment
+  interests:
+    - medicines
+  slug: d-pharm
+  name: Diploma in Pharmacy
+  shortName: D.Pharm
+  level: after-12th
+  duration: 2 years plus practical training
+  summary: A diploma to work as a pharmacist, with later entry options into B.Pharm.
+  bestIf:
+    - You like medicines and Chemistry
+  eligibility: Class 12 with Physics, Chemistry and Biology or Mathematics.
+  admissionRoute: State counselling or institute admission.
+  coreSubjects:
+    - Pharmaceutics
+    - Pharmaceutical chemistry
+    - Pharmacology
+    - Hospital pharmacy
+  careers:
+    - title: Pharmacist
+      description: After completing training, the required exit exam and registration.
+  sources:
+    - label: Pharmacy Council of India
+      url: https://www.pci.nic.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Health & Paramedical
+  lateralEntry:
+    - degree: bpharm
+      joinYear: 2nd year
+      yearsLeft: 3 years
+      requirements:
+        - Pass D.Pharm from a Pharmacy Council of India approved institute
+        - Meet the Class 12 subject and marks rules of the university
+      admission: University or state lateral entry admission.
+
+- slug: dip-anaesthesia
+  name: Diploma in Anaesthesia Technology
+  shortName: Anaesthesia Technician
+  summary: A diploma in anaesthesia equipment support. Leads to work such as anaesthesia technician and ICU assistant.
+  aliases: []
+  interests:
+    - health
+    - equipment
+  bestIf:
+    - You are interested in health and equipment
+    - You want to work as anaesthesia technician or ICU assistant
+  notForYouIf: []
+  coreSubjects:
+    - Physiology
+    - Equipment
+    - Monitoring
+    - Practicals
+  careers:
+    - title: Anaesthesia technician
+    - title: ICU assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-anm
+  name: Auxiliary Nurse Midwifery (ANM)
+  shortName: ANM
+  summary: A diploma in basic nursing and mother and child care. Leads to work such as auxiliary nurse and
+    community health worker.
+  aliases: []
+  interests:
+    - nursing
+    - care
+  bestIf:
+    - You are interested in nursing and care
+    - You want to work as auxiliary nurse or community health worker
+  notForYouIf: []
+  coreSubjects:
+    - Community health
+    - Midwifery
+    - Nursing basics
+    - Fieldwork
+  careers:
+    - title: Auxiliary nurse
+    - title: Community health worker
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-blood-bank
+  name: Diploma in Blood Transfusion Technology
+  shortName: Blood Bank Technician
+  summary: A diploma in collecting and testing blood. Leads to work such as blood bank technician and lab assistant.
+  aliases: []
+  interests:
+    - laboratory
+    - health
+  bestIf:
+    - You are interested in laboratory and health
+    - You want to work as blood bank technician or lab assistant
+  notForYouIf: []
+  coreSubjects:
+    - Haematology
+    - Blood banking
+    - Safety
+    - Practicals
+  careers:
+    - title: Blood bank technician
+    - title: Lab assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-cardiac
+  name: Diploma in ECG and Cardiac Technology
+  shortName: ECG Technician
+  summary: A diploma in heart tests. Leads to work such as ECG technician and cardiac assistant.
+  aliases: []
+  interests:
+    - heart
+    - health
+  bestIf:
+    - You are interested in heart and health
+    - You want to work as ECG technician or cardiac assistant
+  notForYouIf: []
+  coreSubjects:
+    - Heart anatomy
+    - ECG
+    - Stress testing
+    - Practicals
+  careers:
+    - title: ECG technician
+    - title: Cardiac assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-dental-hygienist
+  name: Diploma in Dental Hygiene
+  shortName: Dental Hygienist
+  summary: A diploma in teeth cleaning and dental care support. Leads to work such as dental hygienist and
+    clinic assistant.
+  aliases: []
+  interests:
+    - dental
+    - health
+  bestIf:
+    - You are interested in dental and health
+    - You want to work as dental hygienist or clinic assistant
+  notForYouIf: []
+  coreSubjects:
+    - Dental anatomy
+    - Oral hygiene
+    - Sterilisation
+    - Practicals
+  careers:
+    - title: Dental hygienist
+    - title: Clinic assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-dental-mechanic
+  name: Diploma in Dental Mechanics
+  shortName: Dental Mechanic
+  summary: A diploma in making dentures and crowns. Leads to work such as dental technician and lab owner.
+  aliases: []
+  interests:
+    - craft
+    - dental
+  bestIf:
+    - You are interested in craft and dental
+    - You want to work as dental technician or lab owner
+  notForYouIf: []
+  coreSubjects:
+    - Dental materials
+    - Prosthetics
+    - Lab work
+    - Practicals
+  careers:
+    - title: Dental technician
+    - title: Lab owner
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-dialysis
+  name: Diploma in Dialysis Technology
+  shortName: Dialysis Technician
+  summary: A diploma in running dialysis for patients. Leads to work such as dialysis technician and unit assistant.
+  aliases: []
+  interests:
+    - health
+    - care
+  bestIf:
+    - You are interested in health and care
+    - You want to work as dialysis technician or unit assistant
+  notForYouIf: []
+  coreSubjects:
+    - Kidney basics
+    - Dialysis machines
+    - Infection control
+    - Practicals
+  careers:
+    - title: Dialysis technician
+    - title: Unit assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-emt
+  name: Diploma in Emergency Medical Technology
+  shortName: Emergency Medical Technician
+  summary: A diploma in ambulance and emergency care. Leads to work such as emergency medical technician and
+    ambulance assistant.
+  aliases: []
+  interests:
+    - emergency
+    - health
+  bestIf:
+    - You are interested in emergency and health
+    - You want to work as emergency medical technician or ambulance assistant
+  notForYouIf: []
+  coreSubjects:
+    - First aid
+    - Trauma care
+    - Life support
+    - Practicals
+  careers:
+    - title: Emergency medical technician
+    - title: Ambulance assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-nutrition
+  name: Diploma in Nutrition and Dietetics
+  shortName: Nutrition & Dietetics
+  summary: A diploma in diet planning support. Leads to work such as diet assistant and wellness advisor.
+  aliases: []
+  interests:
+    - food
+    - health
+  bestIf:
+    - You are interested in food and health
+    - You want to work as diet assistant or wellness advisor
+  notForYouIf: []
+  coreSubjects:
+    - Nutrition
+    - Food science
+    - Diet planning
+    - Internship
+  careers:
+    - title: Diet assistant
+    - title: Wellness advisor
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 1 year
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-ophthalmic
+  name: Diploma in Ophthalmic Technology
+  shortName: Ophthalmic Assistant
+  summary: A diploma in eye testing support. Leads to work such as ophthalmic assistant and optical dispenser.
+  aliases: []
+  interests:
+    - eyes
+    - health
+  bestIf:
+    - You are interested in eyes and health
+    - You want to work as ophthalmic assistant or optical dispenser
+  notForYouIf: []
+  coreSubjects:
+    - Optics
+    - Eye anatomy
+    - Refraction
+    - Practicals
+  careers:
+    - title: Ophthalmic assistant
+    - title: Optical dispenser
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry:
+    - degree: bsc-optometry
+      joinYear: 2nd year
+      yearsLeft: Usually 2 to 3 years
+      requirements:
+        - Pass the diploma from a recognised institute
+        - Class 12 science as required by the university
+      admission: University admission, where lateral entry is offered.
+
+- slug: dip-ot-technician
+  name: Diploma in Operation Theatre Technology
+  shortName: OT Technician
+  summary: A diploma in helping surgical teams. Leads to work such as OT technician and surgical assistant.
+  aliases: []
+  interests:
+    - surgery
+    - health
+  bestIf:
+    - You are interested in surgery and health
+    - You want to work as OT technician or surgical assistant
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Sterilisation
+    - Instruments
+    - Practicals
+  careers:
+    - title: OT technician
+    - title: Surgical assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry:
+    - degree: bsc-ott
+      joinYear: 2nd year
+      yearsLeft: Usually 2 to 3 years
+      requirements:
+        - Pass the diploma from a recognised institute
+        - Class 12 science as required by the university
+      admission: University admission, where lateral entry is offered.
+
+- slug: dip-physiotherapy
+  name: Diploma in Physiotherapy Assistance
+  shortName: Physiotherapy Assistant
+  summary: A diploma in assisting physiotherapists. Leads to work such as physiotherapy assistant and rehab aide.
+  aliases: []
+  interests:
+    - therapy
+    - health
+  bestIf:
+    - You are interested in therapy and health
+    - You want to work as physiotherapy assistant or rehab aide
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Exercise
+    - Equipment
+    - Practicals
+  careers:
+    - title: Physiotherapy assistant
+    - title: Rehab aide
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- slug: dip-radiology
+  name: Diploma in Radiology and Imaging Technology
+  shortName: Radiology Technician
+  summary: A diploma in taking X-rays and scans. Leads to work such as X-ray technician and imaging assistant.
+  aliases: []
+  interests:
+    - imaging
+    - health
+  bestIf:
+    - You are interested in imaging and health
+    - You want to work as X-ray technician or imaging assistant
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Radiography
+    - Radiation safety
+    - Practicals
+  careers:
+    - title: X-ray technician
+    - title: Imaging assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: Usually 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry:
+    - degree: bsc-radiology
+      joinYear: 2nd year
+      yearsLeft: Usually 2 to 3 years
+      requirements:
+        - Pass the diploma from a recognised institute
+        - Class 12 science as required by the university
+      admission: University admission, where lateral entry is offered.
+
+- slug: dip-sanitary-inspector
+  name: Diploma in Health and Sanitary Inspection
+  shortName: Sanitary Inspector
+  summary: A diploma in public health and hygiene checks. Leads to work such as health inspector and sanitation
+    supervisor.
+  aliases: []
+  interests:
+    - public health
+  bestIf:
+    - You are interested in public health
+    - You want to work as health inspector or sanitation supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Public health
+    - Sanitation
+    - Food safety
+    - Fieldwork
+  careers:
+    - title: Health inspector
+    - title: Sanitation supervisor
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Health & Paramedical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 1 to 2 years
+  eligibility: Class 12 with Physics, Chemistry and Biology at most institutes. Choose only recognised courses.
+  admissionRoute: State paramedical entrance or institute admission.
+  entranceExams: []
+  governmentExamsAfter:
+    - Government hospital technician recruitment
+  lateralEntry: []
+
+- aliases:
+    - lab technician
+    - pathology
+  notForYouIf: []
+  eligibleStreams:
+    - pcb
+    - pcmb
+  entranceExams: []
+  governmentExamsAfter:
+    - Government lab technician recruitment
+  interests:
+    - healthcare
+    - laboratory
+  slug: dmlt
+  name: Diploma in Medical Laboratory Technology
+  shortName: DMLT
+  level: after-12th
+  duration: Usually 2 years
+  summary: Learn to run medical tests in pathology and diagnostic labs.
+  bestIf:
+    - You like careful lab work
+  eligibility: Class 12 with science including Biology at most institutes.
+  admissionRoute: State paramedical entrance or institute admission. Choose only recognised institutes.
+  coreSubjects:
+    - Haematology
+    - Clinical biochemistry
+    - Microbiology
+    - Pathology
+  careers:
+    - title: Lab technician
+      description: Works in hospitals and diagnostic centres.
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Health & Paramedical
+  lateralEntry:
+    - degree: bsc-mlt
+      joinYear: 2nd year
+      yearsLeft: Usually 2 to 3 years
+      requirements:
+        - Pass DMLT with Class 12 science
+        - Only universities that offer lateral entry accept diploma holders
+      admission: University admission. Confirm lateral entry is offered before you apply.
+
+- aliases:
+    - nursing
+    - nurse
+  notForYouIf: []
+  eligibleStreams:
+    - pcb
+    - pcmb
+    - arts
+    - commerce
+  entranceExams: []
+  governmentExamsAfter:
+    - State health department nurse recruitment
+  interests:
+    - healthcare
+    - care
+  slug: gnm
+  name: General Nursing and Midwifery
+  shortName: GNM
+  level: after-12th
+  duration: 3 years
+  summary: A nursing diploma with hospital and community training.
+  bestIf:
+    - You want to work in patient care
+  eligibility: Class 12 pass with English. Science is preferred; the accepted streams and rules depend on Indian
+    Nursing Council and state norms.
+  admissionRoute: State or institute admission.
+  coreSubjects:
+    - Nursing foundations
+    - Medical-surgical nursing
+    - Midwifery
+    - Community health
+  careers:
+    - title: Staff nurse
+      description: After registration with a State Nursing Council.
+  sources:
+    - label: Indian Nursing Council
+      url: https://www.indiannursingcouncil.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Health & Paramedical
+  lateralEntry:
+    - degree: post-basic-bsc-nursing
+      joinYear: Post Basic course (after GNM)
+      yearsLeft: 2 years
+      requirements:
+        - Pass GNM
+        - Registration with a State Nursing Council
+        - Work experience where the university asks for it
+      admission: State or university entrance test.

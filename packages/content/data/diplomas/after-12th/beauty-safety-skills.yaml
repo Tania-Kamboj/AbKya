@@ -1,0 +1,173 @@
+# Diplomas after-12th: Beauty, Safety & Skills
+# One list. Each course starts with "- slug:".
+
+- slug: dip-cosmetology
+  name: Diploma in Cosmetology
+  shortName: Cosmetology
+  summary: A diploma in skin, hair and beauty services. Leads to work such as beautician and salon owner.
+  aliases: []
+  interests:
+    - beauty
+  bestIf:
+    - You are interested in beauty
+    - You want to work as beautician or salon owner
+  notForYouIf: []
+  coreSubjects:
+    - Skin care
+    - Hair
+    - Hygiene
+    - Salon management
+  careers:
+    - title: Beautician
+    - title: Salon owner
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Beauty, Safety & Skills
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-fire-safety
+  name: Diploma in Fire and Industrial Safety
+  shortName: Fire & Safety
+  summary: A diploma in preventing accidents and fire response. Leads to work such as safety supervisor and fire
+    officer assistant.
+  aliases: []
+  interests:
+    - safety
+  bestIf:
+    - You are interested in safety
+    - You want to work as safety supervisor or fire officer assistant
+  notForYouIf: []
+  coreSubjects:
+    - Fire science
+    - Safety law
+    - First aid
+    - Drills
+  careers:
+    - title: Safety supervisor
+    - title: Fire officer assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Beauty, Safety & Skills
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-hair-styling
+  name: Diploma in Hair Design
+  shortName: Hair Styling
+  summary: A diploma in cutting, colouring and styling hair. Leads to work such as hair stylist and salon supervisor.
+  aliases: []
+  interests:
+    - hair
+    - style
+  bestIf:
+    - You are interested in hair and style
+    - You want to work as hair stylist or salon supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Cutting
+    - Colouring
+    - Styling
+    - Hygiene
+  careers:
+    - title: Hair stylist
+    - title: Salon supervisor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Beauty, Safety & Skills
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-makeup
+  name: Diploma in Makeup Artistry
+  shortName: Makeup Artistry
+  summary: A diploma in bridal, fashion and film makeup. Leads to work such as makeup artist and freelancer.
+  aliases: []
+  interests:
+    - makeup
+    - art
+  bestIf:
+    - You are interested in makeup and art
+    - You want to work as makeup artist or freelancer
+  notForYouIf: []
+  coreSubjects:
+    - Skin basics
+    - Bridal makeup
+    - Special effects
+    - Portfolio
+  careers:
+    - title: Makeup artist
+    - title: Freelancer
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Beauty, Safety & Skills
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

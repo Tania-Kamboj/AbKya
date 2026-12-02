@@ -1,0 +1,44 @@
+aliases:
+  - iit
+  - iit entrance
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcmb
+subjects:
+  - Physics
+  - Chemistry
+  - Mathematics
+interests:
+  - engineering
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: jee-advanced
+name: JEE Advanced
+shortName: JEE Advanced
+fullName: Joint Entrance Examination (Advanced)
+summary: The exam for admission to the IITs. Only top JEE Main candidates can write it.
+conductingBody: One of the IITs, under the Joint Admission Board
+officialWebsite: https://jeeadv.ac.in
+scope: national
+levels:
+  - after-12th
+frequency: Once a year
+usualMonths: Usually May or June. Check the official site.
+mode: Computer-based, two papers
+eligibility: Qualify through JEE Main and meet the age, attempt and Class 12 conditions in the brochure.
+bestIf:
+  - "You want to pursue engineering or science courses at the IITs"
+prepStrategy:
+  - Build strong concepts before attempting hard problems.
+  - Practise past papers; the question style changes every year.
+status: draft
+sources:
+  - label: JEE Advanced official website
+    url: https://jeeadv.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

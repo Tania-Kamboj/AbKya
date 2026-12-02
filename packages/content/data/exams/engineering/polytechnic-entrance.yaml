@@ -1,0 +1,43 @@
+aliases:
+  - jeecup
+  - dcece
+  - polycet
+  - polytechnic
+notForYouIf: []
+eligibleStreams: []
+subjects: []
+interests:
+  - engineering
+  - technical
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: polytechnic-entrance
+name: State Polytechnic Entrance Exams
+shortName: Polytechnic Entrance
+fullName: State-level polytechnic entrance examinations
+summary: State exams or counselling for polytechnic diplomas after Class 10, such as JEECUP in Uttar
+  Pradesh.
+conductingBody: State technical education boards
+officialWebsite: https://jeecup.admissions.nic.in
+scope: state
+levels:
+  - after-10th
+frequency: Yearly, state by state
+usualMonths: Applications usually early in the year. Check your state's portal.
+mode: Varies by state
+eligibility: Class 10 passed or appearing, with your state's subject, marks and domicile rules.
+bestIf:
+  - "You want to pursue a technical diploma in engineering after Class 10"
+prepStrategy:
+  - Revise Class 9 and 10 Maths and Science.
+  - Practise your state's previous papers.
+status: draft
+sources:
+  - label: Polytechnic Entrance official website
+    url: https://jeecup.admissions.nic.in
+    type: official
+lastVerified: null
+verifiedBy: null

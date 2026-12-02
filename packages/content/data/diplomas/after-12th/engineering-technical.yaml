@@ -1,0 +1,262 @@
+# Diplomas after-12th: Engineering & Technical
+# One list. Each course starts with "- slug:".
+
+- slug: dip-aircraft-maintenance
+  name: Aircraft Maintenance Engineering Course
+  shortName: Aircraft Maintenance
+  summary: A diploma in maintaining aircraft at DGCA-approved institutes. Leads to work such as maintenance
+    technician and licensed engineer after DGCA exams.
+  aliases: []
+  interests:
+    - aircraft
+    - machines
+  bestIf:
+    - You are interested in aircraft and machines
+    - You want to work as maintenance technician or licensed engineer after DGCA exams
+  notForYouIf: []
+  coreSubjects:
+    - Aircraft systems
+    - Engines
+    - Avionics
+    - Regulations
+  careers:
+    - title: Maintenance technician
+    - title: Licensed engineer after DGCA exams
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Engineering & Technical
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 2 to 3 years
+  eligibility: Class 12 with Physics and Mathematics at most institutes.
+  admissionRoute: Institute admission or state counselling. Choose only approved institutes.
+  entranceExams: []
+  governmentExamsAfter:
+    - Technical posts in government departments
+  lateralEntry: []
+
+- slug: dip-cad-cam
+  name: Diploma in CAD/CAM
+  shortName: CAD/CAM
+  summary: A diploma in computer drawing and machine programming. Leads to work such as CAD operator and CNC
+    programmer.
+  aliases: []
+  interests:
+    - design
+    - machines
+  bestIf:
+    - You are interested in design and machines
+    - You want to work as CAD operator or CNC programmer
+  notForYouIf: []
+  coreSubjects:
+    - Engineering drawing
+    - CAD
+    - CNC
+    - Projects
+  careers:
+    - title: CAD operator
+    - title: CNC programmer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Engineering & Technical
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 1 to 3 years
+  eligibility: Class 12 with Physics and Mathematics at most institutes.
+  admissionRoute: Institute admission or state counselling. Choose only approved institutes.
+  entranceExams: []
+  governmentExamsAfter:
+    - Technical posts in government departments
+  lateralEntry: []
+
+- slug: dip-drone-tech
+  name: Diploma in Drone Technology
+  shortName: Drone Technology
+  summary: A diploma in flying and maintaining drones. Leads to work such as drone operator and drone technician.
+  aliases: []
+  interests:
+    - drones
+    - electronics
+  bestIf:
+    - You are interested in drones and electronics
+    - You want to work as drone operator or drone technician
+  notForYouIf: []
+  coreSubjects:
+    - Flight basics
+    - Electronics
+    - Regulations
+    - Mapping
+  careers:
+    - title: Drone operator
+    - title: Drone technician
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Engineering & Technical
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 1 to 3 years
+  eligibility: Class 12 with Physics and Mathematics at most institutes.
+  admissionRoute: Institute admission or state counselling. Choose only approved institutes.
+  entranceExams: []
+  governmentExamsAfter:
+    - Technical posts in government departments
+  lateralEntry: []
+
+- slug: dip-gis
+  name: Diploma in GIS and Remote Sensing
+  shortName: GIS & Remote Sensing
+  summary: A diploma in digital maps and satellite data. Leads to work such as GIS technician and mapping assistant.
+  aliases: []
+  interests:
+    - maps
+    - computers
+  bestIf:
+    - You are interested in maps and computers
+    - You want to work as GIS technician or mapping assistant
+  notForYouIf: []
+  coreSubjects:
+    - Mapping
+    - GIS software
+    - Satellite images
+    - Projects
+  careers:
+    - title: GIS technician
+    - title: Mapping assistant
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Engineering & Technical
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 1 to 3 years
+  eligibility: Class 12 with Physics and Mathematics at most institutes.
+  admissionRoute: Institute admission or state counselling. Choose only approved institutes.
+  entranceExams: []
+  governmentExamsAfter:
+    - Technical posts in government departments
+  lateralEntry: []
+
+- slug: dip-merchant-navy
+  name: Diploma in Nautical Science (Pre-Sea)
+  shortName: Pre-Sea Marine
+  summary: A diploma in preparation for work at sea. Leads to work such as deck cadet and marine trainee.
+  aliases: []
+  interests:
+    - sea
+    - ships
+  bestIf:
+    - You are interested in sea and ships
+    - You want to work as deck cadet or marine trainee
+  notForYouIf: []
+  coreSubjects:
+    - Navigation
+    - Seamanship
+    - Safety
+    - Practicals
+  careers:
+    - title: Deck cadet
+    - title: Marine trainee
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Engineering & Technical
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 1 year
+  eligibility: Class 12 with Physics and Mathematics at most institutes.
+  admissionRoute: Institute admission or state counselling. Choose only approved institutes.
+  entranceExams: []
+  governmentExamsAfter:
+    - Technical posts in government departments
+  lateralEntry: []
+
+- slug: dip-solar-tech
+  name: Diploma in Solar Energy Technology
+  shortName: Solar Technology
+  summary: A diploma in installing solar power systems. Leads to work such as solar technician and installer.
+  aliases: []
+  interests:
+    - energy
+    - electricity
+  bestIf:
+    - You are interested in energy and electricity
+    - You want to work as solar technician or installer
+  notForYouIf: []
+  coreSubjects:
+    - Electrical basics
+    - Solar panels
+    - Installation
+    - Safety
+  careers:
+    - title: Solar technician
+    - title: Installer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Engineering & Technical
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 1 to 3 years
+  eligibility: Class 12 with Physics and Mathematics at most institutes.
+  admissionRoute: Institute admission or state counselling. Choose only approved institutes.
+  entranceExams: []
+  governmentExamsAfter:
+    - Technical posts in government departments
+  lateralEntry: []

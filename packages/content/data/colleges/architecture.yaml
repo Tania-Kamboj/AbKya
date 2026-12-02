@@ -1,0 +1,155 @@
+slug: architecture
+title: Architecture
+year: 2025
+note: The ranking covers architecture and planning together.
+sources:
+  - label: NIRF 2025 Architecture ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/architecture
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: architecture-indian-institute-of-technology-roorkee-roorkee
+    name: Indian Institute of Technology Roorkee
+    city: Roorkee
+    state: Uttarakhand
+    rank: 1
+    ownership: government
+    admission: JEE Advanced and the architecture aptitude test
+  - slug: architecture-national-institute-of-technology-calicut-kozhikode
+    name: National Institute of Technology Calicut
+    city: Kozhikode
+    state: Kerala
+    rank: 2
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-indian-institute-of-technology-kharagpur-kharagpur
+    name: Indian Institute of Technology Kharagpur
+    city: Kharagpur
+    state: West Bengal
+    rank: 3
+    ownership: government
+    admission: JEE Advanced and the architecture aptitude test
+  - slug: architecture-indian-institute-of-engineering-science-and-technology-shibpur-howrah
+    name: Indian Institute of Engineering Science and Technology, Shibpur
+    city: Howrah
+    state: West Bengal
+    rank: 4
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-jamia-millia-islamia-new-delhi
+    name: Jamia Millia Islamia
+    city: New Delhi
+    state: Delhi
+    rank: 5
+    ownership: government
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-national-institute-of-technology-rourkela-rourkela
+    name: National Institute of Technology Rourkela
+    city: Rourkela
+    state: Odisha
+    rank: 7
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-school-of-planning-and-architecture-new-delhi-new-delhi
+    name: School of Planning and Architecture, New Delhi
+    city: New Delhi
+    state: Delhi
+    rank: 8
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-national-institute-of-technology-tiruchirappalli-tiruchirappalli
+    name: National Institute of Technology Tiruchirappalli
+    city: Tiruchirappalli
+    state: Tamil Nadu
+    rank: 9
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-visvesvaraya-national-institute-of-technology-nagpur
+    name: Visvesvaraya National Institute of Technology
+    city: Nagpur
+    state: Maharashtra
+    rank: 10
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-school-of-planning-and-architecture-bhopal-bhopal
+    name: School of Planning and Architecture, Bhopal
+    city: Bhopal
+    state: Madhya Pradesh
+    rank: 11
+    ownership: government
+    admission: JEE Main Paper 2, through JoSAA
+  - slug: architecture-cept-university-ahmedabad
+    name: CEPT University
+    city: Ahmedabad
+    state: Gujarat
+    rank: 6
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-chandigarh-university-mohali
+    name: Chandigarh University
+    city: Mohali
+    state: Punjab
+    rank: 14
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-srm-institute-of-science-and-technology-chennai
+    name: SRM Institute of Science and Technology
+    city: Chennai
+    state: Tamil Nadu
+    rank: 18
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-bms-college-of-architecture-bengaluru
+    name: BMS College of Architecture
+    city: Bengaluru
+    state: Karnataka
+    rank: 20
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-manipal-university-jaipur-jaipur
+    name: Manipal University Jaipur
+    city: Jaipur
+    state: Rajasthan
+    rank: 21
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-birla-institute-of-technology-mesra-ranchi
+    name: Birla Institute of Technology, Mesra
+    city: Ranchi
+    state: Jharkhand
+    rank: 22
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-lovely-professional-university-phagwara
+    name: Lovely Professional University
+    city: Phagwara
+    state: Punjab
+    rank: 24
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-amity-university-kolkata-kolkata
+    name: Amity University Kolkata
+    city: Kolkata
+    state: West Bengal
+    rank: 25
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-manipal-school-of-architecture-and-planning-manipal
+    name: Manipal School of Architecture and Planning
+    city: Manipal
+    state: Karnataka
+    rank: 27
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks
+  - slug: architecture-nirma-university-ahmedabad
+    name: Nirma University
+    city: Ahmedabad
+    state: Gujarat
+    rank: 29
+    ownership: private
+    admission: NATA or JEE Main Paper 2, as the institute asks

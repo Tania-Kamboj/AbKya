@@ -1,0 +1,100 @@
+slug: agriculture
+title: Agriculture
+year: 2025
+note: Courses differ a lot between these universities. Only two private universities appear in the ranks we
+  could read.
+sources:
+  - label: NIRF 2025 Agriculture ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/agriculture
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: agriculture-indian-agricultural-research-institute-new-delhi
+    name: Indian Agricultural Research Institute
+    city: New Delhi
+    state: Delhi
+    rank: 1
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-icar-national-dairy-research-institute-karnal
+    name: ICAR National Dairy Research Institute
+    city: Karnal
+    state: Haryana
+    rank: 2
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-punjab-agricultural-university-ludhiana
+    name: Punjab Agricultural University
+    city: Ludhiana
+    state: Punjab
+    rank: 3
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-banaras-hindu-university-varanasi
+    name: Banaras Hindu University
+    city: Varanasi
+    state: Uttar Pradesh
+    rank: 4
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-tamil-nadu-agricultural-university-coimbatore
+    name: Tamil Nadu Agricultural University
+    city: Coimbatore
+    state: Tamil Nadu
+    rank: 6
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-skuast-kashmir-srinagar
+    name: SKUAST Kashmir
+    city: Srinagar
+    state: Jammu and Kashmir
+    rank: 7
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-g-b-pant-university-of-agriculture-and-technology-pantnagar
+    name: G. B. Pant University of Agriculture and Technology
+    city: Pantnagar
+    state: Uttarakhand
+    rank: 9
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-chaudhary-charan-singh-haryana-agricultural-university-hisar
+    name: Chaudhary Charan Singh Haryana Agricultural University
+    city: Hisar
+    state: Haryana
+    rank: 10
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-university-of-agricultural-sciences-bengaluru-bengaluru
+    name: University of Agricultural Sciences, Bengaluru
+    city: Bengaluru
+    state: Karnataka
+    rank: 11
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-kerala-agricultural-university-thrissur
+    name: Kerala Agricultural University
+    city: Thrissur
+    state: Kerala
+    rank: 12
+    ownership: government
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-amity-university-noida
+    name: Amity University
+    city: Noida
+    state: Uttar Pradesh
+    rank: 15
+    ownership: private
+    admission: CUET-UG (ICAR seats) or state agricultural entrance
+  - slug: agriculture-lovely-professional-university-phagwara
+    name: Lovely Professional University
+    city: Phagwara
+    state: Punjab
+    rank: 17
+    ownership: private
+    admission: CUET-UG (ICAR seats) or state agricultural entrance

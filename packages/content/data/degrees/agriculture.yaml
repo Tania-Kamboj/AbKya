@@ -1,0 +1,295 @@
+# Degrees: agriculture
+# One list. Each course starts with "- slug:".
+
+- slug: bfsc
+  name: Bachelor of Fisheries Science
+  shortName: B.F.Sc Fisheries
+  summary: A degree in fish farming and aquatic resources. Leads to work such as fisheries officer and
+    aquaculture manager.
+  aliases: []
+  interests:
+    - fish
+    - water
+  bestIf:
+    - You are interested in fish and water
+    - You want to work as fisheries officer or aquaculture manager
+  notForYouIf: []
+  coreSubjects:
+    - Aquaculture
+    - Fish biology
+    - Processing
+    - Fisheries economics
+  careers:
+    - title: Fisheries officer
+    - title: Aquaculture manager
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: agriculture
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 science or agriculture subjects. Accepted combinations differ by university.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State agricultural entrance tests
+  governmentExamsAfter:
+    - Agriculture and horticulture officer exams
+    - IBPS Agricultural Field Officer
+    - Forest service exams
+  higherStudies:
+    - M.Sc in the same field
+    - Agri-business management
+  collegeList: agriculture
+
+- slug: bsc-agriculture
+  name: B.Sc (Hons) Agriculture
+  shortName: B.Sc Agriculture
+  category: agriculture
+  eligibleStreams:
+    - pcb
+    - pcmb
+    - pcm
+  duration: 4 years
+  summary: A degree on crops, soil, pests and farm management, with field training.
+  aliases:
+    - agriculture
+    - kheti
+    - farming
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State agricultural entrance tests
+  governmentExamsAfter:
+    - IBPS Agricultural Field Officer
+    - State agriculture officer exams
+  higherStudies:
+    - M.Sc Agriculture
+    - Agri-business management
+  interests:
+    - farming
+    - nature
+    - biology
+  bestIf:
+    - You are interested in farming and rural development
+  eligibility: Class 12 with science or agriculture subjects. Combinations accepted differ by university.
+  coreSubjects:
+    - Agronomy
+    - Soil science
+    - Genetics and plant breeding
+    - Plant pathology
+    - Agricultural economics
+  careers:
+    - title: Agriculture officer
+      description: Works with government departments.
+    - title: Bank field officer
+      description: Handles farm credit.
+    - title: Agri business
+      description: Runs or manages farm businesses.
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: agriculture
+
+- slug: bsc-food-science
+  name: B.Sc in Food Science and Quality
+  shortName: B.Sc Food Science
+  summary: A degree in food quality and safety. Leads to work such as food analyst and quality officer.
+  aliases: []
+  interests:
+    - food
+    - science
+  bestIf:
+    - You are interested in food and science
+    - You want to work as food analyst or quality officer
+  notForYouIf: []
+  coreSubjects:
+    - Food chemistry
+    - Microbiology
+    - Quality systems
+    - Preservation
+  careers:
+    - title: Food analyst
+    - title: Quality officer
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: agriculture
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 science or agriculture subjects. Accepted combinations differ by university.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State agricultural entrance tests
+  governmentExamsAfter:
+    - Agriculture and horticulture officer exams
+    - IBPS Agricultural Field Officer
+    - Forest service exams
+  higherStudies:
+    - M.Sc in the same field
+    - Agri-business management
+  collegeList: agriculture
+
+- slug: bsc-forestry
+  name: B.Sc (Hons) Forestry
+  shortName: B.Sc Forestry
+  summary: A degree in forests, wildlife and wood science. Leads to work such as forest officer and conservation
+    specialist.
+  aliases: []
+  interests:
+    - forests
+    - nature
+  bestIf:
+    - You are interested in forests and nature
+    - You want to work as forest officer or conservation specialist
+  notForYouIf: []
+  coreSubjects:
+    - Silviculture
+    - Wildlife
+    - Forest management
+    - Ecology
+  careers:
+    - title: Forest officer
+    - title: Conservation specialist
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: agriculture
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 science or agriculture subjects. Accepted combinations differ by university.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State agricultural entrance tests
+  governmentExamsAfter:
+    - Agriculture and horticulture officer exams
+    - IBPS Agricultural Field Officer
+    - Forest service exams
+  higherStudies:
+    - M.Sc in the same field
+    - Agri-business management
+  collegeList: agriculture
+
+- slug: bsc-horticulture
+  name: B.Sc (Hons) Horticulture
+  shortName: B.Sc Horticulture
+  summary: A degree in fruits, vegetables, flowers and orchards. Leads to work such as horticulture officer and
+    nursery manager.
+  aliases: []
+  interests:
+    - plants
+    - farming
+  bestIf:
+    - You are interested in plants and farming
+    - You want to work as horticulture officer or nursery manager
+  notForYouIf: []
+  coreSubjects:
+    - Fruit science
+    - Vegetable science
+    - Floriculture
+    - Plant protection
+  careers:
+    - title: Horticulture officer
+    - title: Nursery manager
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: agriculture
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 science or agriculture subjects. Accepted combinations differ by university.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State agricultural entrance tests
+  governmentExamsAfter:
+    - Agriculture and horticulture officer exams
+    - IBPS Agricultural Field Officer
+    - Forest service exams
+  higherStudies:
+    - M.Sc in the same field
+    - Agri-business management
+  collegeList: agriculture
+
+- slug: bsc-sericulture
+  name: B.Sc in Sericulture
+  shortName: B.Sc Sericulture
+  summary: A degree in silkworm rearing and silk production. Leads to work such as sericulture officer and silk
+    unit manager.
+  aliases: []
+  interests:
+    - silk
+    - farming
+  bestIf:
+    - You are interested in silk and farming
+    - You want to work as sericulture officer or silk unit manager
+  notForYouIf: []
+  coreSubjects:
+    - Mulberry cultivation
+    - Silkworm biology
+    - Reeling
+    - Extension
+  careers:
+    - title: Sericulture officer
+    - title: Silk unit manager
+  status: draft
+  sources:
+    - label: Indian Council of Agricultural Research
+      url: https://icar.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: agriculture
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 science or agriculture subjects. Accepted combinations differ by university.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State agricultural entrance tests
+  governmentExamsAfter:
+    - Agriculture and horticulture officer exams
+    - IBPS Agricultural Field Officer
+    - Forest service exams
+  higherStudies:
+    - M.Sc in the same field
+    - Agri-business management
+  collegeList: agriculture

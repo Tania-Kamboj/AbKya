@@ -1,0 +1,1258 @@
+# Degrees: arts-humanities
+# One list. Each course starts with "- slug:".
+
+- slug: ba-anthropology
+  name: B.A. in Anthropology
+  shortName: BA Anthropology
+  summary: A degree in human origins and cultures. Leads to work such as field researcher and museum assistant.
+  aliases: []
+  interests:
+    - people
+    - culture
+  bestIf:
+    - You are interested in people and culture
+    - You want to work as field researcher or museum assistant
+  notForYouIf: []
+  coreSubjects:
+    - Physical anthropology
+    - Social anthropology
+    - Archaeology
+    - Fieldwork
+  careers:
+    - title: Field researcher
+    - title: Museum assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-archaeology
+  name: B.A. in Archaeology and Ancient History
+  shortName: BA Archaeology
+  summary: A degree in studying the past through remains and monuments. Leads to work such as archaeology
+    assistant and museum staff.
+  aliases: []
+  interests:
+    - history
+    - monuments
+  bestIf:
+    - You are interested in history and monuments
+    - You want to work as archaeology assistant or museum staff
+  notForYouIf: []
+  coreSubjects:
+    - Excavation methods
+    - Ancient history
+    - Art and architecture
+    - Museology
+  careers:
+    - title: Archaeology assistant
+    - title: Museum staff
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-chinese
+  name: B.A. in Chinese
+  shortName: BA Chinese
+  summary: A degree in Chinese language and culture. Leads to work such as interpreter and research assistant.
+  aliases: []
+  interests:
+    - languages
+    - culture
+  bestIf:
+    - You are interested in languages and culture
+    - You want to work as interpreter or research assistant
+  notForYouIf: []
+  coreSubjects:
+    - Characters
+    - Grammar
+    - Conversation
+    - Translation
+  careers:
+    - title: Interpreter
+    - title: Research assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-criminology
+  name: B.A. in Criminology
+  shortName: BA Criminology
+  summary: A degree in crime, law and how society responds. Leads to work such as security analyst and NGO caseworker.
+  aliases: []
+  interests:
+    - law
+    - society
+  bestIf:
+    - You are interested in law and society
+    - You want to work as security analyst or NGO caseworker
+  notForYouIf: []
+  coreSubjects:
+    - Criminology theory
+    - Police administration
+    - Law basics
+    - Victim studies
+  careers:
+    - title: Security analyst
+    - title: NGO caseworker
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-defence-studies
+  name: B.A. in Defence and Strategic Studies
+  shortName: BA Defence Studies
+  summary: A degree in national security and military history. Leads to work such as security researcher and
+    defence services aspirant.
+  aliases: []
+  interests:
+    - defence
+    - current affairs
+  bestIf:
+    - You are interested in defence and current affairs
+    - You want to work as security researcher or defence services aspirant
+  notForYouIf: []
+  coreSubjects:
+    - Strategic thought
+    - Military history
+    - Geopolitics
+    - Security policy
+  careers:
+    - title: Security researcher
+    - title: Defence services aspirant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-english
+  name: B.A. in English
+  shortName: BA English
+  summary: A degree in English literature, language and writing. Leads to work such as content writer and teacher.
+  aliases: []
+  interests:
+    - reading
+    - writing
+  bestIf:
+    - You are interested in reading and writing
+    - You want to work as content writer or teacher
+  notForYouIf: []
+  coreSubjects:
+    - British literature
+    - Indian writing
+    - Linguistics
+    - Writing
+  careers:
+    - title: Content writer
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-french
+  name: B.A. in French
+  shortName: BA French
+  summary: A degree in French language and culture. Leads to work such as translator and language trainer.
+  aliases: []
+  interests:
+    - languages
+    - travel
+  bestIf:
+    - You are interested in languages and travel
+    - You want to work as translator or language trainer
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Conversation
+    - Literature
+    - Translation
+  careers:
+    - title: Translator
+    - title: Language trainer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-geography
+  name: B.A. in Geography
+  shortName: BA Geography
+  summary: A degree in land, climate, people and maps. Leads to work such as GIS assistant and teacher.
+  aliases: []
+  interests:
+    - maps
+    - environment
+  bestIf:
+    - You are interested in maps and environment
+    - You want to work as GIS assistant or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Physical geography
+    - Human geography
+    - Cartography
+    - GIS
+  careers:
+    - title: GIS assistant
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-german
+  name: B.A. in German
+  shortName: BA German
+  summary: A degree in German language and culture. Leads to work such as translator and language trainer.
+  aliases: []
+  interests:
+    - languages
+    - travel
+  bestIf:
+    - You are interested in languages and travel
+    - You want to work as translator or language trainer
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Conversation
+    - Literature
+    - Translation
+  careers:
+    - title: Translator
+    - title: Language trainer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-hindi
+  name: B.A. in Hindi
+  shortName: BA Hindi
+  summary: A degree in Hindi literature and language. Leads to work such as translator and teacher.
+  aliases: []
+  interests:
+    - reading
+    - Hindi
+  bestIf:
+    - You are interested in reading and Hindi
+    - You want to work as translator or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Hindi poetry
+    - Prose
+    - Grammar
+    - Translation
+  careers:
+    - title: Translator
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-history
+  name: B.A. in History
+  shortName: BA History
+  summary: A degree in India's and the world's past. Leads to work such as researcher and teacher.
+  aliases: []
+  interests:
+    - history
+    - reading
+  bestIf:
+    - You are interested in history and reading
+    - You want to work as researcher or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Ancient India
+    - Medieval India
+    - Modern India
+    - World history
+  careers:
+    - title: Researcher
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-home-science
+  name: B.A. / B.Sc in Home Science
+  shortName: BA Home Science
+  summary: A degree in food, family, textiles and child development. Leads to work such as nutrition assistant
+    and teacher.
+  aliases: []
+  interests:
+    - home science
+    - people
+  bestIf:
+    - You are interested in home science and people
+    - You want to work as nutrition assistant or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Nutrition
+    - Human development
+    - Textiles
+    - Resource management
+  careers:
+    - title: Nutrition assistant
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-japanese
+  name: B.A. in Japanese
+  shortName: BA Japanese
+  summary: A degree in Japanese language and culture. Leads to work such as interpreter and language trainer.
+  aliases: []
+  interests:
+    - languages
+    - culture
+  bestIf:
+    - You are interested in languages and culture
+    - You want to work as interpreter or language trainer
+  notForYouIf: []
+  coreSubjects:
+    - Script
+    - Grammar
+    - Conversation
+    - Translation
+  careers:
+    - title: Interpreter
+    - title: Language trainer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-liberal-arts
+  name: B.A. in Liberal Arts
+  shortName: BA Liberal Arts
+  summary: A degree in a mix of humanities, social science and science subjects. Leads to work such as research
+    associate and programme manager.
+  aliases: []
+  interests:
+    - variety
+    - ideas
+  bestIf:
+    - You are interested in variety and ideas
+    - You want to work as research associate or programme manager
+  notForYouIf: []
+  coreSubjects:
+    - Humanities electives
+    - Social sciences
+    - Writing
+    - Research project
+  careers:
+    - title: Research associate
+    - title: Programme manager
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-linguistics
+  name: B.A. in Linguistics
+  shortName: BA Linguistics
+  summary: A degree in how languages are structured. Leads to work such as language researcher and translator.
+  aliases: []
+  interests:
+    - languages
+    - patterns
+  bestIf:
+    - You are interested in languages and patterns
+    - You want to work as language researcher or translator
+  notForYouIf: []
+  coreSubjects:
+    - Phonetics
+    - Syntax
+    - Semantics
+    - Language and society
+  careers:
+    - title: Language researcher
+    - title: Translator
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-philosophy
+  name: B.A. in Philosophy
+  shortName: BA Philosophy
+  summary: A degree in logic, ethics and big questions. Leads to work such as writer and teacher.
+  aliases: []
+  interests:
+    - thinking
+    - debate
+  bestIf:
+    - You are interested in thinking and debate
+    - You want to work as writer or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Logic
+    - Ethics
+    - Indian philosophy
+    - Western philosophy
+  careers:
+    - title: Writer
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-political-science
+  name: B.A. in Political Science
+  shortName: BA Political Science
+  summary: A degree in government, the Constitution and world affairs. Leads to work such as policy assistant
+    and teacher.
+  aliases: []
+  interests:
+    - politics
+    - current affairs
+  bestIf:
+    - You are interested in politics and current affairs
+    - You want to work as policy assistant or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Political theory
+    - Indian government
+    - International relations
+    - Public policy
+  careers:
+    - title: Policy assistant
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-psychology
+  name: B.A. in Psychology
+  shortName: BA Psychology
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (4 with honours or research)
+  summary: A degree on how people think, feel and behave.
+  aliases:
+    - psychology
+    - counsellor
+  notForYouIf:
+    - You expect to practise as a clinical psychologist right after this degree; more training is required
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - Graduate-level government exams
+    - UPSC Civil Services
+  higherStudies:
+    - M.A. / M.Sc Psychology
+    - Professional clinical training
+  interests:
+    - people
+    - mind
+  bestIf:
+    - You are curious about behaviour and a good listener
+  eligibility: Class 12 pass. Subject and marks rules vary by university.
+  coreSubjects:
+    - General psychology
+    - Developmental psychology
+    - Statistics
+    - Social psychology
+  careers:
+    - title: HR or research assistant
+      description: Entry-level roles.
+    - title: Psychologist
+      description: After postgraduate study and required registration.
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: college
+
+- slug: ba-public-administration
+  name: B.A. in Public Administration
+  shortName: BA Public Administration
+  summary: A degree in how government departments run. Leads to work such as government officer and programme
+    assistant.
+  aliases: []
+  interests:
+    - government
+    - management
+  bestIf:
+    - You are interested in government and management
+    - You want to work as government officer or programme assistant
+  notForYouIf: []
+  coreSubjects:
+    - Administrative theory
+    - Indian administration
+    - Public finance
+    - Local government
+  careers:
+    - title: Government officer
+    - title: Programme assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-rural-development
+  name: B.A. in Rural Development
+  shortName: BA Rural Development
+  summary: A degree in improving village life and livelihoods. Leads to work such as development officer and NGO
+    coordinator.
+  aliases: []
+  interests:
+    - villages
+    - community
+  bestIf:
+    - You are interested in villages and community
+    - You want to work as development officer or NGO coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Rural economy
+    - Panchayati raj
+    - Project management
+    - Fieldwork
+  careers:
+    - title: Development officer
+    - title: NGO coordinator
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-sanskrit
+  name: B.A. in Sanskrit
+  shortName: BA Sanskrit
+  summary: A degree in Sanskrit language and classical texts. Leads to work such as teacher and researcher.
+  aliases: []
+  interests:
+    - languages
+    - history
+  bestIf:
+    - You are interested in languages and history
+    - You want to work as teacher or researcher
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Classical literature
+    - Philosophy texts
+    - Translation
+  careers:
+    - title: Teacher
+    - title: Researcher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-sociology
+  name: B.A. in Sociology
+  shortName: BA Sociology
+  summary: A degree in how society and communities work. Leads to work such as social researcher and development
+    worker.
+  aliases: []
+  interests:
+    - society
+    - people
+  bestIf:
+    - You are interested in society and people
+    - You want to work as social researcher or development worker
+  notForYouIf: []
+  coreSubjects:
+    - Social theory
+    - Research methods
+    - Indian society
+    - Social change
+  careers:
+    - title: Social researcher
+    - title: Development worker
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-spanish
+  name: B.A. in Spanish
+  shortName: BA Spanish
+  summary: A degree in Spanish language and culture. Leads to work such as interpreter and language trainer.
+  aliases: []
+  interests:
+    - languages
+    - travel
+  bestIf:
+    - You are interested in languages and travel
+    - You want to work as interpreter or language trainer
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Conversation
+    - Literature
+    - Translation
+  careers:
+    - title: Interpreter
+    - title: Language trainer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college
+
+- slug: ba-urdu
+  name: B.A. in Urdu
+  shortName: BA Urdu
+  summary: A degree in Urdu literature and language. Leads to work such as translator and teacher.
+  aliases: []
+  interests:
+    - languages
+    - poetry
+  bestIf:
+    - You are interested in languages and poetry
+    - You want to work as translator or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Poetry
+    - Prose
+    - Grammar
+    - Translation
+  careers:
+    - title: Translator
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: arts-humanities
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.A.
+    - B.Ed
+    - PhD routes
+  collegeList: college

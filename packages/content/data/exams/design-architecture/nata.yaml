@@ -1,0 +1,40 @@
+aliases: []
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcmb
+subjects: []
+interests:
+  - architecture
+  - drawing
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: nata
+name: NATA
+shortName: NATA
+fullName: National Aptitude Test in Architecture
+summary: Aptitude test used for admission to B.Arch.
+conductingBody: Council of Architecture
+officialWebsite: https://www.nata.in
+scope: national
+levels:
+  - after-12th
+frequency: Yearly
+usualMonths: Usually held in several sessions between April and August. Check the official site.
+mode: See the current information bulletin
+eligibility: Class 12 passed or appearing. Subject, marks and age rules are in the current bulletin.
+bestIf:
+  - "You want to pursue architecture"
+prepStrategy:
+  - Practise drawing and observation a little every day.
+  - Solve sample papers from the official website.
+status: draft
+sources:
+  - label: NATA official website
+    url: https://www.nata.in
+    type: official
+lastVerified: null
+verifiedBy: null

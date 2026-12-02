@@ -1,0 +1,29 @@
+slug: nchm-jee
+name: NCHM JEE
+shortName: NCHM JEE
+fullName: National Council for Hotel Management Joint Entrance Examination
+summary: National entrance exam for B.Sc in Hospitality and Hotel Administration at affiliated institutes.
+aliases: [hotel management entrance, nchmct]
+interests: [hotels, cooking, hospitality]
+bestIf:
+  - You want to pursue hotel management and hospitality
+conductingBody: National Testing Agency (NTA) for the National Council for Hotel Management
+officialWebsite: https://nchm.gov.in
+scope: national
+levels: [after-12th]
+eligibleStreams: [pcm, pcb, pcmb, commerce-maths, commerce, arts]
+frequency: Yearly
+usualMonths: Usually held in April or May. Check the official site.
+mode: See the current information bulletin
+eligibility: Class 12 passed or appearing with English. Age, marks and other rules are in the current bulletin.
+prepStrategy:
+  - Revise school-level English, reasoning, numeracy and general knowledge.
+  - Practise full sample papers with a timer.
+careers:
+  - title: Hotel manager trainee
+  - title: Chef trainee
+sources:
+  - { label: National Council for Hotel Management, url: "https://nchm.gov.in", type: official }
+status: draft
+lastVerified: null
+verifiedBy: null

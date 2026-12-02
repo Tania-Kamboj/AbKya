@@ -1,0 +1,155 @@
+slug: medical
+title: Medical
+year: 2025
+note: Institutes that mainly teach postgraduate courses are left out of this MBBS list.
+sources:
+  - label: NIRF 2025 Medical ranking, as republished by Admission Chalo
+    url: https://admissionchalo.com/rankings/medical
+    type: secondary
+  - label: Official NIRF website (check ranks here)
+    url: https://www.nirfindia.org
+    type: official
+status: draft
+lastVerified: null
+verifiedBy: null
+colleges:
+  - slug: medical-all-india-institute-of-medical-sciences-delhi-new-delhi
+    name: All India Institute of Medical Sciences, Delhi
+    city: New Delhi
+    state: Delhi
+    rank: 1
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-jawaharlal-institute-of-postgraduate-medical-education-and-research-puducherry
+    name: Jawaharlal Institute of Postgraduate Medical Education and Research
+    city: Puducherry
+    state: Puducherry
+    rank: 4
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-banaras-hindu-university-varanasi
+    name: Banaras Hindu University
+    city: Varanasi
+    state: Uttar Pradesh
+    rank: 6
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-king-george-s-medical-university-lucknow
+    name: King George's Medical University
+    city: Lucknow
+    state: Uttar Pradesh
+    rank: 8
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-all-india-institute-of-medical-sciences-rishikesh-rishikesh
+    name: All India Institute of Medical Sciences, Rishikesh
+    city: Rishikesh
+    state: Uttarakhand
+    rank: 13
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-all-india-institute-of-medical-sciences-bhubaneswar-bhubaneswar
+    name: All India Institute of Medical Sciences, Bhubaneswar
+    city: Bhubaneswar
+    state: Odisha
+    rank: 14
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-madras-medical-college-chennai
+    name: Madras Medical College
+    city: Chennai
+    state: Tamil Nadu
+    rank: 16
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-all-india-institute-of-medical-sciences-jodhpur-jodhpur
+    name: All India Institute of Medical Sciences, Jodhpur
+    city: Jodhpur
+    state: Rajasthan
+    rank: 19
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-vardhman-mahavir-medical-college-and-safdarjung-hospital-new-delhi
+    name: Vardhman Mahavir Medical College and Safdarjung Hospital
+    city: New Delhi
+    state: Delhi
+    rank: 22
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-institute-of-post-graduate-medical-education-and-research-kolkata
+    name: Institute of Post Graduate Medical Education and Research
+    city: Kolkata
+    state: West Bengal
+    rank: 23
+    ownership: government
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-christian-medical-college-vellore
+    name: Christian Medical College
+    city: Vellore
+    state: Tamil Nadu
+    rank: 3
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-amrita-vishwa-vidyapeetham-coimbatore
+    name: Amrita Vishwa Vidyapeetham
+    city: Coimbatore
+    state: Tamil Nadu
+    rank: 9
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-kasturba-medical-college-manipal
+    name: Kasturba Medical College
+    city: Manipal
+    state: Karnataka
+    rank: 10
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-saveetha-institute-of-medical-and-technical-sciences-chennai
+    name: Saveetha Institute of Medical and Technical Sciences
+    city: Chennai
+    state: Tamil Nadu
+    rank: 11
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-dr-d-y-patil-vidyapeeth-pune
+    name: Dr. D. Y. Patil Vidyapeeth
+    city: Pune
+    state: Maharashtra
+    rank: 12
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-siksha-o-anusandhan-bhubaneswar
+    name: Siksha 'O' Anusandhan
+    city: Bhubaneswar
+    state: Odisha
+    rank: 15
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-srm-institute-of-science-and-technology-chennai
+    name: SRM Institute of Science and Technology
+    city: Chennai
+    state: Tamil Nadu
+    rank: 18
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-datta-meghe-institute-of-higher-education-and-research-wardha
+    name: Datta Meghe Institute of Higher Education and Research
+    city: Wardha
+    state: Maharashtra
+    rank: 20
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-sri-ramachandra-institute-of-higher-education-and-research-chennai
+    name: Sri Ramachandra Institute of Higher Education and Research
+    city: Chennai
+    state: Tamil Nadu
+    rank: 21
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling
+  - slug: medical-kalinga-institute-of-industrial-technology-bhubaneswar
+    name: Kalinga Institute of Industrial Technology
+    city: Bhubaneswar
+    state: Odisha
+    rank: 24
+    ownership: private
+    admission: NEET-UG, through MCC or state counselling

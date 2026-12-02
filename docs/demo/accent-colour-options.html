@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accent colour options</title>
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Manrope:wght@500;700&display=swap");
+  * { box-sizing:border-box; }
+  body { margin:0; background:#0b0c0a; color:#ede8dc; font-family:Manrope,"Segoe UI",sans-serif; padding:20px; }
+  h1.page { font-family:Fraunces,Georgia,serif; font-weight:600; margin:0 0 6px; }
+  p.page { color:#9a9f90; margin:0 0 22px; max-width:46rem; }
+  .option { margin-bottom:34px; }
+  .option > h2 { font-family:Fraunces,Georgia,serif; font-weight:600; margin:0 0 4px; font-size:1.5rem; }
+  .option > p { margin:0 0 12px; color:#9a9f90; }
+  .swatches { display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
+  .sw { display:flex; align-items:center; gap:8px; font-size:12px; color:#c6cbbb; border:1px solid #2e3429; border-radius:999px; padding:4px 10px 4px 4px; }
+  .sw i { width:22px; height:22px; border-radius:50%; display:block; border:1px solid #ffffff22; }
+  .pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px; }
+
+  /* one mock screen; colours come from variables set per option and theme */
+  .screen { --c:#c8f560; border-radius:22px; overflow:hidden; border:1px solid var(--line); background:var(--bg); color:var(--text); padding:14px;
+    background-image:repeating-radial-gradient(ellipse at 50% 130%, transparent 0 30px, color-mix(in srgb, var(--text) 6%, transparent) 31px 32px); }
+  .night { --bg:#0d0f0c; --surface:#161a14; --surface2:#20251d; --line:#2e3429; --text:#ede8dc; --muted:#c6cbbb; }
+  .day { --bg:#eeebe3; --surface:#ffffff; --surface2:#e4e0d4; --line:#cfc9b8; --text:#0d0f0c; --muted:#3c4132; }
+  .night { --accent:var(--c); } .day { --accent:var(--c-text); }
+  .nav { display:flex; align-items:center; gap:8px; background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:6px 8px 6px 10px; }
+  .word { font-family:Georgia,serif; font-size:20px; } .word .ab { font-style:italic; color:var(--accent); } .word .k { font-weight:700; }
+  .nav .sp { flex:1; }
+  .login { background:var(--c); color:var(--on); font-weight:700; border-radius:999px; padding:8px 14px; font-size:13px; }
+  .hero { text-align:center; padding:34px 6px 20px; }
+  .eyebrow { font-size:10px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); }
+  .hero h3 { font-family:Fraunces,Georgia,serif; font-weight:600; font-size:34px; line-height:1.05; margin:10px 0 0; letter-spacing:-.02em; }
+  .hero h3 em { color:var(--accent); font-weight:400; }
+  .hero p { margin:12px 0 0; font-weight:600; font-size:14px; } .hero p b { color:var(--accent); }
+  .btns { display:flex; justify-content:center; gap:8px; margin-top:16px; }
+  .btn { border-radius:999px; padding:10px 16px; font-weight:700; font-size:13px; }
+  .primary { background:var(--c); color:var(--on); } .ghost { background:var(--surface); border:1px solid var(--line); }
+  .link { display:inline-block; margin-top:12px; color:var(--accent); font-weight:700; text-decoration:underline; text-underline-offset:3px; font-size:13px; }
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:10px; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:12px; position:relative; }
+  .card::before { content:""; position:absolute; left:14px; right:14px; top:0; height:2px; background:var(--edge); }
+  .chip { display:inline-block; font-size:10px; border:1px solid var(--edge); border-radius:999px; padding:2px 8px; background:var(--surface2); }
+  .card b { display:block; font-family:Fraunces,Georgia,serif; margin:8px 0 4px; font-size:15px; }
+  .card small { color:var(--muted); font-size:11px; display:block; }
+  .card .go { color:var(--accent); font-weight:700; font-size:12px; margin-top:8px; display:block; }
+  .pin { position:absolute; right:10px; top:10px; width:24px; height:24px; border-radius:50%; background:var(--c); }
+  .badges { display:flex; gap:6px; flex-wrap:wrap; margin-top:10px; font-size:11px; font-weight:700; }
+  .badges span { border-radius:999px; padding:4px 10px; background:var(--surface); border:1px solid var(--line); }
+  .ok { color:var(--accent); } .warn { color:var(--caution); } .bad { color:var(--danger); }
+  .night { --caution:#d6c48a; --danger:#ff6b6b; } .day { --caution:#6b5c22; --danger:#b3261e; }
+  .toast { margin:10px auto 0; width:fit-content; background:var(--c); color:var(--on); font-weight:700; font-size:12px; border-radius:999px; padding:8px 14px; }
+</style>
+</head>
+<body>
+<h1 class="page">Accent colour options</h1>
+<p class="page">Only the green is replaced. Background, text, cards, stream colours (ice, moss, jade, brass, rose, slate), the "extra step" brass and the error red stay exactly as on the site. Each option is shown in the night and day themes.</p>
+<div id="options"></div>
+
+<script>
+  // [name, why, accent on dark, accent for text on light]
+  const OPTIONS = [
+    ["Current: chartreuse", "What the site uses today, for comparison.", "#C8F560", "#4A6B00"],
+    ["A · Rose signal", "Warm pink. Almost no Indian education site uses it, feels friendly and modern. Close to the rose used for Arts, so Arts cards would need a slightly different pink.", "#FF8FB3", "#A3305A"],
+    ["B · Champagne", "Soft gold on black. Feels premium and calm, like a quality brand. Sits near the brass used for Commerce.", "#EBCB8B", "#7A5A12"],
+    ["C · Ice aqua", "Cool, clean and techy. Reads very clearly on dark. Close to the ice blue used for PCM.", "#7FE0EA", "#0B6E7A"],
+    ["D · Coral light", "Warm and energetic without being plain orange. Stands out strongly on the dark map.", "#FF9E85", "#A23A1F"],
+    ["E · Ivory monochrome", "No colour at all: buttons and highlights in warm white (black on the light theme). Very premium and timeless, like Apple or editorial sites, but less playful.", "#F4EEDF", "#0D0F0C", "#0D0F0C", "#F4EEDF"],
+  ];
+  const STREAMS = [["PCM", "#A9DCE3"], ["PCB", "#9BC88B"], ["Commerce", "#D6C48A"], ["Arts", "#F2B8C6"]];
+
+  const screen = (theme, [, , c0, ct, dayFill, dayOn]) => { const c = theme === "day" && dayFill ? dayFill : c0; const on = theme === "day" && dayOn ? dayOn : "#0d0f0c"; return `
+    <div class="screen ${theme}" style="--c:${c};--c-text:${ct};--on:${on}">
+      <div class="nav">
+        <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="18" fill="${theme === "night" ? "#1B2017" : "#ffffff"}"/>
+          <path d="M19.5 23.5 A12.5 12.5 0 1 1 41.6 31.2 C36.6 34.2 32.5 36.6 32.5 42.5" fill="none" stroke="${theme === "night" ? "#EDE8DC" : "#0D0F0C"}" stroke-width="8.5" stroke-linecap="round"/>
+          <path d="M19.5 23.5 A12.5 12.5 0 1 1 41.6 31.2 C36.6 34.2 32.5 36.6 32.5 42.5" fill="none" stroke="${theme === "night" ? "#0D0F0C" : "#F6F3EC"}" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="2.4 2.8"/>
+          <circle cx="32.5" cy="52.5" r="4.6" fill="${c}" ${theme === "day" ? 'stroke="#0D0F0C" stroke-width="1.4"' : ""}/>
+        </svg>
+        <span class="word"><span class="ab">Ab</span><span class="k">Kya</span></span>
+        <span class="sp"></span><span class="login">Log in</span>
+      </div>
+      <div class="hero">
+        <div class="eyebrow">Parents, relatives, neighbours…</div>
+        <h3>Everyone's asking<br><em>“What next?”</em></h3>
+        <p>Find your own path after 10th &amp; 12th with <b>AbKya</b></p>
+        <div class="btns"><span class="btn primary">Start after 10th</span><span class="btn ghost">Start after 12th</span></div>
+        <span class="link">Why we built AbKya →</span>
+      </div>
+      <div class="cards">
+        ${STREAMS.map(([n, e], i) => `<div class="card" style="--edge:${e}"><span class="chip">Stream</span>${i === 1 ? '<span class="pin"></span>' : ""}<b>${n}</b><small>What you study, exams and careers.</small><span class="go">View details →</span></div>`).join("")}
+      </div>
+      <div class="badges"><span class="ok">✓ Open to you</span><span class="warn">! Extra step</span><span class="bad">✕ Not open</span></div>
+      <div class="toast">Saved to your Wishlist</div>
+    </div>`; };
+
+  document.getElementById("options").innerHTML = OPTIONS.map((o) => `
+    <section class="option">
+      <h2>${o[0]}</h2><p>${o[1]}</p>
+      <div class="swatches"><span class="sw"><i style="background:${o[2]}"></i>Dark theme ${o[2]}</span><span class="sw"><i style="background:${o[3]}"></i>Light theme text ${o[3]}</span></div>
+      <div class="pair">${screen("night", o)}${screen("day", o)}</div>
+    </section>`).join("");
+</script>
+</body>
+</html>

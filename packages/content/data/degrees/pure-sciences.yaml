@@ -1,0 +1,855 @@
+# Degrees: pure-sciences
+# One list. Each course starts with "- slug:".
+
+- slug: bsc-aviation
+  name: B.Sc in Aviation
+  shortName: B.Sc Aviation
+  summary: A degree in flight operations, meteorology and air rules. Leads to work such as flight operations
+    officer and aviation ground staff.
+  aliases: []
+  interests:
+    - aircraft
+    - travel
+  bestIf:
+    - You are interested in aircraft and travel
+    - You want to work as flight operations officer or aviation ground staff
+  notForYouIf: []
+  coreSubjects:
+    - Air navigation
+    - Meteorology
+    - Air regulations
+    - Aircraft systems
+  careers:
+    - title: Flight operations officer
+    - title: Aviation ground staff
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with Physics and Mathematics or the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-biochemistry
+  name: B.Sc in Biochemistry
+  shortName: B.Sc Biochemistry
+  summary: A degree in the chemistry of living things. Leads to work such as biochemist and research assistant.
+  aliases: []
+  interests:
+    - chemistry
+    - biology
+  bestIf:
+    - You are interested in chemistry and biology
+    - You want to work as biochemist or research assistant
+  notForYouIf: []
+  coreSubjects:
+    - Biomolecules
+    - Metabolism
+    - Molecular biology
+    - Enzymes
+  careers:
+    - title: Biochemist
+    - title: Research assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Biology and the other science subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-biotechnology
+  name: B.Sc in Biotechnology
+  shortName: B.Sc Biotechnology
+  summary: A degree in cells, genes and how they are used in industry. Leads to work such as research assistant
+    and quality analyst.
+  aliases: []
+  interests:
+    - biology
+    - research
+  bestIf:
+    - You are interested in biology and research
+    - You want to work as research assistant or quality analyst
+  notForYouIf: []
+  coreSubjects:
+    - Cell biology
+    - Genetics
+    - Biochemistry
+    - Lab techniques
+  careers:
+    - title: Research assistant
+    - title: Quality analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Biology and the other science subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-botany
+  name: B.Sc in Botany
+  shortName: B.Sc Botany
+  summary: A degree in plants and their uses. Leads to work such as plant researcher and teacher.
+  aliases: []
+  interests:
+    - plants
+    - nature
+  bestIf:
+    - You are interested in plants and nature
+    - You want to work as plant researcher or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Plant diversity
+    - Plant physiology
+    - Genetics
+    - Ecology
+  careers:
+    - title: Plant researcher
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Biology and the other science subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-chemistry
+  name: B.Sc in Chemistry
+  shortName: B.Sc Chemistry
+  summary: A degree in substances, reactions and laboratory analysis. Leads to work such as lab chemist and
+    quality analyst.
+  aliases: []
+  interests:
+    - chemistry
+    - experiments
+  bestIf:
+    - You are interested in chemistry and experiments
+    - You want to work as lab chemist or quality analyst
+  notForYouIf: []
+  coreSubjects:
+    - Organic chemistry
+    - Inorganic chemistry
+    - Physical chemistry
+    - Analysis
+  careers:
+    - title: Lab chemist
+    - title: Quality analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in science with the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-computer-science
+  name: B.Sc in Computer Science
+  shortName: B.Sc Computer Science
+  summary: A degree in programming and the theory of computing. Leads to work such as software developer and IT
+    analyst.
+  aliases: []
+  interests:
+    - computers
+    - logic
+  bestIf:
+    - You are interested in computers and logic
+    - You want to work as software developer or IT analyst
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - Data structures
+    - Operating systems
+    - Networks
+  careers:
+    - title: Software developer
+    - title: IT analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with Physics and Mathematics or the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-data-science
+  name: B.Sc in Data Science
+  shortName: B.Sc Data Science
+  summary: A degree in programming and statistics for decisions. Leads to work such as data analyst and business
+    analyst.
+  aliases: []
+  interests:
+    - data
+    - computers
+  bestIf:
+    - You are interested in data and computers
+    - You want to work as data analyst or business analyst
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - Statistics
+    - Databases
+    - Data visualisation
+  careers:
+    - title: Data analyst
+    - title: Business analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with Physics and Mathematics or the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-electronics
+  name: B.Sc in Electronics
+  shortName: B.Sc Electronics
+  summary: A degree in circuits and electronic devices. Leads to work such as lab technician and electronics
+    specialist.
+  aliases: []
+  interests:
+    - electronics
+    - physics
+  bestIf:
+    - You are interested in electronics and physics
+    - You want to work as lab technician or electronics specialist
+  notForYouIf: []
+  coreSubjects:
+    - Circuits
+    - Digital electronics
+    - Microprocessors
+    - Communication
+  careers:
+    - title: Lab technician
+    - title: Electronics specialist
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with Physics and Mathematics or the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-environmental-science
+  name: B.Sc in Environmental Science
+  shortName: B.Sc Environmental Science
+  summary: A degree in nature, pollution and conservation. Leads to work such as environment officer and field
+    researcher.
+  aliases: []
+  interests:
+    - nature
+    - environment
+  bestIf:
+    - You are interested in nature and environment
+    - You want to work as environment officer or field researcher
+  notForYouIf: []
+  coreSubjects:
+    - Ecology
+    - Environmental chemistry
+    - Climate
+    - Environmental law
+  careers:
+    - title: Environment officer
+    - title: Field researcher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in science with the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-forensic
+  name: B.Sc in Forensic Science
+  shortName: B.Sc Forensic Science
+  summary: A degree in using science to examine evidence. Leads to work such as forensic assistant and lab analyst.
+  aliases: []
+  interests:
+    - investigation
+    - science
+  bestIf:
+    - You are interested in investigation and science
+    - You want to work as forensic assistant or lab analyst
+  notForYouIf: []
+  coreSubjects:
+    - Forensic chemistry
+    - Fingerprints
+    - Toxicology
+    - Crime scene methods
+  careers:
+    - title: Forensic assistant
+    - title: Lab analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in science with the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-genetics
+  name: B.Sc in Genetics
+  shortName: B.Sc Genetics
+  summary: A degree in genes, inheritance and genetic testing. Leads to work such as lab analyst and research
+    assistant.
+  aliases: []
+  interests:
+    - genes
+    - research
+  bestIf:
+    - You are interested in genes and research
+    - You want to work as lab analyst or research assistant
+  notForYouIf: []
+  coreSubjects:
+    - Molecular genetics
+    - Cytogenetics
+    - Bioinformatics
+    - Lab techniques
+  careers:
+    - title: Lab analyst
+    - title: Research assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Biology and the other science subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-geology
+  name: B.Sc in Geology
+  shortName: B.Sc Geology
+  summary: A degree in rocks, minerals and the structure of the Earth. Leads to work such as geologist and
+    groundwater specialist.
+  aliases: []
+  interests:
+    - earth
+    - field work
+  bestIf:
+    - You are interested in earth and field work
+    - You want to work as geologist or groundwater specialist
+  notForYouIf: []
+  coreSubjects:
+    - Mineralogy
+    - Petrology
+    - Field mapping
+    - Hydrogeology
+  careers:
+    - title: Geologist
+    - title: Groundwater specialist
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with Physics and Mathematics or the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-mathematics
+  name: B.Sc in Mathematics
+  shortName: B.Sc Maths
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+    - commerce-maths
+  duration: 3 years (4 with honours or research)
+  summary: A degree that studies Mathematics in depth. Common first step to research and teaching.
+  aliases: []
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - Graduate-level exams such as SSC CGL and banking exams
+    - UPSC Civil Services
+  higherStudies:
+    - M.Sc
+    - Integrated or direct PhD routes
+  interests:
+    - mathematics
+    - research
+  bestIf:
+    - Mathematics is your favourite subject
+  eligibility: Class 12 pass with the required subjects. Cut-offs and subject rules vary by university.
+  coreSubjects:
+    - Calculus
+    - Algebra
+    - Real analysis
+    - Statistics
+  careers:
+    - title: Data analyst
+      description: Uses maths and software.
+    - title: Teacher or lecturer
+      description: Needs further qualifications.
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: college
+
+- slug: bsc-microbiology
+  name: B.Sc in Microbiology
+  shortName: B.Sc Microbiology
+  summary: A degree in bacteria, viruses and other microorganisms. Leads to work such as microbiologist and lab
+    analyst.
+  aliases: []
+  interests:
+    - microbes
+    - laboratory
+  bestIf:
+    - You are interested in microbes and laboratory
+    - You want to work as microbiologist or lab analyst
+  notForYouIf: []
+  coreSubjects:
+    - Bacteriology
+    - Virology
+    - Immunology
+    - Industrial microbiology
+  careers:
+    - title: Microbiologist
+    - title: Lab analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Biology and the other science subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-physics
+  name: B.Sc in Physics
+  shortName: B.Sc Physics
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 years (4 with honours or research)
+  summary: A degree that studies Physics in depth. Common first step to research and teaching.
+  aliases: []
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - Graduate-level exams such as SSC CGL and banking exams
+    - UPSC Civil Services
+  higherStudies:
+    - M.Sc
+    - Integrated or direct PhD routes
+  interests:
+    - physics
+    - research
+  bestIf:
+    - Physics is your favourite subject
+  eligibility: Class 12 pass with the required subjects. Cut-offs and subject rules vary by university.
+  coreSubjects:
+    - Mechanics
+    - Electromagnetism
+    - Quantum mechanics
+    - Mathematical physics
+  careers:
+    - title: Research scientist
+      description: Needs further study.
+    - title: Teacher or lecturer
+      description: Needs B.Ed or postgraduate qualifications.
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: college
+
+- slug: bsc-statistics
+  name: B.Sc in Statistics
+  shortName: B.Sc Statistics
+  summary: A degree in collecting and understanding data. Leads to work such as statistician and data analyst.
+  aliases: []
+  interests:
+    - maths
+    - data
+  bestIf:
+    - You are interested in maths and data
+    - You want to work as statistician or data analyst
+  notForYouIf: []
+  coreSubjects:
+    - Probability
+    - Statistical inference
+    - Sampling
+    - Computing
+  careers:
+    - title: Statistician
+    - title: Data analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with Physics and Mathematics or the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: bsc-zoology
+  name: B.Sc in Zoology
+  shortName: B.Sc Zoology
+  summary: A degree in animal life, behaviour and conservation. Leads to work such as wildlife assistant and teacher.
+  aliases: []
+  interests:
+    - animals
+    - nature
+  bestIf:
+    - You are interested in animals and nature
+    - You want to work as wildlife assistant or teacher
+  notForYouIf: []
+  coreSubjects:
+    - Animal diversity
+    - Physiology
+    - Genetics
+    - Ecology
+  careers:
+    - title: Wildlife assistant
+    - title: Teacher
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Biology and the other science subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college
+
+- slug: integrated-msc
+  name: Integrated M.Sc / BS-MS in Sciences
+  shortName: Integrated M.Sc
+  summary: A degree in research-focused science study for five years. Leads to work such as researcher and lecturer.
+  aliases: []
+  interests:
+    - research
+    - science
+  bestIf:
+    - You are interested in research and science
+    - You want to work as researcher or lecturer
+  notForYouIf: []
+  coreSubjects:
+    - Mathematics
+    - Physics
+    - Chemistry
+    - Biology
+  careers:
+    - title: Researcher
+    - title: Lecturer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: pure-sciences
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+  duration: 5 years
+  eligibility: Class 12 pass in science with the subjects the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University merit lists or their own tests
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Sc
+    - PhD routes
+  collegeList: college

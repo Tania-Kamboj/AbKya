@@ -1,0 +1,71 @@
+slug: commerce
+name: Commerce without Maths
+shortName: Commerce
+aliases:
+  - commerce without maths
+summary: Accounts, Business Studies and Economics. Good for business, accounts, law and management.
+bestIf:
+  - You like business and accounts but want to avoid higher Maths
+notForYouIf:
+  - You want courses that ask for Class 12 Maths, such as many Economics (Honours) programmes
+interests:
+  - business
+  - accounts
+  - banking
+  - marketing
+subjects:
+  compulsory:
+    - Accountancy
+    - Business Studies
+    - Economics
+    - English
+  optional:
+    - Informatics Practices
+    - Physical Education
+    - Entrepreneurship
+coreTopics:
+  - subject: Accountancy
+    topics:
+      - Recording transactions
+      - Partnership accounts
+      - Company accounts
+      - Financial statement analysis
+  - subject: Business Studies
+    topics:
+      - Principles of management
+      - Business environment
+      - Marketing
+      - Finance basics
+  - subject: Economics
+    topics:
+      - Microeconomics
+      - Macroeconomics
+      - Indian economy
+      - Statistics
+examsToPrepare:
+  - cuet-ug
+  - ca-foundation
+  - clat
+degreeCategories:
+  - commerce-management
+  - law
+  - design
+  - arts-humanities
+  - media
+careers:
+  - title: Accountant
+    description: Keeps and checks financial records.
+  - title: Company secretary
+    description: Handles company law and compliance.
+  - title: Marketing executive
+    description: Helps sell products and build brands.
+status: draft
+sources:
+  - label: CBSE curriculum
+    url: https://cbseacademic.nic.in
+    type: regulator
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+lastVerified: null
+verifiedBy: null

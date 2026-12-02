@@ -1,0 +1,470 @@
+# Diplomas after-12th: Hotel, Travel & Aviation
+# One list. Each course starts with "- slug:".
+
+- slug: dip-bakery
+  name: Diploma in Bakery and Confectionery
+  shortName: Bakery & Confectionery
+  summary: A diploma in breads, cakes and sweets. Leads to work such as baker and bakery owner.
+  aliases: []
+  interests:
+    - baking
+    - food
+  bestIf:
+    - You are interested in baking and food
+    - You want to work as baker or bakery owner
+  notForYouIf: []
+  coreSubjects:
+    - Baking
+    - Decoration
+    - Hygiene
+    - Costing
+  careers:
+    - title: Baker
+    - title: Bakery owner
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-cabin-crew
+  name: Diploma in Aviation Hospitality (Cabin Crew)
+  shortName: Cabin Crew
+  summary: A diploma in airline passenger service and safety. Leads to work such as cabin crew trainee and
+    airport executive.
+  aliases: []
+  interests:
+    - flying
+    - service
+  bestIf:
+    - You are interested in flying and service
+    - You want to work as cabin crew trainee or airport executive
+  notForYouIf: []
+  coreSubjects:
+    - Grooming
+    - Safety
+    - First aid
+    - Communication
+  careers:
+    - title: Cabin crew trainee
+    - title: Airport executive
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-event-management
+  name: Diploma in Event Management
+  shortName: Event Management
+  summary: A diploma in organising events. Leads to work such as event coordinator and planner.
+  aliases: []
+  interests:
+    - events
+  bestIf:
+    - You are interested in events
+    - You want to work as event coordinator or planner
+  notForYouIf: []
+  coreSubjects:
+    - Planning
+    - Budget
+    - Vendors
+    - Marketing
+  careers:
+    - title: Event coordinator
+    - title: Planner
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-fnb-service
+  name: Diploma in Food and Beverage Service
+  shortName: Food & Beverage Service
+  summary: A diploma in restaurant and banquet service. Leads to work such as service associate and restaurant
+    supervisor.
+  aliases: []
+  interests:
+    - service
+    - food
+  bestIf:
+    - You are interested in service and food
+    - You want to work as service associate or restaurant supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Service styles
+    - Menu
+    - Hygiene
+    - Communication
+  careers:
+    - title: Service associate
+    - title: Restaurant supervisor
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-food-production
+  name: Diploma in Food Production
+  shortName: Food Production
+  summary: A diploma in professional kitchen cooking. Leads to work such as commis chef and cook.
+  aliases: []
+  interests:
+    - cooking
+  bestIf:
+    - You are interested in cooking
+    - You want to work as commis chef or cook
+  notForYouIf: []
+  coreSubjects:
+    - Indian and international cooking
+    - Food safety
+    - Costing
+    - Practicals
+  careers:
+    - title: Commis chef
+    - title: Cook
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-front-office
+  name: Diploma in Front Office Operations
+  shortName: Front Office
+  summary: A diploma in reception and guest handling. Leads to work such as receptionist and front office executive.
+  aliases: []
+  interests:
+    - people
+    - hotels
+  bestIf:
+    - You are interested in people and hotels
+    - You want to work as receptionist or front office executive
+  notForYouIf: []
+  coreSubjects:
+    - Reservations
+    - Communication
+    - Billing
+    - Software
+  careers:
+    - title: Receptionist
+    - title: Front office executive
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-ground-staff
+  name: Diploma in Airport Ground Operations
+  shortName: Airport Ground Staff
+  summary: A diploma in passenger and baggage handling at airports. Leads to work such as ground staff and
+    passenger executive.
+  aliases: []
+  interests:
+    - airport
+    - people
+  bestIf:
+    - You are interested in airport and people
+    - You want to work as ground staff or passenger executive
+  notForYouIf: []
+  coreSubjects:
+    - Check-in
+    - Security
+    - Cargo basics
+    - Communication
+  careers:
+    - title: Ground staff
+    - title: Passenger executive
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-hotel-management
+  name: Diploma in Hotel Management
+  shortName: Hotel Management
+  summary: A diploma in hotel service and operations. Leads to work such as hotel associate and guest service
+    executive.
+  aliases: []
+  interests:
+    - hotels
+    - service
+  bestIf:
+    - You are interested in hotels and service
+    - You want to work as hotel associate or guest service executive
+  notForYouIf: []
+  coreSubjects:
+    - Front office
+    - Food service
+    - Housekeeping
+    - Communication
+  careers:
+    - title: Hotel associate
+    - title: Guest service executive
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 3 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry:
+    - degree: bsc-hospitality
+      joinYear: 2nd year
+      yearsLeft: Usually 2 years
+      requirements:
+        - Pass a recognised diploma of the length the institute asks for
+      admission: Only some institutes offer lateral entry. Ask them directly.
+
+- slug: dip-housekeeping
+  name: Diploma in Housekeeping Operations
+  shortName: Housekeeping
+  summary: A diploma in cleaning and upkeep management in hotels and hospitals. Leads to work such as
+    housekeeping supervisor and executive trainee.
+  aliases: []
+  interests:
+    - organising
+    - hotels
+  bestIf:
+    - You are interested in organising and hotels
+    - You want to work as housekeeping supervisor or executive trainee
+  notForYouIf: []
+  coreSubjects:
+    - Cleaning methods
+    - Laundry
+    - Safety
+    - Supervision
+  careers:
+    - title: Housekeeping supervisor
+    - title: Executive trainee
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-travel-tourism
+  name: Diploma in Travel and Tourism
+  shortName: Travel & Tourism
+  summary: A diploma in tickets, tours and travel services. Leads to work such as travel executive and tour guide.
+  aliases: []
+  interests:
+    - travel
+  bestIf:
+    - You are interested in travel
+    - You want to work as travel executive or tour guide
+  notForYouIf: []
+  coreSubjects:
+    - Tourism geography
+    - Ticketing
+    - Itineraries
+    - Communication
+  careers:
+    - title: Travel executive
+    - title: Tour guide
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Hotel, Travel & Aviation
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

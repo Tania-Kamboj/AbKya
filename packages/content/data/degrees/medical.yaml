@@ -1,0 +1,377 @@
+# Degrees: medical
+# One list. Each course starts with "- slug:".
+
+- slug: bams
+  name: Bachelor of Ayurvedic Medicine and Surgery
+  shortName: BAMS
+  summary: A degree in Ayurveda along with modern medical subjects. Leads to work such as ayurvedic doctor and
+    medical officer.
+  aliases: []
+  interests:
+    - ayurveda
+    - health
+  bestIf:
+    - You are interested in ayurveda and health
+    - You want to work as ayurvedic doctor or medical officer
+  notForYouIf: []
+  coreSubjects:
+    - Ayurvedic principles
+    - Anatomy
+    - Dravyaguna
+    - Clinical practice
+  careers:
+    - title: Ayurvedic doctor
+    - title: Medical officer
+  status: draft
+  sources:
+    - label: National Commission for Indian System of Medicine
+      url: https://ncismindia.org
+      type: regulator
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including internship)
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, with a qualifying NEET-UG score.
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - State AYUSH medical officer recruitment
+    - UPSC and state health posts where eligible
+  higherStudies:
+    - MD / MS in the same system
+
+- slug: bds
+  name: Bachelor of Dental Surgery
+  shortName: BDS
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5 years (including internship)
+  summary: The degree to become a dentist. Admission is through NEET-UG.
+  aliases:
+    - dentist
+  notForYouIf: []
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - Government dental officer recruitment
+  higherStudies:
+    - MDS
+  interests:
+    - healthcare
+    - biology
+  bestIf:
+    - You are good with your hands and interested in healthcare
+  eligibility: Class 12 with Physics, Chemistry, Biology and English, and a qualifying NEET-UG score.
+  coreSubjects:
+    - Dental anatomy
+    - Oral pathology
+    - Orthodontics
+    - Oral surgery
+  careers:
+    - title: Dentist
+      description: Treats teeth and mouth problems.
+  sources:
+    - label: Dental Council of India
+      url: https://dciindia.gov.in
+      type: regulator
+    - label: National Testing Agency
+      url: https://nta.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: dental
+
+- slug: bhms
+  name: Bachelor of Homoeopathic Medicine and Surgery
+  shortName: BHMS
+  summary: A degree in homoeopathy along with basic medical subjects. Leads to work such as homoeopathic doctor
+    and medical officer.
+  aliases: []
+  interests:
+    - homoeopathy
+    - health
+  bestIf:
+    - You are interested in homoeopathy and health
+    - You want to work as homoeopathic doctor or medical officer
+  notForYouIf: []
+  coreSubjects:
+    - Homoeopathic materia medica
+    - Anatomy
+    - Organon
+    - Clinical practice
+  careers:
+    - title: Homoeopathic doctor
+    - title: Medical officer
+  status: draft
+  sources:
+    - label: National Commission for Indian System of Medicine
+      url: https://ncismindia.org
+      type: regulator
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including internship)
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, with a qualifying NEET-UG score.
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - State AYUSH medical officer recruitment
+    - UPSC and state health posts where eligible
+  higherStudies:
+    - MD / MS in the same system
+
+- slug: bnys
+  name: Bachelor of Naturopathy and Yogic Sciences
+  shortName: BNYS
+  summary: A degree in naturopathy, yoga and lifestyle care. Leads to work such as naturopathy doctor and
+    wellness consultant.
+  aliases: []
+  interests:
+    - yoga
+    - wellness
+  bestIf:
+    - You are interested in yoga and wellness
+    - You want to work as naturopathy doctor or wellness consultant
+  notForYouIf: []
+  coreSubjects:
+    - Yoga therapy
+    - Naturopathy
+    - Physiology
+    - Diet therapy
+  careers:
+    - title: Naturopathy doctor
+    - title: Wellness consultant
+  status: draft
+  sources:
+    - label: National Commission for Indian System of Medicine
+      url: https://ncismindia.org
+      type: regulator
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including internship)
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, with a qualifying NEET-UG score.
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - State AYUSH medical officer recruitment
+    - UPSC and state health posts where eligible
+  higherStudies:
+    - MD / MS in the same system
+
+- slug: bsms
+  name: Bachelor of Siddha Medicine and Surgery
+  shortName: BSMS
+  summary: A degree in the Siddha system of medicine. Leads to work such as siddha doctor and medical officer.
+  aliases: []
+  interests:
+    - siddha
+    - health
+  bestIf:
+    - You are interested in siddha and health
+    - You want to work as siddha doctor or medical officer
+  notForYouIf: []
+  coreSubjects:
+    - Siddha principles
+    - Anatomy
+    - Materials
+    - Clinical practice
+  careers:
+    - title: Siddha doctor
+    - title: Medical officer
+  status: draft
+  sources:
+    - label: National Commission for Indian System of Medicine
+      url: https://ncismindia.org
+      type: regulator
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including internship)
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, with a qualifying NEET-UG score.
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - State AYUSH medical officer recruitment
+    - UPSC and state health posts where eligible
+  higherStudies:
+    - MD / MS in the same system
+
+- slug: bums
+  name: Bachelor of Unani Medicine and Surgery
+  shortName: BUMS
+  summary: A degree in the Unani system of medicine. Leads to work such as unani doctor and medical officer.
+  aliases: []
+  interests:
+    - unani
+    - health
+  bestIf:
+    - You are interested in unani and health
+    - You want to work as unani doctor or medical officer
+  notForYouIf: []
+  coreSubjects:
+    - Unani principles
+    - Anatomy
+    - Pharmacology
+    - Clinical practice
+  careers:
+    - title: Unani doctor
+    - title: Medical officer
+  status: draft
+  sources:
+    - label: National Commission for Indian System of Medicine
+      url: https://ncismindia.org
+      type: regulator
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including internship)
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, with a qualifying NEET-UG score.
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - State AYUSH medical officer recruitment
+    - UPSC and state health posts where eligible
+  higherStudies:
+    - MD / MS in the same system
+
+- slug: bvsc-ah
+  name: Bachelor of Veterinary Science and Animal Husbandry
+  shortName: B.V.Sc & A.H.
+  summary: A degree in treating animals and managing livestock. Leads to work such as veterinary doctor and
+    livestock officer.
+  aliases: []
+  interests:
+    - animals
+    - health
+  bestIf:
+    - You are interested in animals and health
+    - You want to work as veterinary doctor or livestock officer
+  notForYouIf: []
+  coreSubjects:
+    - Veterinary anatomy
+    - Animal nutrition
+    - Surgery
+    - Livestock management
+  careers:
+    - title: Veterinary doctor
+    - title: Livestock officer
+  status: draft
+  sources:
+    - label: National Commission for Indian System of Medicine
+      url: https://ncismindia.org
+      type: regulator
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including internship)
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, with a qualifying NEET-UG score.
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - State AYUSH medical officer recruitment
+    - UPSC and state health posts where eligible
+  higherStudies:
+    - MD / MS in the same system
+
+- slug: mbbs
+  name: Bachelor of Medicine and Bachelor of Surgery
+  shortName: MBBS
+  category: medical
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 5.5 years (including 1 year internship)
+  summary: The degree to become a doctor. Admission is through NEET-UG.
+  aliases:
+    - doctor
+    - medical
+  notForYouIf:
+    - Long hours and hospital settings are not for you
+  entranceExams:
+    - neet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - UPSC Combined Medical Services
+    - State medical officer recruitment
+  higherStudies:
+    - MD / MS (through the postgraduate entrance set by NMC)
+  interests:
+    - doctor
+    - healthcare
+    - biology
+  bestIf:
+    - You want to treat patients
+    - You can study steadily for many years
+  eligibility: Class 12 with Physics, Chemistry, Biology or Biotechnology and English, a qualifying NEET-UG
+    score and the age limit in the bulletin.
+  coreSubjects:
+    - Anatomy
+    - Physiology
+    - Biochemistry
+    - Pathology
+    - Pharmacology
+    - Medicine
+    - Surgery
+  careers:
+    - title: Doctor
+      description: Practises after registration with a medical council.
+    - title: Medical officer
+      description: Serves in government health services.
+  sources:
+    - label: National Medical Commission
+      url: https://www.nmc.org.in
+      type: regulator
+    - label: National Testing Agency
+      url: https://nta.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: medical

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hero line options</title>
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Manrope:wght@500;700&display=swap");
+  :root { --bg:#0d0f0c; --surface:#161a14; --line:#2e3429; --text:#ede8dc; --muted:#c6cbbb; --signal:#c8f560; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Manrope,"Segoe UI",sans-serif; }
+  section { position:relative; min-height:80vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:72px 16px; border-bottom:1px solid var(--line);
+    background:repeating-radial-gradient(ellipse at 50% 120%, transparent 0 34px, rgba(237,232,220,.05) 35px 36px); }
+  .label { position:absolute; top:16px; left:16px; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--signal); border:1px solid var(--line); border-radius:999px; padding:6px 12px; background:var(--surface); }
+  .eyebrow { font-size:13px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin:0 0 18px; }
+  h1 { font-family:Fraunces,Georgia,serif; font-weight:600; font-size:clamp(2.6rem,8vw,5.6rem); line-height:1.05; letter-spacing:-.02em; margin:0; text-wrap:balance; }
+  h1 .keep { white-space:nowrap; }
+  em { color:var(--signal); font-weight:400; }
+  .answer { font-family:Fraunces,Georgia,serif; font-style:italic; color:var(--signal); }
+  .sub { max-width:34rem; margin:24px auto 0; font-size:clamp(1.05rem,2.4vw,1.3rem); line-height:1.5; text-wrap:balance; }
+  .muted { color:var(--muted); }
+  .big { display:block; font-family:Fraunces,Georgia,serif; font-size:clamp(1.5rem,3.6vw,2.2rem); line-height:1.2; margin-bottom:6px; }
+  .ctas { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:30px; }
+  .btn { min-height:46px; display:inline-flex; align-items:center; padding:0 22px; border-radius:999px; font-weight:700; }
+  .primary { background:var(--signal); color:#0d0f0c; } .ghost { border:1px solid var(--line); background:var(--surface); }
+</style>
+</head>
+<body>
+<!-- Only the line under the heading changes between options. The heading is kept on two lines: "Sab poochh rahe hain" / "aage kya?" -->
+
+<section>
+  <span class="label">Option A · Sawaal ka jawaab</span>
+  <p class="eyebrow">Mummy, papa, chacha, padosi…</p>
+  <h1><span class="keep">Sab poochh rahe hain</span><br><em>“aage kya?”</em></h1>
+  <p class="sub"><span class="answer">Ab jawaab tum doge.</span> <span class="muted">Har stream, degree, diploma aur exam, yahan ek jagah.</span></p>
+  <div class="ctas"><span class="btn primary">Start after 10th</span><span class="btn ghost">Start after 12th</span></div>
+</section>
+
+<section>
+  <span class="label">Option B · Pehle khud jaano</span>
+  <p class="eyebrow">Mummy, papa, chacha, padosi…</p>
+  <h1><span class="keep">Sab poochh rahe hain</span><br><em>“aage kya?”</em></h1>
+  <p class="sub"><span class="answer">Batane se pehle, khud jaan lo</span> <span class="muted">— kya padhoge, kaunsa exam, aur aage kaunsa kaam.</span></p>
+  <div class="ctas"><span class="btn primary">Start after 10th</span><span class="btn ghost">Start after 12th</span></div>
+</section>
+
+<section>
+  <span class="label">Option C · Sabki suno, apni chuno</span>
+  <p class="eyebrow">Mummy, papa, chacha, padosi…</p>
+  <h1><span class="keep">Sab poochh rahe hain</span><br><em>“aage kya?”</em></h1>
+  <p class="sub"><span class="answer">Sabki suno, raasta apna chuno.</span> <span class="muted">10th aur 12th ke baad ke saare options, saaf-saaf.</span></p>
+  <div class="ctas"><span class="btn primary">Start after 10th</span><span class="btn ghost">Start after 12th</span></div>
+</section>
+
+<section>
+  <span class="label">Option D · Do line, bada jawaab</span>
+  <p class="eyebrow">Mummy, papa, chacha, padosi…</p>
+  <h1><span class="keep">Sab poochh rahe hain</span><br><em>“aage kya?”</em></h1>
+  <p class="sub"><span class="big answer">Jawaab yahan hai.</span><span class="muted">Har raasta, uski padhai, uske exam aur uske baad ki naukri.</span></p>
+  <div class="ctas"><span class="btn primary">Start after 10th</span><span class="btn ghost">Start after 12th</span></div>
+</section>
+
+<section>
+  <span class="label">Option E · Bina dabav ke</span>
+  <p class="eyebrow">Mummy, papa, chacha, padosi…</p>
+  <h1><span class="keep">Sab poochh rahe hain</span><br><em>“aage kya?”</em></h1>
+  <p class="sub"><span class="answer">Aaram se socho.</span> <span class="muted">Har option ki poori jaankari yahan hai, faisla tumhara.</span></p>
+  <div class="ctas"><span class="btn primary">Start after 10th</span><span class="btn ghost">Start after 12th</span></div>
+</section>
+
+</body>
+</html>

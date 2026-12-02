@@ -1,0 +1,953 @@
+# Degrees: commerce-management
+# One list. Each course starts with "- slug:".
+
+- slug: ba-economics
+  name: B.A. / B.Sc in Economics
+  shortName: BA Economics
+  summary: A degree in how money, markets and the economy work. Leads to work such as economic analyst and
+    research assistant.
+  aliases: []
+  interests:
+    - economics
+    - numbers
+  bestIf:
+    - You are interested in economics and numbers
+    - You want to work as economic analyst or research assistant
+  notForYouIf: []
+  coreSubjects:
+    - Microeconomics
+    - Macroeconomics
+    - Statistics
+    - Indian economy
+  careers:
+    - title: Economic analyst
+    - title: Research assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcmb
+    - commerce-maths
+  duration: 3 to 4 years
+  eligibility: Class 12 with Mathematics, with the marks the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - Indian Economic Service (after postgraduation)
+    - RBI and bank officer exams
+    - UPSC Civil Services
+  higherStudies:
+    - M.A. / M.Sc Economics
+    - MBA
+  collegeList: college
+
+- slug: bba
+  name: Bachelor of Business Administration
+  shortName: BBA
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  summary: "A degree in management basics: marketing, finance, people and operations."
+  aliases:
+    - management
+    - business
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+  governmentExamsAfter:
+    - Graduate-level government exams
+  higherStudies:
+    - MBA (through CAT and other exams)
+  interests:
+    - business
+    - marketing
+  bestIf:
+    - You like organising people and understanding business
+  eligibility: Class 12 pass in any stream, subject to the college's marks requirement.
+  coreSubjects:
+    - Principles of management
+    - Marketing
+    - Finance
+    - Human resources
+  careers:
+    - title: Sales or marketing executive
+      description: Common first job.
+    - title: Operations associate
+      description: Keeps daily work running.
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+
+- slug: bba-banking
+  name: BBA in Banking and Insurance
+  shortName: BBA Banking & Insurance
+  summary: A degree in banks, loans and insurance products. Leads to work such as bank officer and insurance
+    executive.
+  aliases: []
+  interests:
+    - banking
+    - finance
+  bestIf:
+    - You are interested in banking and finance
+    - You want to work as bank officer or insurance executive
+  notForYouIf: []
+  coreSubjects:
+    - Banking operations
+    - Insurance
+    - Finance
+    - Law
+  careers:
+    - title: Bank officer
+    - title: Insurance executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-digital-marketing
+  name: BBA in Digital Marketing
+  shortName: BBA Digital Marketing
+  summary: A degree in marketing through search, social media and apps. Leads to work such as digital marketer
+    and social media manager.
+  aliases: []
+  interests:
+    - internet
+    - marketing
+  bestIf:
+    - You are interested in internet and marketing
+    - You want to work as digital marketer or social media manager
+  notForYouIf: []
+  coreSubjects:
+    - SEO
+    - Social media
+    - Analytics
+    - Content
+  careers:
+    - title: Digital marketer
+    - title: Social media manager
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-entrepreneurship
+  name: BBA in Entrepreneurship
+  shortName: BBA Entrepreneurship
+  summary: A degree in starting and growing your own business. Leads to work such as founder and business
+    development executive.
+  aliases: []
+  interests:
+    - business
+    - ideas
+  bestIf:
+    - You are interested in business and ideas
+    - You want to work as founder or business development executive
+  notForYouIf: []
+  coreSubjects:
+    - Business planning
+    - Funding
+    - Marketing
+    - Accounts
+  careers:
+    - title: Founder
+    - title: Business development executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-finance
+  name: BBA in Finance
+  shortName: BBA Finance
+  summary: A degree in company money and financial markets. Leads to work such as finance executive and
+    relationship officer.
+  aliases: []
+  interests:
+    - finance
+    - numbers
+  bestIf:
+    - You are interested in finance and numbers
+    - You want to work as finance executive or relationship officer
+  notForYouIf: []
+  coreSubjects:
+    - Accounting
+    - Corporate finance
+    - Markets
+    - Taxation
+  careers:
+    - title: Finance executive
+    - title: Relationship officer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-hospital-admin
+  name: BBA in Hospital Administration
+  shortName: BBA Hospital Administration
+  summary: A degree in managing hospitals and health services. Leads to work such as hospital coordinator and
+    operations executive.
+  aliases: []
+  interests:
+    - health
+    - management
+  bestIf:
+    - You are interested in health and management
+    - You want to work as hospital coordinator or operations executive
+  notForYouIf: []
+  coreSubjects:
+    - Hospital operations
+    - Health law
+    - Finance
+    - Quality
+  careers:
+    - title: Hospital coordinator
+    - title: Operations executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-hr
+  name: BBA in Human Resource Management
+  shortName: BBA Human Resources
+  summary: A degree in hiring and developing people at work. Leads to work such as HR executive and recruiter.
+  aliases: []
+  interests:
+    - people
+    - organisation
+  bestIf:
+    - You are interested in people and organisation
+    - You want to work as HR executive or recruiter
+  notForYouIf: []
+  coreSubjects:
+    - Organisational behaviour
+    - Recruitment
+    - Labour law
+    - Training
+  careers:
+    - title: HR executive
+    - title: Recruiter
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-international-business
+  name: BBA in International Business
+  shortName: BBA International Business
+  summary: A degree in trade between countries. Leads to work such as export executive and trade coordinator.
+  aliases: []
+  interests:
+    - trade
+    - countries
+  bestIf:
+    - You are interested in trade and countries
+    - You want to work as export executive or trade coordinator
+  notForYouIf: []
+  coreSubjects:
+    - International trade
+    - Export procedures
+    - Global marketing
+    - Forex basics
+  careers:
+    - title: Export executive
+    - title: Trade coordinator
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-logistics
+  name: BBA in Logistics and Supply Chain
+  shortName: BBA Logistics
+  summary: A degree in moving goods from factory to customer. Leads to work such as logistics executive and
+    warehouse manager.
+  aliases: []
+  interests:
+    - planning
+    - operations
+  bestIf:
+    - You are interested in planning and operations
+    - You want to work as logistics executive or warehouse manager
+  notForYouIf: []
+  coreSubjects:
+    - Supply chain
+    - Warehousing
+    - Transport
+    - Inventory
+  careers:
+    - title: Logistics executive
+    - title: Warehouse manager
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-marketing
+  name: BBA in Marketing
+  shortName: BBA Marketing
+  summary: A degree in selling, brands and customers. Leads to work such as marketing executive and brand assistant.
+  aliases: []
+  interests:
+    - marketing
+    - people
+  bestIf:
+    - You are interested in marketing and people
+    - You want to work as marketing executive or brand assistant
+  notForYouIf: []
+  coreSubjects:
+    - Consumer behaviour
+    - Sales
+    - Branding
+    - Market research
+  careers:
+    - title: Marketing executive
+    - title: Brand assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bba-retail
+  name: BBA in Retail Management
+  shortName: BBA Retail
+  summary: A degree in running shops and retail chains. Leads to work such as store manager and merchandiser.
+  aliases: []
+  interests:
+    - retail
+    - people
+  bestIf:
+    - You are interested in retail and people
+    - You want to work as store manager or merchandiser
+  notForYouIf: []
+  coreSubjects:
+    - Store operations
+    - Merchandising
+    - Customer service
+    - Sales
+  careers:
+    - title: Store manager
+    - title: Merchandiser
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bcom
+  name: Bachelor of Commerce
+  shortName: B.Com
+  category: commerce-management
+  eligibleStreams:
+    - commerce-maths
+    - commerce
+    - pcm
+    - pcmb
+    - pcb
+    - arts
+  duration: 3 years (4 with honours or research)
+  summary: A degree in accounts, finance, tax and business law.
+  aliases:
+    - bcom
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - Merit-based admission in many colleges
+  governmentExamsAfter:
+    - IBPS PO and Clerk
+    - SSC CGL
+    - UPSC Civil Services
+  higherStudies:
+    - M.Com
+    - MBA
+    - CA, CS or CMA alongside
+  interests:
+    - accounts
+    - finance
+    - banking
+  bestIf:
+    - You like accounts and finance
+  eligibility: Class 12 pass. Some colleges prefer commerce students, and some Honours courses ask for Mathematics.
+  coreSubjects:
+    - Financial accounting
+    - Business law
+    - Taxation
+    - Cost accounting
+    - Economics
+  careers:
+    - title: Accountant
+      description: Manages books and tax filings.
+    - title: Bank officer
+      description: Through bank recruitment exams.
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: college
+
+- slug: bcom-hons
+  name: Bachelor of Commerce (Honours)
+  shortName: B.Com (Hons)
+  summary: A degree in deeper study of accounts, finance and law. Leads to work such as accountant and finance
+    executive.
+  aliases: []
+  interests:
+    - accounts
+    - finance
+  bestIf:
+    - You are interested in accounts and finance
+    - You want to work as accountant or finance executive
+  notForYouIf: []
+  coreSubjects:
+    - Financial accounting
+    - Corporate law
+    - Taxation
+    - Finance
+  careers:
+    - title: Accountant
+    - title: Finance executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - commerce-maths
+    - commerce
+  duration: 3 to 4 years
+  eligibility: Class 12 in commerce. Some universities ask for Mathematics in Honours courses.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - M.Com
+    - MBA
+    - CA, CS or CMA
+  collegeList: college
+
+- slug: bfia
+  name: Bachelor of Financial and Investment Analysis
+  shortName: BFIA
+  summary: A degree in financial markets and investment decisions. Leads to work such as financial analyst and
+    investment associate.
+  aliases: []
+  interests:
+    - finance
+    - markets
+  bestIf:
+    - You are interested in finance and markets
+    - You want to work as financial analyst or investment associate
+  notForYouIf: []
+  coreSubjects:
+    - Financial management
+    - Investment analysis
+    - Econometrics
+    - Markets
+  careers:
+    - title: Financial analyst
+    - title: Investment associate
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcmb
+    - commerce-maths
+  duration: 3 to 4 years
+  eligibility: Class 12 with Mathematics, with the marks the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - Indian Economic Service (after postgraduation)
+    - RBI and bank officer exams
+    - UPSC Civil Services
+  higherStudies:
+    - M.A. / M.Sc Economics
+    - MBA
+  collegeList: college
+
+- slug: bms
+  name: Bachelor of Management Studies
+  shortName: BMS
+  summary: A degree in management, marketing and finance basics. Leads to work such as management trainee and
+    sales executive.
+  aliases: []
+  interests:
+    - business
+    - leadership
+  bestIf:
+    - You are interested in business and leadership
+    - You want to work as management trainee or sales executive
+  notForYouIf: []
+  coreSubjects:
+    - Management
+    - Marketing
+    - Finance
+    - Business communication
+  careers:
+    - title: Management trainee
+    - title: Sales executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management
+
+- slug: bsc-actuarial
+  name: B.Sc in Actuarial Science
+  shortName: B.Sc Actuarial Science
+  summary: A degree in measuring financial risk with maths. Leads to work such as actuarial analyst and risk analyst.
+  aliases: []
+  interests:
+    - maths
+    - finance
+  bestIf:
+    - You are interested in maths and finance
+    - You want to work as actuarial analyst or risk analyst
+  notForYouIf: []
+  coreSubjects:
+    - Probability
+    - Financial maths
+    - Insurance
+    - Statistics
+  careers:
+    - title: Actuarial analyst
+    - title: Risk analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcmb
+    - commerce-maths
+  duration: 3 to 4 years
+  eligibility: Class 12 with Mathematics, with the marks the university asks for.
+  entranceExams:
+    - cuet-ug
+  otherEntrance: []
+  governmentExamsAfter:
+    - Indian Economic Service (after postgraduation)
+    - RBI and bank officer exams
+    - UPSC Civil Services
+  higherStudies:
+    - M.A. / M.Sc Economics
+    - MBA
+  collegeList: college
+
+- slug: ipm
+  name: Integrated Programme in Management (IPM)
+  shortName: Integrated BBA-MBA
+  summary: A degree in five years of management study after Class 12. Leads to work such as management trainee
+    and analyst.
+  aliases: []
+  interests:
+    - management
+    - leadership
+  bestIf:
+    - You are interested in management and leadership
+    - You want to work as management trainee or analyst
+  notForYouIf: []
+  coreSubjects:
+    - Management
+    - Quantitative methods
+    - Economics
+    - Strategy
+  careers:
+    - title: Management trainee
+    - title: Analyst
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: commerce-management
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 5 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or institute tests
+    - Merit-based admission
+  governmentExamsAfter:
+    - SSC CGL and other graduate-level exams
+    - Bank officer exams
+    - UPSC Civil Services
+    - State public service commission exams
+  higherStudies:
+    - MBA
+    - Postgraduate diploma in management

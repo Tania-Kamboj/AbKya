@@ -1,0 +1,597 @@
+# Diplomas after-12th: Languages, Education & Social
+# One list. Each course starts with "- slug:".
+
+- aliases:
+    - teacher
+    - btc
+    - jbt
+  notForYouIf: []
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  entranceExams: []
+  governmentExamsAfter:
+    - CTET and State TET
+    - State teacher recruitment
+  interests:
+    - teaching
+    - children
+  slug: deled
+  name: Diploma in Elementary Education
+  shortName: D.El.Ed
+  level: after-12th
+  duration: 2 years
+  summary: A teacher-training diploma for primary school teaching.
+  bestIf:
+    - You like teaching young children
+  eligibility: Class 12 pass with the minimum marks set by the state.
+  admissionRoute: State admission process (names and rules differ by state).
+  coreSubjects:
+    - Child development
+    - Teaching methods
+    - School internship
+  careers:
+    - title: Primary teacher
+      description: Government posts also need a Teacher Eligibility Test.
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  field: Languages, Education & Social
+  lateralEntry: []
+
+- slug: dip-chinese
+  name: Diploma in Chinese
+  shortName: Chinese
+  summary: A diploma in Chinese characters and conversation. Leads to work such as language executive and
+    interpreter trainee.
+  aliases: []
+  interests:
+    - languages
+  bestIf:
+    - You are interested in languages
+    - You want to work as language executive or interpreter trainee
+  notForYouIf: []
+  coreSubjects:
+    - Characters
+    - Grammar
+    - Speaking
+    - Culture
+  careers:
+    - title: Language executive
+    - title: Interpreter trainee
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-ecce
+  name: Diploma in Early Childhood Care and Education
+  shortName: Early Childhood Education
+  summary: A diploma in teaching preschool children. Leads to work such as preschool teacher and daycare coordinator.
+  aliases: []
+  interests:
+    - children
+    - teaching
+  bestIf:
+    - You are interested in children and teaching
+    - You want to work as preschool teacher or daycare coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Child development
+    - Play methods
+    - Health
+    - Internship
+  careers:
+    - title: Preschool teacher
+    - title: Daycare coordinator
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-fitness-trainer
+  name: Diploma in Fitness Training
+  shortName: Fitness Trainer
+  summary: A diploma in gym and personal training. Leads to work such as fitness trainer and gym instructor.
+  aliases: []
+  interests:
+    - fitness
+  bestIf:
+    - You are interested in fitness
+    - You want to work as fitness trainer or gym instructor
+  notForYouIf: []
+  coreSubjects:
+    - Exercise science
+    - Nutrition basics
+    - Safety
+    - Practicals
+  careers:
+    - title: Fitness trainer
+    - title: Gym instructor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-french
+  name: Diploma in French
+  shortName: French
+  summary: A diploma in reading and speaking French. Leads to work such as translator assistant and language
+    executive.
+  aliases: []
+  interests:
+    - languages
+  bestIf:
+    - You are interested in languages
+    - You want to work as translator assistant or language executive
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Speaking
+    - Writing
+    - Culture
+  careers:
+    - title: Translator assistant
+    - title: Language executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-german
+  name: Diploma in German
+  shortName: German
+  summary: A diploma in reading and speaking German. Leads to work such as language executive and interpreter trainee.
+  aliases: []
+  interests:
+    - languages
+  bestIf:
+    - You are interested in languages
+    - You want to work as language executive or interpreter trainee
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Speaking
+    - Writing
+    - Culture
+  careers:
+    - title: Language executive
+    - title: Interpreter trainee
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-japanese
+  name: Diploma in Japanese
+  shortName: Japanese
+  summary: A diploma in Japanese script and conversation. Leads to work such as language executive and
+    interpreter trainee.
+  aliases: []
+  interests:
+    - languages
+  bestIf:
+    - You are interested in languages
+    - You want to work as language executive or interpreter trainee
+  notForYouIf: []
+  coreSubjects:
+    - Script
+    - Grammar
+    - Speaking
+    - Culture
+  careers:
+    - title: Language executive
+    - title: Interpreter trainee
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-library-science
+  name: Diploma in Library Science
+  shortName: Library Science
+  summary: A diploma in managing books and digital libraries. Leads to work such as library assistant and
+    records keeper.
+  aliases: []
+  interests:
+    - books
+    - organising
+  bestIf:
+    - You are interested in books and organising
+    - You want to work as library assistant or records keeper
+  notForYouIf: []
+  coreSubjects:
+    - Cataloguing
+    - Classification
+    - Library software
+    - Reference service
+  careers:
+    - title: Library assistant
+    - title: Records keeper
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-physical-education
+  name: Diploma in Physical Education
+  shortName: Physical Education
+  summary: A diploma in sports training and school fitness. Leads to work such as sports instructor and coach
+    assistant.
+  aliases: []
+  interests:
+    - sports
+  bestIf:
+    - You are interested in sports
+    - You want to work as sports instructor or coach assistant
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Sports
+    - Coaching
+    - First aid
+  careers:
+    - title: Sports instructor
+    - title: Coach assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-social-work
+  name: Diploma in Social Work
+  shortName: Social Work
+  summary: A diploma in community and welfare work. Leads to work such as community worker and NGO assistant.
+  aliases: []
+  interests:
+    - community
+  bestIf:
+    - You are interested in community
+    - You want to work as community worker or NGO assistant
+  notForYouIf: []
+  coreSubjects:
+    - Community work
+    - Counselling basics
+    - Programmes
+    - Fieldwork
+  careers:
+    - title: Community worker
+    - title: NGO assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-spanish
+  name: Diploma in Spanish
+  shortName: Spanish
+  summary: A diploma in reading and speaking Spanish. Leads to work such as language executive and interpreter
+    trainee.
+  aliases: []
+  interests:
+    - languages
+  bestIf:
+    - You are interested in languages
+    - You want to work as language executive or interpreter trainee
+  notForYouIf: []
+  coreSubjects:
+    - Grammar
+    - Speaking
+    - Writing
+    - Culture
+  careers:
+    - title: Language executive
+    - title: Interpreter trainee
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-translation
+  name: Diploma in Translation
+  shortName: Translation
+  summary: A diploma in translating between languages. Leads to work such as translator and proofreader.
+  aliases: []
+  interests:
+    - languages
+    - writing
+  bestIf:
+    - You are interested in languages and writing
+    - You want to work as translator or proofreader
+  notForYouIf: []
+  coreSubjects:
+    - Translation practice
+    - Editing
+    - Terminology
+    - Tools
+  careers:
+    - title: Translator
+    - title: Proofreader
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-yoga
+  name: Diploma in Yoga
+  shortName: Yoga
+  summary: A diploma in yoga practice and teaching. Leads to work such as yoga instructor and wellness assistant.
+  aliases: []
+  interests:
+    - yoga
+  bestIf:
+    - You are interested in yoga
+    - You want to work as yoga instructor or wellness assistant
+  notForYouIf: []
+  coreSubjects:
+    - Asanas
+    - Anatomy
+    - Philosophy
+    - Teaching
+  careers:
+    - title: Yoga instructor
+    - title: Wellness assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Languages, Education & Social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

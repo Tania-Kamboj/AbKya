@@ -1,0 +1,44 @@
+aliases: []
+notForYouIf: []
+eligibleStreams:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+subjects: []
+interests:
+  - fashion
+  - design
+careers: []
+freeResources:
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+slug: nift
+name: NIFT Entrance Exam
+shortName: NIFT
+fullName: National Institute of Fashion Technology Entrance Examination
+summary: Entrance for design and fashion technology courses at NIFT.
+conductingBody: NIFT / its testing partner
+officialWebsite: https://www.nift.ac.in
+scope: national
+levels:
+  - after-12th
+frequency: Yearly
+usualMonths: Usually early in the year. Check the official site.
+mode: See the current information bulletin
+eligibility: Class 12 passed or appearing. Subject, marks and age rules are in the current bulletin.
+bestIf:
+  - "You want to pursue fashion and design"
+prepStrategy:
+  - Practise drawing and observation a little every day.
+  - Solve sample papers from the official website.
+status: draft
+sources:
+  - label: NIFT official website
+    url: https://www.nift.ac.in
+    type: official
+lastVerified: null
+verifiedBy: null

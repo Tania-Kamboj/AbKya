@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+apps/web/public/data/
+apps/web/dev-dist/
+*.log
+.vercel
+coverage/
+.claude/

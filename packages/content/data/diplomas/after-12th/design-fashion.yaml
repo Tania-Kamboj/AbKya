@@ -1,0 +1,379 @@
+# Diplomas after-12th: Design & Fashion
+# One list. Each course starts with "- slug:".
+
+- slug: dip-fashion-design
+  name: Diploma in Fashion Design
+  shortName: Fashion Design
+  summary: A diploma in clothes design and garment making. Leads to work such as assistant designer and boutique
+    owner.
+  aliases: []
+  interests:
+    - fashion
+    - stitching
+  bestIf:
+    - You are interested in fashion and stitching
+    - You want to work as assistant designer or boutique owner
+  notForYouIf: []
+  coreSubjects:
+    - Sketching
+    - Pattern making
+    - Stitching
+    - Textiles
+  careers:
+    - title: Assistant designer
+    - title: Boutique owner
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry:
+    - degree: bdes-fashion
+      joinYear: 2nd year
+      yearsLeft: As set by the institute
+      requirements:
+        - A diploma of the duration and field named in the admission notice (NIFT lists its own accepted
+          diplomas)
+      admission: Lateral entry test held by the institute, such as NIFT's lateral entry admission.
+
+- slug: dip-fine-arts
+  name: Diploma in Fine Arts
+  shortName: Fine Arts
+  summary: A diploma in drawing and painting practice. Leads to work such as artist and art instructor.
+  aliases: []
+  interests:
+    - painting
+    - art
+  bestIf:
+    - You are interested in painting and art
+    - You want to work as artist or art instructor
+  notForYouIf: []
+  coreSubjects:
+    - Drawing
+    - Painting
+    - Composition
+    - Art history
+  careers:
+    - title: Artist
+    - title: Art instructor
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-graphic-design
+  name: Diploma in Graphic Design
+  shortName: Graphic Design
+  summary: A diploma in posters, logos and social media graphics. Leads to work such as graphic designer and
+    social media designer.
+  aliases: []
+  interests:
+    - drawing
+    - design
+  bestIf:
+    - You are interested in drawing and design
+    - You want to work as graphic designer or social media designer
+  notForYouIf: []
+  coreSubjects:
+    - Colour
+    - Typography
+    - Design software
+    - Branding
+  careers:
+    - title: Graphic designer
+    - title: Social media designer
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-interior-design
+  name: Diploma in Interior Design
+  shortName: Interior Design
+  summary: A diploma in planning and decorating rooms. Leads to work such as interior design assistant and decorator.
+  aliases: []
+  interests:
+    - spaces
+    - design
+  bestIf:
+    - You are interested in spaces and design
+    - You want to work as interior design assistant or decorator
+  notForYouIf: []
+  coreSubjects:
+    - Drawing
+    - Materials
+    - Space planning
+    - Lighting
+  careers:
+    - title: Interior design assistant
+    - title: Decorator
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-jewellery-design
+  name: Diploma in Jewellery Design
+  shortName: Jewellery Design
+  summary: A diploma in designing and making jewellery. Leads to work such as jewellery designer and CAD operator.
+  aliases: []
+  interests:
+    - craft
+    - jewellery
+  bestIf:
+    - You are interested in craft and jewellery
+    - You want to work as jewellery designer or CAD operator
+  notForYouIf: []
+  coreSubjects:
+    - Sketching
+    - Gem basics
+    - Metal work
+    - CAD
+  careers:
+    - title: Jewellery designer
+    - title: CAD operator
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-product-design
+  name: Diploma in Product Design
+  shortName: Product Design
+  summary: A diploma in sketching and modelling new products. Leads to work such as design assistant and CAD operator.
+  aliases: []
+  interests:
+    - making
+    - drawing
+  bestIf:
+    - You are interested in making and drawing
+    - You want to work as design assistant or CAD operator
+  notForYouIf: []
+  coreSubjects:
+    - Sketching
+    - Materials
+    - CAD
+    - Model making
+  careers:
+    - title: Design assistant
+    - title: CAD operator
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-textile-design
+  name: Diploma in Textile Design
+  shortName: Textile Design
+  summary: A diploma in fabric prints and weaves. Leads to work such as textile design assistant and print artist.
+  aliases: []
+  interests:
+    - fabric
+    - colour
+  bestIf:
+    - You are interested in fabric and colour
+    - You want to work as textile design assistant or print artist
+  notForYouIf: []
+  coreSubjects:
+    - Printing
+    - Weaving
+    - Colour
+    - Fibre basics
+  careers:
+    - title: Textile design assistant
+    - title: Print artist
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 to 2 years
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-ux-design
+  name: Diploma in UI/UX Design
+  shortName: UI/UX Design
+  summary: A diploma in screens for apps and websites. Leads to work such as UI designer and UX assistant.
+  aliases: []
+  interests:
+    - apps
+    - design
+  bestIf:
+    - You are interested in apps and design
+    - You want to work as UI designer or UX assistant
+  notForYouIf: []
+  coreSubjects:
+    - User research
+    - Wireframes
+    - Prototyping
+    - Visual design
+  careers:
+    - title: UI designer
+    - title: UX assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Design & Fashion
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="AbKya">
+<defs><linearGradient id="cd-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2017"/><stop offset="1" stop-color="#0D0F0C"/></linearGradient>
+  <radialGradient id="cd-g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#C8F560" stop-opacity=".6"/><stop offset="1" stop-color="#C8F560" stop-opacity="0"/></radialGradient></defs>
+  <rect width="64" height="64" rx="18" fill="url(#cd-t)"/>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="17.25" fill="none" stroke="#EDE8DC" stroke-opacity=".08" stroke-width="1.5"/>
+  <path d="M10.5 10.5 H50 L55.5 15 L50 19.5 H10.5 Z" fill="#C8F560" />
+  <path d="M42.5 18 V54" stroke="#EDE8DC" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M24 30.8 H42.5" stroke="#EDE8DC" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M14.5 44.5 C 14 48.5, 21 49.5, 25.5 46.5 C 33 41.5, 31 31, 23.5 30.5 C 31 28.5, 29.5 20, 21.5 20.5 C 18.5 20.7, 16.5 22, 15.5 23.5" fill="none" stroke="#EDE8DC" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14.5 44.5 C 14 48.5, 21 49.5, 25.5 46.5 C 33 41.5, 31 31, 23.5 30.5 C 31 28.5, 29.5 20, 21.5 20.5 C 18.5 20.7, 16.5 22, 15.5 23.5" fill="none" stroke="#0D0F0C" stroke-width="1.1" stroke-linecap="round" stroke-dasharray="2 2.6"/>
+  <circle cx="14.5" cy="44.5" r="9" fill="url(#cd-g)"/>
+  <circle cx="14.5" cy="44.5" r="3.9" fill="#C8F560"/>
+  <text x="76" y="44" font-family="Fraunces, 'Iowan Old Style', Georgia, serif" font-size="38" letter-spacing="-1"><tspan fill="#C8F560" font-style="italic" font-weight="500">Ab</tspan><tspan fill="#EDE8DC" font-weight="650">Kya</tspan></text>
+</svg>

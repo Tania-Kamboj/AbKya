@@ -1,0 +1,1325 @@
+# Degrees: engineering-technology
+# One list. Each course starts with "- slug:".
+
+- slug: btech-aeronautical
+  name: B.Tech / B.E. in Aeronautical Engineering
+  shortName: B.Tech Aeronautical
+  summary: A degree in how aircraft are designed, built and maintained. Leads to work such as aeronautical
+    engineer and maintenance engineer.
+  aliases: []
+  interests:
+    - aircraft
+    - machines
+  bestIf:
+    - You are interested in aircraft and machines
+    - You want to work as aeronautical engineer or maintenance engineer
+  notForYouIf: []
+  coreSubjects:
+    - Aerodynamics
+    - Aircraft structures
+    - Engines
+    - Maintenance
+  careers:
+    - title: Aeronautical engineer
+    - title: Maintenance engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-aerospace
+  name: B.Tech in Aerospace Engineering
+  shortName: B.Tech Aerospace
+  summary: A degree in aircraft and spacecraft design. Leads to work such as aerospace engineer and design engineer.
+  aliases: []
+  interests:
+    - aircraft
+    - space
+  bestIf:
+    - You are interested in aircraft and space
+    - You want to work as aerospace engineer or design engineer
+  notForYouIf: []
+  coreSubjects:
+    - Aerodynamics
+    - Propulsion
+    - Flight mechanics
+    - Structures
+  careers:
+    - title: Aerospace engineer
+    - title: Design engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-agricultural-engg
+  name: B.Tech in Agricultural Engineering
+  shortName: B.Tech Agricultural Engineering
+  summary: A degree in farm machines, irrigation and storage. Leads to work such as agricultural engineer and
+    irrigation engineer.
+  aliases: []
+  interests:
+    - farming
+    - machines
+  bestIf:
+    - You are interested in farming and machines
+    - You want to work as agricultural engineer or irrigation engineer
+  notForYouIf: []
+  coreSubjects:
+    - Farm machinery
+    - Irrigation
+    - Soil and water
+    - Food processing
+  careers:
+    - title: Agricultural engineer
+    - title: Irrigation engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-ai-ds
+  name: B.Tech in Artificial Intelligence and Data Science
+  shortName: B.Tech AI & Data Science
+  summary: A degree in machine learning, statistics and large data sets. Leads to work such as data scientist
+    and machine learning engineer.
+  aliases: []
+  interests:
+    - data
+    - computers
+  bestIf:
+    - You are interested in data and computers
+    - You want to work as data scientist or machine learning engineer
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - Statistics
+    - Machine learning
+    - Databases
+  careers:
+    - title: Data scientist
+    - title: Machine learning engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-automobile
+  name: B.Tech / B.E. in Automobile Engineering
+  shortName: B.Tech Automobile
+  summary: A degree in cars, two-wheelers and electric vehicles. Leads to work such as automobile engineer and
+    service engineer.
+  aliases: []
+  interests:
+    - vehicles
+    - machines
+  bestIf:
+    - You are interested in vehicles and machines
+    - You want to work as automobile engineer or service engineer
+  notForYouIf: []
+  coreSubjects:
+    - Engines
+    - Vehicle dynamics
+    - Electric drives
+    - Manufacturing
+  careers:
+    - title: Automobile engineer
+    - title: Service engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-biomedical
+  name: B.Tech in Biomedical Engineering
+  shortName: B.Tech Biomedical
+  summary: A degree in medical devices used in hospitals. Leads to work such as biomedical engineer and
+    equipment specialist.
+  aliases: []
+  interests:
+    - health
+    - electronics
+  bestIf:
+    - You are interested in health and electronics
+    - You want to work as biomedical engineer or equipment specialist
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy basics
+    - Electronics
+    - Medical instruments
+    - Imaging
+  careers:
+    - title: Biomedical engineer
+    - title: Equipment specialist
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-biotech
+  name: B.Tech in Biotechnology
+  shortName: B.Tech Biotechnology
+  summary: A degree in using living cells to make medicines and products. Leads to work such as biotechnologist
+    and quality analyst.
+  aliases: []
+  interests:
+    - biology
+    - research
+  bestIf:
+    - You are interested in biology and research
+    - You want to work as biotechnologist or quality analyst
+  notForYouIf: []
+  coreSubjects:
+    - Cell biology
+    - Genetics
+    - Bioprocess engineering
+    - Biochemistry
+  careers:
+    - title: Biotechnologist
+    - title: Quality analyst
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-chemical
+  name: B.Tech / B.E. in Chemical Engineering
+  shortName: B.Tech Chemical
+  summary: A degree in turning raw materials into useful products in large plants. Leads to work such as process
+    engineer and plant engineer.
+  aliases: []
+  interests:
+    - chemistry
+    - industry
+  bestIf:
+    - You are interested in chemistry and industry
+    - You want to work as process engineer or plant engineer
+  notForYouIf: []
+  coreSubjects:
+    - Process calculations
+    - Thermodynamics
+    - Mass transfer
+    - Reaction engineering
+  careers:
+    - title: Process engineer
+    - title: Plant engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-civil
+  name: B.Tech / B.E. in Civil Engineering
+  shortName: B.Tech Civil
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  summary: A 4-year degree on building roads, bridges, dams and buildings.
+  aliases:
+    - civil engineering
+  notForYouIf: []
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA (through CAT and other exams)
+  interests:
+    - construction
+    - buildings
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute. Check the admission brochure.
+  coreSubjects:
+    - Structural analysis
+    - Surveying
+    - Concrete technology
+    - Transportation engineering
+  careers:
+    - title: Site engineer
+      description: Manages construction work.
+    - title: Structural engineer
+      description: Checks that structures are safe.
+  bestIf:
+    - You enjoy Maths and Physics
+    - You are interested in civil work
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: National Testing Agency
+      url: https://nta.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: engineering
+
+- slug: btech-cse
+  name: B.Tech / B.E. in Computer Science and Engineering
+  shortName: B.Tech CSE
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  summary: A 4-year engineering degree on programming and computer systems. Leads to software and data jobs.
+  aliases:
+    - computer engineering
+    - software engineer
+    - be cse
+  notForYouIf: []
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA (through CAT and other exams)
+  interests:
+    - computers
+    - coding
+    - software
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute. Check the admission brochure.
+  coreSubjects:
+    - Programming
+    - Data structures and algorithms
+    - Operating systems
+    - Databases
+    - Computer networks
+  careers:
+    - title: Software developer
+      description: Builds apps and websites.
+    - title: Data analyst
+      description: Finds useful patterns in data.
+    - title: Cyber security analyst
+      description: Protects systems from attacks.
+  bestIf:
+    - You enjoy Maths and Physics
+    - You are interested in computer science and work
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: National Testing Agency
+      url: https://nta.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: engineering
+
+- slug: btech-dairy-tech
+  name: B.Tech in Dairy Technology
+  shortName: B.Tech Dairy Technology
+  summary: A degree in processing milk and milk products. Leads to work such as dairy technologist and plant manager.
+  aliases: []
+  interests:
+    - food
+    - dairy
+  bestIf:
+    - You are interested in food and dairy
+    - You want to work as dairy technologist or plant manager
+  notForYouIf: []
+  coreSubjects:
+    - Dairy chemistry
+    - Dairy microbiology
+    - Processing
+    - Plant management
+  careers:
+    - title: Dairy technologist
+    - title: Plant manager
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-ece
+  name: B.Tech / B.E. in Electronics and Communication Engineering
+  shortName: B.Tech ECE
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  summary: A 4-year degree on circuits, chips and communication systems.
+  aliases:
+    - electronics engineering
+  notForYouIf: []
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA (through CAT and other exams)
+  interests:
+    - electronics
+    - circuits
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute. Check the admission brochure.
+  coreSubjects:
+    - Electronic devices
+    - Digital circuits
+    - Signals and systems
+    - Communication systems
+  careers:
+    - title: Electronics engineer
+      description: Designs circuits and devices.
+    - title: Telecom engineer
+      description: Works on communication networks.
+  bestIf:
+    - You enjoy Maths and Physics
+    - You are interested in electronics and communication work
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: National Testing Agency
+      url: https://nta.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: engineering
+
+- slug: btech-electrical
+  name: B.Tech / B.E. in Electrical Engineering
+  shortName: B.Tech Electrical
+  summary: A degree in electricity, motors and power systems. Leads to work such as electrical engineer and
+    power plant engineer.
+  aliases: []
+  interests:
+    - electricity
+    - machines
+  bestIf:
+    - You are interested in electricity and machines
+    - You want to work as electrical engineer or power plant engineer
+  notForYouIf: []
+  coreSubjects:
+    - Circuit theory
+    - Electrical machines
+    - Power systems
+    - Control systems
+  careers:
+    - title: Electrical engineer
+    - title: Power plant engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-environmental
+  name: B.Tech in Environmental Engineering
+  shortName: B.Tech Environmental
+  summary: A degree in clean water, waste treatment and pollution control. Leads to work such as environmental
+    engineer and consultant.
+  aliases: []
+  interests:
+    - environment
+    - water
+  bestIf:
+    - You are interested in environment and water
+    - You want to work as environmental engineer or consultant
+  notForYouIf: []
+  coreSubjects:
+    - Water treatment
+    - Air pollution
+    - Waste management
+    - Ecology
+  careers:
+    - title: Environmental engineer
+    - title: Consultant
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-food-tech
+  name: B.Tech in Food Technology
+  shortName: B.Tech Food Technology
+  summary: A degree in processing and preserving food safely. Leads to work such as food technologist and
+    quality officer.
+  aliases: []
+  interests:
+    - food
+    - science
+  bestIf:
+    - You are interested in food and science
+    - You want to work as food technologist or quality officer
+  notForYouIf: []
+  coreSubjects:
+    - Food chemistry
+    - Microbiology
+    - Processing
+    - Packaging
+  careers:
+    - title: Food technologist
+    - title: Quality officer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-instrumentation
+  name: B.Tech in Instrumentation and Control Engineering
+  shortName: B.Tech Instrumentation
+  summary: A degree in measuring and controlling industrial processes. Leads to work such as instrumentation
+    engineer and control engineer.
+  aliases: []
+  interests:
+    - electronics
+    - industry
+  bestIf:
+    - You are interested in electronics and industry
+    - You want to work as instrumentation engineer or control engineer
+  notForYouIf: []
+  coreSubjects:
+    - Sensors
+    - Control systems
+    - Process control
+    - Electronics
+  careers:
+    - title: Instrumentation engineer
+    - title: Control engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-it
+  name: B.Tech / B.E. in Information Technology
+  shortName: B.Tech IT
+  summary: A degree in software, networks and managing computer systems. Leads to work such as software
+    developer and systems analyst.
+  aliases: []
+  interests:
+    - computers
+    - software
+  bestIf:
+    - You are interested in computers and software
+    - You want to work as software developer or systems analyst
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - Databases
+    - Networks
+    - Web technology
+  careers:
+    - title: Software developer
+    - title: Systems analyst
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-marine
+  name: B.Tech in Marine Engineering
+  shortName: B.Tech Marine
+  summary: A degree in engines and machinery on ships. Leads to work such as marine engineer and ship officer.
+  aliases: []
+  interests:
+    - ships
+    - machines
+  bestIf:
+    - You are interested in ships and machines
+    - You want to work as marine engineer or ship officer
+  notForYouIf: []
+  coreSubjects:
+    - Marine engines
+    - Naval architecture
+    - Electrical systems
+    - Safety
+  careers:
+    - title: Marine engineer
+    - title: Ship officer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-mechanical
+  name: B.Tech / B.E. in Mechanical Engineering
+  shortName: B.Tech Mechanical
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  summary: A 4-year degree on machines, engines, design and manufacturing.
+  aliases:
+    - mechanical engineering
+    - automobile engineer
+  notForYouIf: []
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA (through CAT and other exams)
+  interests:
+    - machines
+    - automobile
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute. Check the admission brochure.
+  coreSubjects:
+    - Engineering mechanics
+    - Thermodynamics
+    - Machine design
+    - Manufacturing
+  careers:
+    - title: Design engineer
+      description: Designs machine parts.
+    - title: Production engineer
+      description: Runs manufacturing lines.
+  bestIf:
+    - You enjoy Maths and Physics
+    - You are interested in mechanical work
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+    - label: National Testing Agency
+      url: https://nta.ac.in
+      type: official
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: engineering
+
+- slug: btech-mechatronics
+  name: B.Tech in Mechatronics Engineering
+  shortName: B.Tech Mechatronics
+  summary: A degree in machines that combine mechanics, electronics and software. Leads to work such as
+    automation engineer and robotics engineer.
+  aliases: []
+  interests:
+    - robots
+    - electronics
+  bestIf:
+    - You are interested in robots and electronics
+    - You want to work as automation engineer or robotics engineer
+  notForYouIf: []
+  coreSubjects:
+    - Sensors
+    - Control
+    - Robotics
+    - Machine design
+  careers:
+    - title: Automation engineer
+    - title: Robotics engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-metallurgy
+  name: B.Tech in Metallurgical and Materials Engineering
+  shortName: B.Tech Metallurgy
+  summary: A degree in metals and materials and how to improve them. Leads to work such as metallurgist and
+    materials engineer.
+  aliases: []
+  interests:
+    - metals
+    - materials
+  bestIf:
+    - You are interested in metals and materials
+    - You want to work as metallurgist or materials engineer
+  notForYouIf: []
+  coreSubjects:
+    - Physical metallurgy
+    - Iron and steel making
+    - Materials testing
+    - Thermodynamics
+  careers:
+    - title: Metallurgist
+    - title: Materials engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-mining
+  name: B.Tech in Mining Engineering
+  shortName: B.Tech Mining
+  summary: A degree in safe extraction of coal and minerals. Leads to work such as mining engineer and safety officer.
+  aliases: []
+  interests:
+    - minerals
+    - field work
+  bestIf:
+    - You are interested in minerals and field work
+    - You want to work as mining engineer or safety officer
+  notForYouIf: []
+  coreSubjects:
+    - Mine surveying
+    - Rock mechanics
+    - Mine safety
+    - Ventilation
+  careers:
+    - title: Mining engineer
+    - title: Safety officer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-petroleum
+  name: B.Tech in Petroleum Engineering
+  shortName: B.Tech Petroleum
+  summary: A degree in finding and producing oil and natural gas. Leads to work such as petroleum engineer and
+    drilling engineer.
+  aliases: []
+  interests:
+    - energy
+    - field work
+  bestIf:
+    - You are interested in energy and field work
+    - You want to work as petroleum engineer or drilling engineer
+  notForYouIf: []
+  coreSubjects:
+    - Drilling
+    - Reservoir engineering
+    - Production
+    - Geology basics
+  careers:
+    - title: Petroleum engineer
+    - title: Drilling engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-production
+  name: B.Tech in Production and Industrial Engineering
+  shortName: B.Tech Production
+  summary: A degree in making factories faster, safer and less wasteful. Leads to work such as production
+    engineer and quality engineer.
+  aliases: []
+  interests:
+    - manufacturing
+    - planning
+  bestIf:
+    - You are interested in manufacturing and planning
+    - You want to work as production engineer or quality engineer
+  notForYouIf: []
+  coreSubjects:
+    - Manufacturing
+    - Operations research
+    - Quality
+    - Plant design
+  careers:
+    - title: Production engineer
+    - title: Quality engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-robotics
+  name: B.Tech in Robotics and Automation
+  shortName: B.Tech Robotics
+  summary: A degree in designing and programming robots. Leads to work such as robotics engineer and automation
+    engineer.
+  aliases: []
+  interests:
+    - robots
+    - programming
+  bestIf:
+    - You are interested in robots and programming
+    - You want to work as robotics engineer or automation engineer
+  notForYouIf: []
+  coreSubjects:
+    - Robot kinematics
+    - Control
+    - Programming
+    - Sensors
+  careers:
+    - title: Robotics engineer
+    - title: Automation engineer
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering
+
+- slug: btech-textile
+  name: B.Tech in Textile Technology
+  shortName: B.Tech Textile
+  summary: A degree in fibres, yarn and fabric manufacturing. Leads to work such as textile engineer and quality
+    manager.
+  aliases: []
+  interests:
+    - fabric
+    - industry
+  bestIf:
+    - You are interested in fabric and industry
+    - You want to work as textile engineer or quality manager
+  notForYouIf: []
+  coreSubjects:
+    - Fibre science
+    - Spinning
+    - Weaving
+    - Textile testing
+  careers:
+    - title: Textile engineer
+    - title: Quality manager
+  status: draft
+  sources:
+    - label: All India Council for Technical Education
+      url: https://www.aicte-india.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: engineering-technology
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 pass with Physics and Mathematics along with the other subjects and minimum marks set by
+    AICTE and the institute.
+  entranceExams:
+    - jee-main
+    - jee-advanced
+  otherEntrance:
+    - State engineering entrance exams
+    - Institute-level exams
+  governmentExamsAfter:
+    - GATE (higher studies and some public sector jobs)
+    - UPSC Engineering Services (for eligible branches)
+    - SSC Junior Engineer and state engineer recruitment
+  higherStudies:
+    - M.Tech / M.E. (usually through GATE)
+    - MBA
+  collegeList: engineering

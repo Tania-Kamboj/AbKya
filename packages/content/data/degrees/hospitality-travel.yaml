@@ -1,0 +1,431 @@
+# Degrees: hospitality-travel
+# One list. Each course starts with "- slug:".
+
+- slug: bba-aviation
+  name: BBA in Aviation Management
+  shortName: BBA Aviation
+  summary: A degree in airport and airline operations. Leads to work such as airport executive and airline
+    ground staff.
+  aliases: []
+  interests:
+    - aircraft
+    - management
+  bestIf:
+    - You are interested in aircraft and management
+    - You want to work as airport executive or airline ground staff
+  notForYouIf: []
+  coreSubjects:
+    - Airport operations
+    - Aviation law
+    - Safety
+    - Management
+  careers:
+    - title: Airport executive
+    - title: Airline ground staff
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: bba-event
+  name: BBA in Event Management
+  shortName: BBA Event Management
+  summary: A degree in planning weddings, shows and conferences. Leads to work such as event planner and coordinator.
+  aliases: []
+  interests:
+    - events
+    - organising
+  bestIf:
+    - You are interested in events and organising
+    - You want to work as event planner or coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Event planning
+    - Budgeting
+    - Marketing
+    - Vendor management
+  careers:
+    - title: Event planner
+    - title: Coordinator
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: bhm
+  name: Bachelor of Hotel Management
+  shortName: BHM
+  summary: A degree in running hotel departments. Leads to work such as hotel executive and guest relations officer.
+  aliases: []
+  interests:
+    - hotels
+    - service
+  bestIf:
+    - You are interested in hotels and service
+    - You want to work as hotel executive or guest relations officer
+  notForYouIf: []
+  coreSubjects:
+    - Food and beverage
+    - Front office
+    - Accounts
+    - Marketing
+  careers:
+    - title: Hotel executive
+    - title: Guest relations officer
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: bsc-culinary
+  name: B.Sc in Culinary Arts
+  shortName: B.Sc Culinary Arts
+  summary: A degree in professional cooking and kitchen management. Leads to work such as chef and food entrepreneur.
+  aliases: []
+  interests:
+    - cooking
+    - food
+  bestIf:
+    - You are interested in cooking and food
+    - You want to work as chef or food entrepreneur
+  notForYouIf: []
+  coreSubjects:
+    - Cooking techniques
+    - Bakery
+    - Food safety
+    - Kitchen costing
+  careers:
+    - title: Chef
+    - title: Food entrepreneur
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: bsc-hospitality
+  name: B.Sc in Hospitality and Hotel Administration
+  shortName: B.Sc Hospitality
+  summary: A degree in hotel kitchens, service and front office. Leads to work such as hotel manager trainee and
+    chef trainee.
+  aliases: []
+  interests:
+    - hotels
+    - people
+  bestIf:
+    - You are interested in hotels and people
+    - You want to work as hotel manager trainee or chef trainee
+  notForYouIf: []
+  coreSubjects:
+    - Food production
+    - Service
+    - Front office
+    - Housekeeping
+  careers:
+    - title: Hotel manager trainee
+    - title: Chef trainee
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: bsc-hotel-catering
+  name: B.Sc in Catering Science and Hotel Management
+  shortName: B.Sc Catering Science
+  summary: A degree in large-scale cooking and catering services. Leads to work such as catering manager and
+    cook supervisor.
+  aliases: []
+  interests:
+    - food
+    - service
+  bestIf:
+    - You are interested in food and service
+    - You want to work as catering manager or cook supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Quantity cooking
+    - Nutrition
+    - Service
+    - Costing
+  careers:
+    - title: Catering manager
+    - title: Cook supervisor
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: bsc-nautical
+  name: B.Sc in Nautical Science
+  shortName: B.Sc Nautical Science
+  summary: A degree in navigating and running merchant ships. Leads to work such as deck cadet and ship officer.
+  aliases: []
+  interests:
+    - sea
+    - travel
+  bestIf:
+    - You are interested in sea and travel
+    - You want to work as deck cadet or ship officer
+  notForYouIf: []
+  coreSubjects:
+    - Navigation
+    - Seamanship
+    - Ship stability
+    - Maritime law
+  careers:
+    - title: Deck cadet
+    - title: Ship officer
+  status: draft
+  sources:
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+    - label: Indian Maritime University
+      url: https://www.imu.edu.in
+      type: university
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: 3 years
+  eligibility: Class 12 with Physics and Mathematics. Medical fitness standards apply.
+  entranceExams: []
+  otherEntrance: []
+  governmentExamsAfter:
+    - Merchant navy and aviation recruitment
+    - Coast Guard entries where eligible
+  higherStudies:
+    - Professional licences from DGCA or DG Shipping
+
+- slug: bttm
+  name: Bachelor of Travel and Tourism Management
+  shortName: BTTM
+  summary: A degree in planning tours and managing travel businesses. Leads to work such as travel consultant
+    and tour manager.
+  aliases: []
+  interests:
+    - travel
+    - places
+  bestIf:
+    - You are interested in travel and places
+    - You want to work as travel consultant or tour manager
+  notForYouIf: []
+  coreSubjects:
+    - Tourism geography
+    - Ticketing
+    - Tour operations
+    - Marketing
+  careers:
+    - title: Travel consultant
+    - title: Tour manager
+  status: draft
+  sources:
+    - label: National Council for Hotel Management
+      url: https://nchm.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass with English. Age and marks rules vary by institute.
+  entranceExams:
+    - nchm-jee
+  otherEntrance:
+    - Institute tests
+  governmentExamsAfter:
+    - Tourism department and railway catering posts
+    - Graduate-level government exams
+  higherStudies:
+    - Master's in hospitality or tourism
+    - MBA
+
+- slug: commercial-pilot
+  name: Commercial Pilot Licence Training
+  shortName: Commercial Pilot
+  summary: A degree in flying aircraft as a licensed pilot. Leads to work such as commercial pilot and flight
+    instructor.
+  aliases: []
+  interests:
+    - flying
+    - aircraft
+  bestIf:
+    - You are interested in flying and aircraft
+    - You want to work as commercial pilot or flight instructor
+  notForYouIf: []
+  coreSubjects:
+    - Air navigation
+    - Meteorology
+    - Air regulations
+    - Flight training
+  careers:
+    - title: Commercial pilot
+    - title: Flight instructor
+  status: draft
+  sources:
+    - label: Directorate General of Civil Aviation
+      url: https://www.dgca.gov.in
+      type: regulator
+    - label: Indian Maritime University
+      url: https://www.imu.edu.in
+      type: university
+  lastVerified: null
+  verifiedBy: null
+  category: hospitality-travel
+  eligibleStreams:
+    - pcm
+    - pcmb
+  duration: About 1.5 to 2 years
+  eligibility: Class 12 with Physics and Mathematics. Medical fitness standards apply.
+  entranceExams: []
+  otherEntrance: []
+  governmentExamsAfter:
+    - Merchant navy and aviation recruitment
+    - Coast Guard entries where eligible
+  higherStudies:
+    - Professional licences from DGCA or DG Shipping

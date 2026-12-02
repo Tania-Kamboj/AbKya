@@ -1,0 +1,406 @@
+# Degrees: vocational
+# One list. Each course starts with "- slug:".
+
+- slug: bvoc-automobile
+  name: B.Voc in Automobile Servicing
+  shortName: B.Voc Automobile
+  summary: A degree in vehicle service and workshop work. Leads to work such as service advisor and workshop
+    supervisor.
+  aliases: []
+  interests:
+    - vehicles
+    - repair
+  bestIf:
+    - You are interested in vehicles and repair
+    - You want to work as service advisor or workshop supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Engines
+    - Electricals
+    - Diagnostics
+    - Workshop practice
+  careers:
+    - title: Service advisor
+    - title: Workshop supervisor
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-banking
+  name: B.Voc in Banking and Financial Services
+  shortName: B.Voc Banking
+  summary: A degree in banking operations and financial products. Leads to work such as banking associate and
+    loan executive.
+  aliases: []
+  interests:
+    - banking
+    - money
+  bestIf:
+    - You are interested in banking and money
+    - You want to work as banking associate or loan executive
+  notForYouIf: []
+  coreSubjects:
+    - Banking
+    - Accounting
+    - Insurance
+    - Digital payments
+  careers:
+    - title: Banking associate
+    - title: Loan executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-food-processing
+  name: B.Voc in Food Processing
+  shortName: B.Voc Food Processing
+  summary: A degree in food plant work and quality control. Leads to work such as food process technician and
+    quality assistant.
+  aliases: []
+  interests:
+    - food
+    - industry
+  bestIf:
+    - You are interested in food and industry
+    - You want to work as food process technician or quality assistant
+  notForYouIf: []
+  coreSubjects:
+    - Processing
+    - Food safety
+    - Packaging
+    - Internship
+  careers:
+    - title: Food process technician
+    - title: Quality assistant
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-healthcare
+  name: B.Voc in Healthcare Services
+  shortName: B.Voc Healthcare
+  summary: A degree in support roles in hospitals. Leads to work such as patient care coordinator and records officer.
+  aliases: []
+  interests:
+    - health
+    - service
+  bestIf:
+    - You are interested in health and service
+    - You want to work as patient care coordinator or records officer
+  notForYouIf: []
+  coreSubjects:
+    - Patient care
+    - Medical records
+    - Hospital operations
+    - Internship
+  careers:
+    - title: Patient care coordinator
+    - title: Records officer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-it
+  name: B.Voc in Software Development
+  shortName: B.Voc Software
+  summary: A degree in practical programming and web skills. Leads to work such as junior developer and web designer.
+  aliases: []
+  interests:
+    - coding
+    - computers
+  bestIf:
+    - You are interested in coding and computers
+    - You want to work as junior developer or web designer
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - Web development
+    - Databases
+    - Projects
+  careers:
+    - title: Junior developer
+    - title: Web designer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-media
+  name: B.Voc in Media and Entertainment
+  shortName: B.Voc Media
+  summary: A degree in video, editing and content production. Leads to work such as video editor and content producer.
+  aliases: []
+  interests:
+    - video
+    - media
+  bestIf:
+    - You are interested in video and media
+    - You want to work as video editor or content producer
+  notForYouIf: []
+  coreSubjects:
+    - Camera
+    - Editing
+    - Sound
+    - Content
+  careers:
+    - title: Video editor
+    - title: Content producer
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-retail
+  name: B.Voc in Retail Management
+  shortName: B.Voc Retail
+  summary: A degree in shop operations and customer service. Leads to work such as store supervisor and sales
+    executive.
+  aliases: []
+  interests:
+    - retail
+    - people
+  bestIf:
+    - You are interested in retail and people
+    - You want to work as store supervisor or sales executive
+  notForYouIf: []
+  coreSubjects:
+    - Retail operations
+    - Sales
+    - Billing
+    - Internship
+  careers:
+    - title: Store supervisor
+    - title: Sales executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted
+
+- slug: bvoc-tourism
+  name: B.Voc in Tourism and Hospitality
+  shortName: B.Voc Tourism
+  summary: A degree in guest services and tour operations. Leads to work such as tour coordinator and guest executive.
+  aliases: []
+  interests:
+    - travel
+    - service
+  bestIf:
+    - You are interested in travel and service
+    - You want to work as tour coordinator or guest executive
+  notForYouIf: []
+  coreSubjects:
+    - Tour operations
+    - Front office
+    - Communication
+    - Internship
+  careers:
+    - title: Tour coordinator
+    - title: Guest executive
+  status: draft
+  sources:
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+  lastVerified: null
+  verifiedBy: null
+  category: vocational
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 years (with exit options)
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams: []
+  otherEntrance:
+    - Merit-based admission or college tests
+  governmentExamsAfter:
+    - Graduate-level government exams (check that B.Voc is accepted)
+    - Skill development posts
+  higherStudies:
+    - M.Voc
+    - Other postgraduate courses where B.Voc is accepted

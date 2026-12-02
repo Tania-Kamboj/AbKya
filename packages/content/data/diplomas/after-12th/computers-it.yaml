@@ -1,0 +1,427 @@
+# Diplomas after-12th: Computers & IT
+# One list. Each course starts with "- slug:".
+
+- slug: dip-cloud
+  name: Diploma in Cloud Computing
+  shortName: Cloud Computing
+  summary: A diploma in using cloud servers and services. Leads to work such as cloud support associate and
+    system assistant.
+  aliases: []
+  interests:
+    - cloud
+    - computers
+  bestIf:
+    - You are interested in cloud and computers
+    - You want to work as cloud support associate or system assistant
+  notForYouIf: []
+  coreSubjects:
+    - Linux
+    - Networking
+    - Cloud platforms
+    - Security
+  careers:
+    - title: Cloud support associate
+    - title: System assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-computer-applications
+  name: Diploma in Computer Applications
+  shortName: DCA
+  summary: A diploma in computer use, office software and basic programming. Leads to work such as computer
+    operator and office assistant.
+  aliases: []
+  interests:
+    - computers
+  bestIf:
+    - You are interested in computers
+    - You want to work as computer operator or office assistant
+  notForYouIf: []
+  coreSubjects:
+    - Computer basics
+    - Office software
+    - Programming basics
+    - Internet
+  careers:
+    - title: Computer operator
+    - title: Office assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry:
+    - degree: bca
+      joinYear: 2nd year
+      yearsLeft: Usually 2 years
+      requirements:
+        - Pass a recognised diploma that the university accepts for lateral entry
+      admission: Only some universities offer lateral entry.
+
+- slug: dip-cyber-security
+  name: Diploma in Cyber Security
+  shortName: Cyber Security
+  summary: A diploma in keeping computers and accounts safe. Leads to work such as security support executive
+    and network assistant.
+  aliases: []
+  interests:
+    - security
+    - computers
+  bestIf:
+    - You are interested in security and computers
+    - You want to work as security support executive or network assistant
+  notForYouIf: []
+  coreSubjects:
+    - Networking
+    - Security basics
+    - Cyber law
+    - Tools
+  careers:
+    - title: Security support executive
+    - title: Network assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-data-analytics
+  name: Diploma in Data Analytics
+  shortName: Data Analytics
+  summary: A diploma in spreadsheets, databases and dashboards. Leads to work such as data assistant and report
+    analyst.
+  aliases: []
+  interests:
+    - data
+    - numbers
+  bestIf:
+    - You are interested in data and numbers
+    - You want to work as data assistant or report analyst
+  notForYouIf: []
+  coreSubjects:
+    - Spreadsheets
+    - SQL
+    - Statistics
+    - Visualisation
+  careers:
+    - title: Data assistant
+    - title: Report analyst
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-dtp
+  name: Diploma in Desktop Publishing
+  shortName: Desktop Publishing
+  summary: A diploma in page layout for books, newspapers and print. Leads to work such as DTP operator and
+    layout artist.
+  aliases: []
+  interests:
+    - printing
+    - design
+  bestIf:
+    - You are interested in printing and design
+    - You want to work as DTP operator or layout artist
+  notForYouIf: []
+  coreSubjects:
+    - Typography
+    - Layout software
+    - Image editing
+    - Printing
+  careers:
+    - title: DTP operator
+    - title: Layout artist
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-mobile-apps
+  name: Diploma in Mobile App Development
+  shortName: Mobile App Development
+  summary: A diploma in making apps for phones. Leads to work such as app developer and test engineer.
+  aliases: []
+  interests:
+    - apps
+    - coding
+  bestIf:
+    - You are interested in apps and coding
+    - You want to work as app developer or test engineer
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - App design
+    - Databases
+    - Publishing
+  careers:
+    - title: App developer
+    - title: Test engineer
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-networking
+  name: Diploma in Computer Hardware and Networking
+  shortName: Hardware & Networking
+  summary: A diploma in repairing computers and setting up networks. Leads to work such as network technician
+    and hardware engineer assistant.
+  aliases: []
+  interests:
+    - hardware
+    - networks
+  bestIf:
+    - You are interested in hardware and networks
+    - You want to work as network technician or hardware engineer assistant
+  notForYouIf: []
+  coreSubjects:
+    - Hardware
+    - Operating systems
+    - Networking
+    - Troubleshooting
+  careers:
+    - title: Network technician
+    - title: Hardware engineer assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-software-dev
+  name: Diploma in Software Development
+  shortName: Software Development
+  summary: A diploma in writing and testing programs. Leads to work such as junior developer and software tester.
+  aliases: []
+  interests:
+    - coding
+    - logic
+  bestIf:
+    - You are interested in coding and logic
+    - You want to work as junior developer or software tester
+  notForYouIf: []
+  coreSubjects:
+    - Programming
+    - Databases
+    - Testing
+    - Projects
+  careers:
+    - title: Junior developer
+    - title: Software tester
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []
+
+- slug: dip-web-design
+  name: Diploma in Web Design
+  shortName: Web Design
+  summary: A diploma in building and designing websites. Leads to work such as web designer and front-end assistant.
+  aliases: []
+  interests:
+    - websites
+    - design
+  bestIf:
+    - You are interested in websites and design
+    - You want to work as web designer or front-end assistant
+  notForYouIf: []
+  coreSubjects:
+    - HTML and CSS
+    - JavaScript basics
+    - Design
+    - Hosting
+  careers:
+    - title: Web designer
+    - title: Front-end assistant
+  status: draft
+  sources:
+    - label: Skill India Digital
+      url: https://www.skillindiadigital.gov.in
+      type: official
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  level: after-12th
+  field: Computers & IT
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 1 year
+  eligibility: Class 12 pass in any stream. Check that the institute and course are recognised.
+  admissionRoute: Merit-based admission or the institute's own test.
+  entranceExams: []
+  governmentExamsAfter: []
+  lateralEntry: []

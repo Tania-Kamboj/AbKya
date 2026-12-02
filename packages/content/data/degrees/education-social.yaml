@@ -1,0 +1,414 @@
+# Degrees: education-social
+# One list. Each course starts with "- slug:".
+
+- slug: bba-sports
+  name: BBA in Sports Management
+  shortName: BBA Sports Management
+  summary: A degree in managing teams, events and sports bodies. Leads to work such as sports manager and event
+    executive.
+  aliases: []
+  interests:
+    - sports
+    - business
+  bestIf:
+    - You are interested in sports and business
+    - You want to work as sports manager or event executive
+  notForYouIf: []
+  coreSubjects:
+    - Sports marketing
+    - Event management
+    - Law
+    - Finance
+  careers:
+    - title: Sports manager
+    - title: Event executive
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: beled
+  name: Bachelor of Elementary Education
+  shortName: B.El.Ed
+  summary: A degree in teaching at primary and upper primary level. Leads to work such as primary teacher and
+    curriculum assistant.
+  aliases: []
+  interests:
+    - teaching
+    - children
+  bestIf:
+    - You are interested in teaching and children
+    - You want to work as primary teacher or curriculum assistant
+  notForYouIf: []
+  coreSubjects:
+    - Child development
+    - Pedagogy
+    - School subjects
+    - Internship
+  careers:
+    - title: Primary teacher
+    - title: Curriculum assistant
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: bped
+  name: Bachelor of Physical Education and Sports
+  shortName: B.P.Ed / BPES
+  summary: A degree in sports, fitness and coaching. Leads to work such as physical education teacher and coach.
+  aliases: []
+  interests:
+    - sports
+    - fitness
+  bestIf:
+    - You are interested in sports and fitness
+    - You want to work as physical education teacher or coach
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Sports training
+    - Health education
+    - Coaching
+  careers:
+    - title: Physical education teacher
+    - title: Coach
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: bsc-special-education
+  name: Integrated Special Education Degree
+  shortName: B.Ed Special Education
+  summary: A degree in teaching children with disabilities. Leads to work such as special educator and inclusion
+    coordinator.
+  aliases: []
+  interests:
+    - teaching
+    - care
+  bestIf:
+    - You are interested in teaching and care
+    - You want to work as special educator or inclusion coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Disability studies
+    - Teaching methods
+    - Psychology
+    - Therapy basics
+  careers:
+    - title: Special educator
+    - title: Inclusion coordinator
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: bsc-sports-science
+  name: B.Sc in Sports Science
+  shortName: B.Sc Sports Science
+  summary: A degree in how the body performs in sport. Leads to work such as sports analyst and fitness specialist.
+  aliases: []
+  interests:
+    - sports
+    - science
+  bestIf:
+    - You are interested in sports and science
+    - You want to work as sports analyst or fitness specialist
+  notForYouIf: []
+  coreSubjects:
+    - Exercise physiology
+    - Biomechanics
+    - Sports nutrition
+    - Psychology
+  careers:
+    - title: Sports analyst
+    - title: Fitness specialist
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: bsc-yoga
+  name: B.A. / B.Sc in Yoga
+  shortName: B.Sc Yoga
+  summary: A degree in yoga practice and teaching. Leads to work such as yoga instructor and wellness trainer.
+  aliases: []
+  interests:
+    - yoga
+    - wellness
+  bestIf:
+    - You are interested in yoga and wellness
+    - You want to work as yoga instructor or wellness trainer
+  notForYouIf: []
+  coreSubjects:
+    - Yoga philosophy
+    - Asanas
+    - Anatomy
+    - Teaching methods
+  careers:
+    - title: Yoga instructor
+    - title: Wellness trainer
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: bsw
+  name: Bachelor of Social Work
+  shortName: BSW
+  summary: A degree in working with families and communities. Leads to work such as social worker and NGO coordinator.
+  aliases: []
+  interests:
+    - community
+    - helping people
+  bestIf:
+    - You are interested in community and helping people
+    - You want to work as social worker or NGO coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Social work methods
+    - Psychology
+    - Community development
+    - Fieldwork
+  careers:
+    - title: Social worker
+    - title: NGO coordinator
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 3 to 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field
+
+- slug: itep
+  name: Integrated Teacher Education Programme (B.A./B.Sc./B.Com. B.Ed.)
+  shortName: ITEP
+  summary: A degree in a subject degree and teacher training together. Leads to work such as school teacher and
+    education coordinator.
+  aliases: []
+  interests:
+    - teaching
+    - children
+  bestIf:
+    - You are interested in teaching and children
+    - You want to work as school teacher or education coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Education
+    - Child psychology
+    - Teaching methods
+    - Major subject
+  careers:
+    - title: School teacher
+    - title: Education coordinator
+  status: draft
+  sources:
+    - label: National Council for Teacher Education
+      url: https://ncte.gov.in
+      type: regulator
+    - label: University Grants Commission
+      url: https://www.ugc.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: education-social
+  eligibleStreams:
+    - pcm
+    - pcb
+    - pcmb
+    - commerce-maths
+    - commerce
+    - arts
+  duration: 4 years
+  eligibility: Class 12 pass in any stream. Marks and subject rules vary by university, so check the admission notice.
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - University or state tests
+  governmentExamsAfter:
+    - CTET and State TET (for teaching courses)
+    - Social welfare department posts
+    - Sports quota and coaching posts
+  higherStudies:
+    - Master's in the same field

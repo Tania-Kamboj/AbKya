@@ -1,0 +1,20 @@
+slug: any-to-media
+from:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+to: media
+toLabel: Media and Journalism
+verdict: open
+explanation: Journalism and mass communication courses are generally open to all streams.
+steps: []
+status: draft
+sources:
+  - label: University Grants Commission
+    url: https://www.ugc.gov.in
+    type: regulator
+lastVerified: null
+verifiedBy: null

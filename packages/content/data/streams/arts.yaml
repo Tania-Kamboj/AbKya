@@ -1,0 +1,86 @@
+slug: arts
+name: Arts / Humanities
+shortName: Arts
+aliases:
+  - humanities
+  - arts stream
+summary: History, Political Science, Geography, Psychology and more. Leads to law, civil services,
+  media and design.
+bestIf:
+  - You like reading, writing and discussing society
+  - You are curious about people, history or current affairs
+notForYouIf:
+  - You want engineering or medicine, which need science subjects
+interests:
+  - history
+  - writing
+  - society
+  - law
+  - civil services
+  - drawing
+subjects:
+  compulsory:
+    - English
+    - Three or four humanities subjects chosen from the school's list
+  optional:
+    - History
+    - Political Science
+    - Geography
+    - Psychology
+    - Sociology
+    - Economics
+    - Fine Arts
+coreTopics:
+  - subject: History
+    topics:
+      - Ancient India
+      - Medieval India
+      - Modern India
+      - World history
+  - subject: Political Science
+    topics:
+      - Indian Constitution
+      - Political theory
+      - World politics
+  - subject: Geography
+    topics:
+      - Physical geography
+      - Human geography
+      - Maps and practical work
+  - subject: Economics
+    topics:
+      - Microeconomics
+      - Macroeconomics
+      - Indian economy
+      - Statistics
+examsToPrepare:
+  - cuet-ug
+  - clat
+  - nid-dat
+  - nift
+  - nda
+degreeCategories:
+  - arts-humanities
+  - law
+  - media
+  - design
+  - commerce-management
+careers:
+  - title: Civil servant
+    description: Joins government service through exams such as those of UPSC, after graduation.
+  - title: Lawyer
+    description: Advises clients and argues cases.
+  - title: Journalist
+    description: Researches and reports news.
+  - title: Counsellor or psychologist
+    description: Needs postgraduate study to practise.
+status: draft
+sources:
+  - label: CBSE curriculum
+    url: https://cbseacademic.nic.in
+    type: regulator
+  - label: NCERT textbooks (free)
+    url: https://ncert.nic.in/textbook.php
+    type: official
+lastVerified: null
+verifiedBy: null

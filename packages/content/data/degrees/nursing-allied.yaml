@@ -1,0 +1,778 @@
+# Degrees: nursing-allied
+# One list. Each course starts with "- slug:".
+
+- slug: baslp
+  name: Bachelor in Audiology and Speech-Language Pathology
+  shortName: BASLP
+  summary: A degree in hearing and speech problems. Leads to work such as audiologist and speech therapist.
+  aliases: []
+  interests:
+    - speech
+    - health
+  bestIf:
+    - You are interested in speech and health
+    - You want to work as audiologist or speech therapist
+  notForYouIf: []
+  coreSubjects:
+    - Phonetics
+    - Audiology
+    - Speech disorders
+    - Therapy
+  careers:
+    - title: Audiologist
+    - title: Speech therapist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bot
+  name: Bachelor of Occupational Therapy
+  shortName: B.Occupational Therapy
+  summary: A degree in helping people manage daily activities after illness or injury. Leads to work such as
+    occupational therapist and rehabilitation specialist.
+  aliases: []
+  interests:
+    - rehabilitation
+    - people
+  bestIf:
+    - You are interested in rehabilitation and people
+    - You want to work as occupational therapist or rehabilitation specialist
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Psychology
+    - Rehabilitation
+    - Therapy methods
+  careers:
+    - title: Occupational therapist
+    - title: Rehabilitation specialist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: About 4.5 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bpharm
+  name: Bachelor of Pharmacy
+  shortName: B.Pharm
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+    - pcm
+  duration: 4 years
+  summary: "A degree about medicines: how they are made, tested and used safely."
+  aliases:
+    - pharmacy
+    - pharmacist
+    - medical store
+  notForYouIf: []
+  entranceExams:
+    - cuet-ug
+  otherEntrance:
+    - State pharmacy entrance tests
+    - CUET-UG for some universities
+  governmentExamsAfter:
+    - Government pharmacist and drug inspector recruitment
+  higherStudies:
+    - M.Pharm (often through GPAT)
+  interests:
+    - medicines
+    - chemistry
+  bestIf:
+    - You like Chemistry and Biology
+  eligibility: Class 12 with Physics, Chemistry and Mathematics or Biology, as set by the Pharmacy Council of India.
+  coreSubjects:
+    - Pharmaceutics
+    - Pharmaceutical chemistry
+    - Pharmacology
+    - Pharmacognosy
+  careers:
+    - title: Pharmacist
+      description: Dispenses medicines after registration.
+    - title: Quality control officer
+      description: Tests medicines in industry.
+  sources:
+    - label: Pharmacy Council of India
+      url: https://www.pci.nic.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+  collegeList: pharmacy
+
+- slug: bpt
+  name: Bachelor of Physiotherapy
+  shortName: BPT
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: About 4.5 years including internship
+  summary: A degree to help people recover movement through exercise and therapy.
+  aliases:
+    - physio
+    - physiotherapist
+  notForYouIf: []
+  entranceExams: []
+  otherEntrance:
+    - State or university entrance tests
+  governmentExamsAfter:
+    - Government physiotherapist recruitment
+  higherStudies:
+    - MPT
+  interests:
+    - healthcare
+    - sports
+  bestIf:
+    - You like healthcare and working closely with patients
+  eligibility: Class 12 with Physics, Chemistry and Biology. Entrance and duration vary by university.
+  coreSubjects:
+    - Anatomy
+    - Exercise therapy
+    - Electrotherapy
+    - Orthopaedics
+  careers:
+    - title: Physiotherapist
+      description: Works in hospitals, sports teams or own clinic.
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+
+- slug: bsc-anaesthesia
+  name: B.Sc in Anaesthesia Technology
+  shortName: B.Sc Anaesthesia
+  summary: A degree in helping doctors give anaesthesia safely. Leads to work such as anaesthesia technologist
+    and ICU technologist.
+  aliases: []
+  interests:
+    - health
+    - equipment
+  bestIf:
+    - You are interested in health and equipment
+    - You want to work as anaesthesia technologist or ICU technologist
+  notForYouIf: []
+  coreSubjects:
+    - Physiology
+    - Anaesthesia equipment
+    - Monitoring
+    - Critical care
+  careers:
+    - title: Anaesthesia technologist
+    - title: ICU technologist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-cardiac-tech
+  name: B.Sc in Cardiac Care Technology
+  shortName: B.Sc Cardiac Care
+  summary: A degree in heart tests and support in cardiac units. Leads to work such as cardiac technologist and
+    cath lab technician.
+  aliases: []
+  interests:
+    - heart
+    - health
+  bestIf:
+    - You are interested in heart and health
+    - You want to work as cardiac technologist or cath lab technician
+  notForYouIf: []
+  coreSubjects:
+    - Heart anatomy
+    - ECG
+    - Echocardiography
+    - Cath lab basics
+  careers:
+    - title: Cardiac technologist
+    - title: Cath lab technician
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-dialysis
+  name: B.Sc in Dialysis Technology
+  shortName: B.Sc Dialysis
+  summary: A degree in dialysis treatment for kidney patients. Leads to work such as dialysis technologist and
+    unit supervisor.
+  aliases: []
+  interests:
+    - health
+    - patient care
+  bestIf:
+    - You are interested in health and patient care
+    - You want to work as dialysis technologist or unit supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Kidney physiology
+    - Dialysis machines
+    - Infection control
+    - Patient care
+  careers:
+    - title: Dialysis technologist
+    - title: Unit supervisor
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-emergency-care
+  name: B.Sc in Emergency Medical Technology
+  shortName: B.Sc Emergency Care
+  summary: A degree in first response and emergency room support. Leads to work such as emergency medical
+    technologist and ambulance specialist.
+  aliases: []
+  interests:
+    - emergency
+    - health
+  bestIf:
+    - You are interested in emergency and health
+    - You want to work as emergency medical technologist or ambulance specialist
+  notForYouIf: []
+  coreSubjects:
+    - Trauma care
+    - Life support
+    - Ambulance care
+    - Pharmacology basics
+  careers:
+    - title: Emergency medical technologist
+    - title: Ambulance specialist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-mlt
+  name: B.Sc in Medical Laboratory Technology
+  shortName: B.Sc Medical Lab Technology
+  summary: A degree in running medical tests in laboratories. Leads to work such as lab technologist and
+    diagnostic lab supervisor.
+  aliases: []
+  interests:
+    - laboratory
+    - health
+  bestIf:
+    - You are interested in laboratory and health
+    - You want to work as lab technologist or diagnostic lab supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Haematology
+    - Biochemistry
+    - Microbiology
+    - Pathology
+  careers:
+    - title: Lab technologist
+    - title: Diagnostic lab supervisor
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-nursing
+  name: B.Sc in Nursing
+  shortName: B.Sc Nursing
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 4 years
+  summary: A degree to become a registered nurse, with hospital training.
+  aliases:
+    - nurse
+    - nursing
+  notForYouIf: []
+  entranceExams: []
+  otherEntrance:
+    - State or institute nursing entrance tests
+    - NEET-UG where an institute or state asks for it
+  governmentExamsAfter:
+    - Nursing officer recruitment by AIIMS, railways and state health departments
+  higherStudies:
+    - M.Sc Nursing
+  interests:
+    - healthcare
+    - care
+  bestIf:
+    - You are patient and like caring for people
+  eligibility: Class 12 with Physics, Chemistry, Biology and English. Marks, age and entrance requirements vary
+    by state and institute.
+  coreSubjects:
+    - Anatomy and physiology
+    - Nursing foundations
+    - Medical-surgical nursing
+    - Community health nursing
+  careers:
+    - title: Staff nurse
+      description: Works in hospitals.
+    - title: Community health nurse
+      description: Works in public health.
+  sources:
+    - label: Indian Nursing Council
+      url: https://www.indiannursingcouncil.org
+      type: regulator
+  status: draft
+  lastVerified: null
+  verifiedBy: null
+
+- slug: bsc-nutrition
+  name: B.Sc in Nutrition and Dietetics
+  shortName: B.Sc Nutrition
+  summary: A degree in food, health and diet planning. Leads to work such as dietitian assistant and nutrition
+    counsellor.
+  aliases: []
+  interests:
+    - food
+    - health
+  bestIf:
+    - You are interested in food and health
+    - You want to work as dietitian assistant or nutrition counsellor
+  notForYouIf: []
+  coreSubjects:
+    - Human nutrition
+    - Food science
+    - Dietetics
+    - Public health
+  careers:
+    - title: Dietitian assistant
+    - title: Nutrition counsellor
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-optometry
+  name: Bachelor of Optometry
+  shortName: B.Optometry
+  summary: A degree in eye testing, lenses and vision care. Leads to work such as optometrist and vision care
+    specialist.
+  aliases: []
+  interests:
+    - eyes
+    - health
+  bestIf:
+    - You are interested in eyes and health
+    - You want to work as optometrist or vision care specialist
+  notForYouIf: []
+  coreSubjects:
+    - Optics
+    - Eye anatomy
+    - Refraction
+    - Contact lenses
+  careers:
+    - title: Optometrist
+    - title: Vision care specialist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-ott
+  name: B.Sc in Operation Theatre Technology
+  shortName: B.Sc OT Technology
+  summary: A degree in assisting surgical teams in operation theatres. Leads to work such as OT technologist and
+    surgical assistant.
+  aliases: []
+  interests:
+    - surgery
+    - health
+  bestIf:
+    - You are interested in surgery and health
+    - You want to work as OT technologist or surgical assistant
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Sterilisation
+    - Surgical instruments
+    - Anaesthesia basics
+  careers:
+    - title: OT technologist
+    - title: Surgical assistant
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-physician-assistant
+  name: B.Sc Physician Assistant
+  shortName: B.Sc Physician Assistant
+  summary: A degree in supporting doctors in diagnosis and patient care. Leads to work such as physician
+    assistant and clinical coordinator.
+  aliases: []
+  interests:
+    - health
+    - people
+  bestIf:
+    - You are interested in health and people
+    - You want to work as physician assistant or clinical coordinator
+  notForYouIf: []
+  coreSubjects:
+    - Clinical medicine
+    - Anatomy
+    - Pharmacology
+    - Patient history
+  careers:
+    - title: Physician assistant
+    - title: Clinical coordinator
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-radiology
+  name: B.Sc in Radiology and Imaging Technology
+  shortName: B.Sc Radiology
+  summary: A degree in X-ray, CT and MRI imaging. Leads to work such as radiographer and imaging technologist.
+  aliases: []
+  interests:
+    - imaging
+    - health
+  bestIf:
+    - You are interested in imaging and health
+    - You want to work as radiographer or imaging technologist
+  notForYouIf: []
+  coreSubjects:
+    - Anatomy
+    - Radiation physics
+    - Imaging techniques
+    - Radiation safety
+  careers:
+    - title: Radiographer
+    - title: Imaging technologist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: bsc-respiratory
+  name: B.Sc in Respiratory Therapy
+  shortName: B.Sc Respiratory Therapy
+  summary: A degree in care for patients with breathing problems. Leads to work such as respiratory therapist
+    and ICU specialist.
+  aliases: []
+  interests:
+    - health
+    - patient care
+  bestIf:
+    - You are interested in health and patient care
+    - You want to work as respiratory therapist or ICU specialist
+  notForYouIf: []
+  coreSubjects:
+    - Lung physiology
+    - Ventilators
+    - Oxygen therapy
+    - Critical care
+  careers:
+    - title: Respiratory therapist
+    - title: ICU specialist
+  status: draft
+  sources:
+    - label: National Commission for Allied and Healthcare Professions
+      url: https://ncahp.abdm.gov.in
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 3 to 4 years
+  eligibility: Class 12 with Physics, Chemistry and Biology. Duration, internship and entrance rules vary by
+    state and university.
+  entranceExams: []
+  otherEntrance:
+    - State or institute entrance tests
+    - NEET-UG where an institute asks for it
+  governmentExamsAfter:
+    - Government hospital technologist recruitment
+    - Railway and defence paramedical posts
+  higherStudies:
+    - Master's in the same field
+    - Hospital administration
+
+- slug: post-basic-bsc-nursing
+  name: Post Basic B.Sc in Nursing
+  shortName: Post Basic B.Sc Nursing
+  summary: A degree in upgrading a nursing diploma to a degree. Leads to work such as staff nurse and nursing
+    supervisor.
+  aliases: []
+  interests:
+    - nursing
+    - health
+  bestIf:
+    - You are interested in nursing and health
+    - You want to work as staff nurse or nursing supervisor
+  notForYouIf: []
+  coreSubjects:
+    - Advanced nursing
+    - Community health
+    - Research
+    - Nursing administration
+  careers:
+    - title: Staff nurse
+    - title: Nursing supervisor
+  status: draft
+  sources:
+    - label: Indian Nursing Council
+      url: https://www.indiannursingcouncil.org
+      type: regulator
+  lastVerified: null
+  verifiedBy: null
+  category: nursing-allied
+  eligibleStreams:
+    - pcb
+    - pcmb
+  duration: 2 years (after GNM)
+  eligibility: GNM pass with registration as a nurse. Some universities also ask for work experience.
+  entranceExams: []
+  otherEntrance:
+    - State or university entrance tests
+  governmentExamsAfter:
+    - Nursing officer recruitment
+  higherStudies:
+    - M.Sc Nursing
+  entryAfter: diploma

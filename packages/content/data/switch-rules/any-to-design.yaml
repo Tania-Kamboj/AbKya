@@ -1,0 +1,22 @@
+slug: any-to-design
+from:
+  - pcm
+  - pcb
+  - pcmb
+  - commerce-maths
+  - commerce
+  - arts
+to: design
+toLabel: Design and Fashion
+verdict: open
+explanation: Most design entrances accept more than one stream, but each institute sets its own rules.
+steps:
+  - Read the subject rules of each exam (NID, NIFT, UCEED).
+  - Start a drawing and project folder.
+status: draft
+sources:
+  - label: National Institute of Design
+    url: https://www.nid.edu
+    type: official
+lastVerified: null
+verifiedBy: null
