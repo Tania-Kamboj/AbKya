@@ -1,6 +1,6 @@
 # AbKya — planning & documentation
 
-**AbKya (अब क्या करूँ?)** helps Indian students who just finished Class 10 or 12 see every real option ahead — streams, degrees, diplomas and exams — with what they'll study, which exams they need, and what jobs it leads to. Free, ad-free, sourced from official websites.
+**AbKya (Ab Kya Karun?)** helps school students who just finished Class 10 or 12 see every real option ahead: streams, degrees, diplomas, and exams, with what they'll study, which exams they need, and what jobs it leads to. Free, ad-free, sourced from official websites.
 
 **Start here:** [docs/10-build-status.md](docs/10-build-status.md) says what is built, what is not, and how to run it (`npm install`, then `npm run dev`).
 
