@@ -29,7 +29,7 @@ Every stream has at least 99 degrees and 72 diplomas after Class 12.
 - College fee, placement, hostel and attendance details are empty. The page says "Not verified yet" with a search link. Add them in `packages/content/data/colleges/`.
 - Fewer than ten entries: government pharmacy (5), private agriculture (2). Courses without a ranked list (design, media, management, nursing and others) show a message instead.
 - Lateral entry routes are listed only for some diplomas; confirm seats and rules.
-- A Vercel production build hides drafts until items are verified (`SHOW_DRAFTS=1` only for testing).
+- The Vercel build command in `vercel.json` sets `SHOW_DRAFTS=1`, so the live site shows all items with the notice. Remove it later to hide unverified items.
 
 ## Not built yet
 

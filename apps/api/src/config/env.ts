@@ -21,6 +21,11 @@ const schema = z.object({
   TURNSTILE_SECRET: z.string().default(""),
 });
 
+// On Vercel the site address is known automatically, so APP_URL does not have to be typed in.
+if (!process.env.APP_URL && process.env.VERCEL_PROJECT_PRODUCTION_URL) {
+  process.env.APP_URL = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`;
+}
+
 const parsed = schema.parse(process.env);
 
 if (parsed.NODE_ENV === "production") {
@@ -29,6 +34,7 @@ if (parsed.NODE_ENV === "production") {
   if (!process.env.MONGODB_URI) problems.push("MONGODB_URI must be set");
   if (!process.env.APP_URL) problems.push("APP_URL must be set");
   if (parsed.MAIL_PROVIDER === "console") problems.push("MAIL_PROVIDER must be brevo or resend");
+  if (!parsed.MAIL_API_KEY) problems.push("MAIL_API_KEY must be set");
   if (!parsed.CONTACT_INBOX) problems.push("CONTACT_INBOX must be set, so feedback reaches you");
   if (problems.length) throw new Error(`Invalid production configuration:\n- ${problems.join("\n- ")}`);
 }
