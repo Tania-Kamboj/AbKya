@@ -1,4 +1,5 @@
 // Turns a typed question into an answer, using only the website's own data. This is not AI.
+import { rankCards } from "../../explore/relevance";
 import { STREAMS, type Degree, type Diploma, type Exam, type Stream } from "@app/shared";
 import { buildSearch } from "../../search/buildSearch";
 import { itemPath } from "../../../utils/content";
@@ -127,7 +128,7 @@ export function createAssistant(k: Knowledge) {
     const base = `/after-12th/${stream}`;
     return {
       text: [`After ${streamName(stream)} we list ${count("degree")} degrees, ${count("diploma")} diplomas and ${count("exam")} exams.`],
-      cards: kind ? open.filter((c) => c.type === kind).slice(0, 6) : undefined,
+      cards: kind ? rankCards(open.filter((c) => c.type === kind), stream).slice(0, 6) : undefined,
       links: [{ label: "Degrees by field", to: `${base}/graduation` }, { label: "Diplomas", to: `${base}/diplomas` }, { label: "National exams", to: `${base}/exams` }],
       choices: [{ label: "Narrow by interest", step: { level: "12th", stream } }],
     };

@@ -49,6 +49,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: architecture
+  specialisations:
+    - name: "Urban Design"
+      description: "Plans city spaces"
+    - name: "Landscape Architecture"
+      description: "Parks and outdoor areas"
+    - name: "Interior Architecture"
+      description: "Indoor spaces"
+    - name: "Conservation"
+      description: "Restores heritage buildings"
+    - name: "Sustainable Architecture"
+      description: "Energy-saving buildings"
 
 - slug: bplan
   name: Bachelor of Planning
@@ -92,3 +103,12 @@
   higherStudies:
     - M.Plan
   collegeList: architecture
+  specialisations:
+    - name: "Urban Planning"
+      description: "City growth"
+    - name: "Transport Planning"
+      description: "Traffic and public transport"
+    - name: "Regional and Rural Planning"
+      description: "Districts and villages"
+    - name: "Environmental Planning"
+      description: "Green areas and resources"

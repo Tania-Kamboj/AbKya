@@ -58,6 +58,17 @@
   status: draft
   lastVerified: null
   verifiedBy: null
+  specialisations:
+    - name: "Product Design"
+      description: "Everyday objects"
+    - name: "Communication Design"
+      description: "Graphics and branding"
+    - name: "Fashion Design"
+      description: "Clothing"
+    - name: "Interaction Design"
+      description: "Apps and screens"
+    - name: "Interior Design"
+      description: "Indoor spaces"
 
 - slug: bdes-accessory
   name: B.Des in Accessory Design
@@ -111,6 +122,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Jewellery"
+      description: "Ornaments"
+    - name: "Footwear"
+      description: "Shoes"
+    - name: "Bags and Leather Goods"
+      description: "Carry items"
+    - name: "Eyewear and Watches"
+      description: "Lifestyle products"
 
 - slug: bdes-communication
   name: B.Des in Communication Design
@@ -164,6 +184,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Graphic Design"
+      description: "Posters and layouts"
+    - name: "Brand Identity"
+      description: "Logos and systems"
+    - name: "Motion Graphics"
+      description: "Moving design"
+    - name: "Illustration"
+      description: "Drawn stories"
 
 - slug: bdes-fashion
   name: B.Des in Fashion Design
@@ -216,6 +245,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Apparel Design"
+      description: "Clothing collections"
+    - name: "Costume Design"
+      description: "Film and stage"
+    - name: "Fashion Styling"
+      description: "Complete looks"
+    - name: "Sustainable Fashion"
+      description: "Low-waste clothing"
 
 - slug: bdes-fashion-communication
   name: B.Des in Fashion Communication
@@ -269,6 +307,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Fashion Styling"
+      description: "Looks for shoots"
+    - name: "Visual Merchandising"
+      description: "Store displays"
+    - name: "Fashion Journalism"
+      description: "Writing"
+    - name: "Fashion Marketing"
+      description: "Brand promotion"
 
 - slug: bdes-game
   name: B.Des in Game Design
@@ -321,6 +368,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Game Art"
+      description: "Characters and worlds"
+    - name: "Level Design"
+      description: "Game stages"
+    - name: "Game Interface"
+      description: "Menus and controls"
+    - name: "Narrative Design"
+      description: "Story"
 
 - slug: bdes-industrial
   name: B.Des in Industrial Design
@@ -374,6 +430,17 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Consumer Products"
+      description: "Home items"
+    - name: "Furniture"
+      description: "Seating and storage"
+    - name: "Transport Design"
+      description: "Vehicles"
+    - name: "Medical Products"
+      description: "Health equipment"
+    - name: "Packaging"
+      description: "Boxes and bottles"
 
 - slug: bdes-interior
   name: B.Des in Interior Design
@@ -426,6 +493,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Residential Interiors"
+      description: "Homes"
+    - name: "Commercial Interiors"
+      description: "Offices and shops"
+    - name: "Furniture Design"
+      description: "Custom pieces"
+    - name: "Set and Exhibition Design"
+      description: "Events and sets"
 
 - slug: bdes-product
   name: B.Des in Product Design
@@ -478,6 +554,17 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Consumer Products"
+      description: "Home items"
+    - name: "Furniture"
+      description: "Seating and storage"
+    - name: "Transport Design"
+      description: "Vehicles"
+    - name: "Medical Products"
+      description: "Health equipment"
+    - name: "Packaging"
+      description: "Boxes and bottles"
 
 - slug: bdes-textile
   name: B.Des in Textile Design
@@ -530,6 +617,15 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "Print Design"
+      description: "Fabric patterns"
+    - name: "Weave Design"
+      description: "Woven fabrics"
+    - name: "Home Furnishing"
+      description: "Curtains and linen"
+    - name: "Craft Work"
+      description: "Projects with artisans"
 
 - slug: bdes-ux
   name: B.Des in Interaction and UI/UX Design
@@ -583,3 +679,12 @@
     - Graduate-level government exams
   higherStudies:
     - M.Des
+  specialisations:
+    - name: "User Research"
+      description: "Studies users"
+    - name: "Interaction Design"
+      description: "How screens behave"
+    - name: "Interface Design"
+      description: "Look of apps"
+    - name: "Product Design"
+      description: "Shapes digital products"

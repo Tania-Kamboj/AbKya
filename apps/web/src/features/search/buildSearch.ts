@@ -4,10 +4,10 @@ import { SYNONYMS } from "./synonyms";
 
 export function buildSearch(cards: Card[]) {
   const mini = new MiniSearch<Card>({
-    fields: ["name", "shortName", "aliases", "summary", "interests", "careers"],
+    fields: ["name", "shortName", "aliases", "summary", "interests", "careers", "specialisations"],
     extractField: (doc, field) => {
       const value = doc[field as keyof Card];
-      return Array.isArray(value) ? value.join(" ") : (value as string);
+      return Array.isArray(value) ? value.join(" ") : ((value as string | undefined) ?? "");
     },
   });
   mini.addAll(cards);
@@ -17,7 +17,7 @@ export function buildSearch(cards: Card[]) {
     const q = query.trim().toLowerCase();
     if (!q) return [];
     const options = {
-      boost: { shortName: 4, name: 3, aliases: 3, interests: 1.5, careers: 1 },
+      boost: { shortName: 4, name: 3, aliases: 3, interests: 1.5, careers: 1, specialisations: 2 },
       prefix: (term: string) => term.length > 1,
       fuzzy: (term: string) => (term.length > 3 ? 0.2 : false),
     };

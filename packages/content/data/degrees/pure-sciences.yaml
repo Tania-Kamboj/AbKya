@@ -48,6 +48,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Flight Training Path"
+      description: "Towards a pilot licence"
+    - name: "Air Traffic Management"
+      description: "Through recruitment exams"
+    - name: "Airport Operations"
+      description: "Ground work"
+    - name: "Aviation Safety"
+      description: "Rules and checks"
 
 - slug: bsc-biochemistry
   name: B.Sc in Biochemistry
@@ -94,6 +103,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Clinical Biochemistry"
+      description: "Medical labs"
+    - name: "Protein Research"
+      description: "Lab research"
+    - name: "Pharma Research"
+      description: "Medicine development"
+    - name: "Quality Control"
+      description: "Industry labs"
 
 - slug: bsc-biotechnology
   name: B.Sc in Biotechnology
@@ -141,6 +159,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Genetic Engineering"
+      description: "Gene work"
+    - name: "Vaccine and Pharma Production"
+      description: "Medicines"
+    - name: "Bioinformatics"
+      description: "Biology with computers"
+    - name: "Agricultural Biotechnology"
+      description: "Better crops"
 
 - slug: bsc-botany
   name: B.Sc in Botany
@@ -187,6 +214,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Plant Taxonomy"
+      description: "Identifies plants"
+    - name: "Plant Pathology"
+      description: "Plant diseases"
+    - name: "Ecology and Conservation"
+      description: "Protects habitats"
+    - name: "Medicinal Plants"
+      description: "Herbal industry"
 
 - slug: bsc-chemistry
   name: B.Sc in Chemistry
@@ -236,6 +272,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Organic Chemistry"
+      description: "Carbon compounds"
+    - name: "Analytical Chemistry"
+      description: "Testing labs"
+    - name: "Industrial Chemistry"
+      description: "Manufacturing"
+    - name: "Pharmaceutical Chemistry"
+      description: "Medicines"
 
 - slug: bsc-computer-science
   name: B.Sc in Computer Science
@@ -284,6 +329,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Software Development"
+      description: "Builds software"
+    - name: "Data Science"
+      description: "Data study"
+    - name: "Cyber Security"
+      description: "Protects systems"
+    - name: "Research"
+      description: "Higher study in computing"
 
 - slug: bsc-data-science
   name: B.Sc in Data Science
@@ -332,6 +386,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Data Analysis"
+      description: "Reports"
+    - name: "Machine Learning"
+      description: "Predictive models"
+    - name: "Data Engineering"
+      description: "Data pipelines"
+    - name: "Business Intelligence"
+      description: "Dashboards"
 
 - slug: bsc-electronics
   name: B.Sc in Electronics
@@ -380,6 +443,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Embedded Systems"
+      description: "Programs devices"
+    - name: "Communication Systems"
+      description: "Networks"
+    - name: "Instrumentation"
+      description: "Measuring devices"
+    - name: "Chip Design"
+      description: "With further study"
 
 - slug: bsc-environmental-science
   name: B.Sc in Environmental Science
@@ -429,6 +501,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Environmental Consulting"
+      description: "Impact studies"
+    - name: "Pollution Control"
+      description: "Testing and monitoring"
+    - name: "Climate Studies"
+      description: "Research"
+    - name: "Waste Management"
+      description: "Recycling"
 
 - slug: bsc-forensic
   name: B.Sc in Forensic Science
@@ -477,6 +558,17 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Forensic Biology and DNA"
+      description: "Body samples"
+    - name: "Toxicology"
+      description: "Poisons"
+    - name: "Cyber Forensics"
+      description: "Digital evidence"
+    - name: "Questioned Documents"
+      description: "Handwriting and forgery"
+    - name: "Ballistics"
+      description: "Firearms"
 
 - slug: bsc-genetics
   name: B.Sc in Genetics
@@ -524,6 +616,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Genetic Testing Labs"
+      description: "Medical tests"
+    - name: "Genomics Research"
+      description: "DNA study"
+    - name: "Plant and Animal Breeding"
+      description: "Better varieties"
+    - name: "Genetic Counselling"
+      description: "After further study"
 
 - slug: bsc-geology
   name: B.Sc in Geology
@@ -572,6 +673,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Mineral Exploration"
+      description: "Finds minerals"
+    - name: "Hydrogeology"
+      description: "Groundwater"
+    - name: "Petroleum Geology"
+      description: "Oil and gas"
+    - name: "Engineering Geology"
+      description: "Safe construction sites"
 
 - slug: bsc-mathematics
   name: B.Sc in Mathematics
@@ -619,6 +729,15 @@
   lastVerified: null
   verifiedBy: null
   collegeList: college
+  specialisations:
+    - name: "Statistics and Data"
+      description: "Analysis"
+    - name: "Actuarial Path"
+      description: "Insurance risk"
+    - name: "Teaching"
+      description: "Maths teacher"
+    - name: "Research"
+      description: "Pure and applied maths"
 
 - slug: bsc-microbiology
   name: B.Sc in Microbiology
@@ -666,6 +785,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Medical Microbiology"
+      description: "Infection testing"
+    - name: "Industrial Microbiology"
+      description: "Fermentation"
+    - name: "Food Microbiology"
+      description: "Food safety"
+    - name: "Immunology"
+      description: "Body defence research"
 
 - slug: bsc-physics
   name: B.Sc in Physics
@@ -712,6 +840,15 @@
   lastVerified: null
   verifiedBy: null
   collegeList: college
+  specialisations:
+    - name: "Research"
+      description: "Scientific study"
+    - name: "Teaching"
+      description: "School and college"
+    - name: "Data and Computing"
+      description: "Analytical roles"
+    - name: "Applied Science Labs"
+      description: "Industry research"
 
 - slug: bsc-statistics
   name: B.Sc in Statistics
@@ -759,6 +896,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Data Analysis"
+      description: "Business and research"
+    - name: "Government Statistics"
+      description: "Statistical services"
+    - name: "Biostatistics"
+      description: "Health studies"
+    - name: "Actuarial Path"
+      description: "Insurance risk"
 
 - slug: bsc-zoology
   name: B.Sc in Zoology
@@ -805,6 +951,15 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Wildlife Biology"
+      description: "Animal study"
+    - name: "Entomology"
+      description: "Insects"
+    - name: "Fisheries and Aquaculture"
+      description: "Fish farming"
+    - name: "Clinical Research"
+      description: "Medical studies"
 
 - slug: integrated-msc
   name: Integrated M.Sc / BS-MS in Sciences
@@ -853,3 +1008,12 @@
     - M.Sc
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Research"
+      description: "Scientific study"
+    - name: "Teaching"
+      description: "School and college"
+    - name: "Data and Computing"
+      description: "Analytical roles"
+    - name: "Applied Science Labs"
+      description: "Industry research"

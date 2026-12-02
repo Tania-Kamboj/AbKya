@@ -46,6 +46,17 @@
     - UPSC and state health posts where eligible
   higherStudies:
     - MD / MS in the same system
+  specialisations:
+    - name: "Kayachikitsa"
+      description: "Ayurvedic general medicine"
+    - name: "Panchakarma"
+      description: "Ayurvedic cleansing therapy"
+    - name: "Shalya Tantra"
+      description: "Ayurvedic surgery"
+    - name: "Dravyaguna"
+      description: "Study of medicinal plants"
+    - name: "Prasuti and Stri Roga"
+      description: "Pregnancy and women's health"
 
 - slug: bds
   name: Bachelor of Dental Surgery
@@ -91,6 +102,19 @@
   lastVerified: null
   verifiedBy: null
   collegeList: dental
+  specialisations:
+    - name: "Orthodontics"
+      description: "Braces and teeth alignment"
+    - name: "Oral Surgery"
+      description: "Surgery of the mouth and jaw"
+    - name: "Endodontics"
+      description: "Root canal treatment"
+    - name: "Paediatric Dentistry"
+      description: "Teeth care for children"
+    - name: "Prosthodontics"
+      description: "Crowns, dentures and implants"
+    - name: "Periodontics"
+      description: "Gum care"
 
 - slug: bhms
   name: Bachelor of Homoeopathic Medicine and Surgery
@@ -137,6 +161,17 @@
     - UPSC and state health posts where eligible
   higherStudies:
     - MD / MS in the same system
+  specialisations:
+    - name: "Homoeopathic Medicine"
+      description: "General patient care"
+    - name: "Materia Medica"
+      description: "Study of remedies"
+    - name: "Paediatrics"
+      description: "Child care"
+    - name: "Psychiatry"
+      description: "Mental health"
+    - name: "Repertory"
+      description: "Method of selecting remedies"
 
 - slug: bnys
   name: Bachelor of Naturopathy and Yogic Sciences
@@ -183,6 +218,15 @@
     - UPSC and state health posts where eligible
   higherStudies:
     - MD / MS in the same system
+  specialisations:
+    - name: "Yoga Therapy"
+      description: "Uses yoga for health problems"
+    - name: "Diet and Nutrition"
+      description: "Food-based care"
+    - name: "Acupuncture"
+      description: "Needle-based therapy"
+    - name: "Wellness Practice"
+      description: "Runs lifestyle programmes"
 
 - slug: bsms
   name: Bachelor of Siddha Medicine and Surgery
@@ -228,6 +272,15 @@
     - UPSC and state health posts where eligible
   higherStudies:
     - MD / MS in the same system
+  specialisations:
+    - name: "Maruthuvam"
+      description: "Siddha general medicine"
+    - name: "Gunapadam"
+      description: "Siddha pharmacology"
+    - name: "Kuzhandhai Maruthuvam"
+      description: "Child care"
+    - name: "Varmam"
+      description: "Pressure point therapy"
 
 - slug: bums
   name: Bachelor of Unani Medicine and Surgery
@@ -273,6 +326,15 @@
     - UPSC and state health posts where eligible
   higherStudies:
     - MD / MS in the same system
+  specialisations:
+    - name: "Moalajat"
+      description: "Unani general medicine"
+    - name: "Ilmul Advia"
+      description: "Unani pharmacology"
+    - name: "Ilaj bit Tadbeer"
+      description: "Regimental therapy"
+    - name: "Amraze Niswan"
+      description: "Care for women"
 
 - slug: bvsc-ah
   name: Bachelor of Veterinary Science and Animal Husbandry
@@ -319,6 +381,17 @@
     - UPSC and state health posts where eligible
   higherStudies:
     - MD / MS in the same system
+  specialisations:
+    - name: "Veterinary Surgery"
+      description: "Operations on animals"
+    - name: "Veterinary Medicine"
+      description: "Treats animal illnesses"
+    - name: "Pet Practice"
+      description: "Dogs, cats and other pets"
+    - name: "Livestock Management"
+      description: "Dairy and farm animals"
+    - name: "Wildlife Health"
+      description: "Wild and zoo animals"
 
 - slug: mbbs
   name: Bachelor of Medicine and Bachelor of Surgery
@@ -375,3 +448,24 @@
   lastVerified: null
   verifiedBy: null
   collegeList: medical
+  specialisations:
+    - name: "General Medicine"
+      description: "Diagnoses and treats adult illnesses (MD)"
+    - name: "General Surgery"
+      description: "Performs operations (MS)"
+    - name: "Paediatrics"
+      description: "Cares for babies and children"
+    - name: "Obstetrics and Gynaecology"
+      description: "Pregnancy, childbirth and women's health"
+    - name: "Orthopaedics"
+      description: "Bones and joints"
+    - name: "Radiology"
+      description: "Reads X-rays, CT and MRI scans"
+    - name: "Dermatology"
+      description: "Skin, hair and nails"
+    - name: "Psychiatry"
+      description: "Mental health"
+    - name: "Anaesthesia"
+      description: "Keeps patients safe and pain-free during surgery"
+    - name: "Super specialities"
+      description: "Cardiology, neurology and others after MD or MS"

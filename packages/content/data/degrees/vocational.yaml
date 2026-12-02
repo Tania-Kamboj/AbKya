@@ -51,6 +51,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Vehicle Service"
+      description: "Repair and diagnosis"
+    - name: "Electric Vehicle Service"
+      description: "Batteries and motors"
+    - name: "Service Advisor"
+      description: "Customer handling"
+    - name: "Own Workshop"
+      description: "Self-employment"
 
 - slug: bvoc-banking
   name: B.Voc in Banking and Financial Services
@@ -102,6 +111,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Banking Operations"
+      description: "Branch work"
+    - name: "Insurance"
+      description: "Policy sales and claims"
+    - name: "Loan Processing"
+      description: "Documents and checks"
+    - name: "Digital Payments"
+      description: "Merchant support"
 
 - slug: bvoc-food-processing
   name: B.Voc in Food Processing
@@ -153,6 +171,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Production"
+      description: "Food plant work"
+    - name: "Quality Control"
+      description: "Testing"
+    - name: "Packaging"
+      description: "Safe packing"
+    - name: "Own Food Unit"
+      description: "Small business"
 
 - slug: bvoc-healthcare
   name: B.Voc in Healthcare Services
@@ -203,6 +230,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Patient Care"
+      description: "Hospital support"
+    - name: "Lab Support"
+      description: "Sample work"
+    - name: "Medical Records"
+      description: "Hospital data"
+    - name: "Health Front Desk"
+      description: "Patient help"
 
 - slug: bvoc-it
   name: B.Voc in Software Development
@@ -253,6 +289,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Web Development"
+      description: "Websites"
+    - name: "Hardware and Networking"
+      description: "Setup and repair"
+    - name: "Software Testing"
+      description: "Finds bugs"
+    - name: "IT Support"
+      description: "Helps users"
 
 - slug: bvoc-media
   name: B.Voc in Media and Entertainment
@@ -303,6 +348,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Video Production"
+      description: "Shoots"
+    - name: "Editing"
+      description: "Post-production"
+    - name: "Graphic Design"
+      description: "Visuals"
+    - name: "Social Media"
+      description: "Online content"
 
 - slug: bvoc-retail
   name: B.Voc in Retail Management
@@ -354,6 +408,15 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Store Operations"
+      description: "Daily running"
+    - name: "Sales Supervision"
+      description: "Leads staff"
+    - name: "Visual Merchandising"
+      description: "Displays"
+    - name: "E-commerce Support"
+      description: "Online orders"
 
 - slug: bvoc-tourism
   name: B.Voc in Tourism and Hospitality
@@ -404,3 +467,12 @@
   higherStudies:
     - M.Voc
     - Other postgraduate courses where B.Voc is accepted
+  specialisations:
+    - name: "Tour Guiding"
+      description: "Leads visitors"
+    - name: "Travel Operations"
+      description: "Bookings"
+    - name: "Hotel Front Office"
+      description: "Guest handling"
+    - name: "Event Support"
+      description: "Event teams"

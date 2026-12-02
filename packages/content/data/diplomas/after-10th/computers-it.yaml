@@ -39,3 +39,12 @@
   verifiedBy: null
   field: Computers & IT
   lateralEntry: []
+  specialisations:
+    - name: "Data Entry"
+      description: "Office records"
+    - name: "Office Software"
+      description: "Documents and sheets"
+    - name: "Basic Web Work"
+      description: "Simple websites"
+    - name: "Computer Centre Support"
+      description: "Help and training"

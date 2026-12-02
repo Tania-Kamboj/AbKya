@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { base } from "./common.schema";
+import { base, specialisations } from "./common.schema";
 import { list, slug, slugs, stream, text } from "./fields";
 
 export const degreeSchema = z.object({
@@ -11,6 +11,7 @@ export const degreeSchema = z.object({
   entranceExams: slugs,
   otherEntrance: list,
   coreSubjects: z.array(text).min(1),
+  specialisations,
   governmentExamsAfter: list,
   higherStudies: list,
   /** Which college list (data/colleges) applies to this course. */

@@ -47,6 +47,7 @@ export interface Card {
   aliases: string[];
   interests: string[];
   careers: string[];
+  specialisations?: string[];
   streams: string[];
   levels: ("after-10th" | "after-12th")[];
   category?: string;

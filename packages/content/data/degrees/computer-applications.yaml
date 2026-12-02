@@ -58,6 +58,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: college
+  specialisations:
+    - name: "Software Development"
+      description: "Builds applications"
+    - name: "Web Development"
+      description: "Websites and web apps"
+    - name: "Database Administration"
+      description: "Manages data"
+    - name: "Software Testing"
+      description: "Finds bugs"
+    - name: "Networking and Support"
+      description: "Keeps systems running"
 
 - slug: bca-cloud
   name: BCA in Cloud Computing
@@ -109,6 +120,15 @@
     - MCA
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Cloud Administration"
+      description: "Manages cloud servers"
+    - name: "DevOps"
+      description: "Automates software release"
+    - name: "Cloud Security"
+      description: "Protects cloud data"
+    - name: "Solution Design"
+      description: "Plans cloud systems"
 
 - slug: bca-cyber-security
   name: BCA in Cyber Security
@@ -159,6 +179,15 @@
     - MCA
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Ethical Hacking"
+      description: "Tests systems with permission"
+    - name: "Security Operations"
+      description: "Watches for attacks"
+    - name: "Digital Forensics"
+      description: "Investigates cyber crime"
+    - name: "Security Audit"
+      description: "Checks compliance"
 
 - slug: bca-data-analytics
   name: BCA in Data Analytics
@@ -209,6 +238,15 @@
     - MCA
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Business Analytics"
+      description: "Reports for decisions"
+    - name: "Data Visualisation"
+      description: "Dashboards"
+    - name: "Database Work"
+      description: "Manages and queries data"
+    - name: "Marketing Analytics"
+      description: "Studies customers"
 
 - slug: bsc-it
   name: B.Sc in Information Technology
@@ -260,3 +298,12 @@
     - MCA
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Software Development"
+      description: "Builds software"
+    - name: "Networking"
+      description: "Sets up networks"
+    - name: "Web Technology"
+      description: "Websites"
+    - name: "IT Support"
+      description: "Solves user problems"

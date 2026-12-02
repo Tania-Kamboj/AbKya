@@ -7,6 +7,7 @@ import { withIndex } from "../../features/content/withIndex";
 import { CardGrid } from "../../features/explore/components/CardGrid";
 import { diplomasFor, examsFor } from "../../features/explore/filters";
 import { useStream } from "../../features/explore/hooks/useStream";
+import { rankFields } from "../../features/explore/relevance";
 import { NotFound } from "../errors/NotFound";
 
 const capital = (s: string) => s[0]!.toUpperCase() + s.slice(1);
@@ -26,7 +27,8 @@ export function StreamList({ kind }: { kind: "exams" | "diplomas" }) {
       {withIndex((data) => {
         const all = (exams ? examsFor : diplomasFor)(data.cards, stream.slug);
         const groupOf = (c: (typeof all)[number]) => (exams ? c.scope : c.field) ?? "";
-        const groups = [...new Set(all.map(groupOf).filter(Boolean))].sort();
+        const found = [...new Set(all.map(groupOf).filter(Boolean))];
+        const groups = exams ? found.sort() : rankFields(found, stream.slug);
         const shown = all.filter((c) => (group === "all" || groupOf(c) === group) && `${c.name} ${c.shortName} ${c.interests.join(" ")}`.toLowerCase().includes(name.trim().toLowerCase()));
         return (
           <>

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { base } from "./common.schema";
+import { base, specialisations } from "./common.schema";
 import { list, slug, slugs, stream, text } from "./fields";
 
 /** A degree a diploma holder can join directly, without starting from the first year. */
@@ -21,6 +21,7 @@ export const diplomaSchema = z.object({
   admissionRoute: text,
   entranceExams: slugs,
   coreSubjects: z.array(text).min(1),
+  specialisations,
   governmentExamsAfter: list,
   lateralEntry: z.array(lateralOptionSchema).default([]),
 });

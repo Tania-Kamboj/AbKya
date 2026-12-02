@@ -50,6 +50,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Aircraft Design"
+      description: "Shapes and structures"
+    - name: "Propulsion"
+      description: "Aircraft engines"
+    - name: "Aircraft Maintenance"
+      description: "Keeps planes safe"
+    - name: "Avionics"
+      description: "Aircraft electronics"
 
 - slug: btech-aerospace
   name: B.Tech in Aerospace Engineering
@@ -99,6 +108,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Spacecraft Design"
+      description: "Satellites and spacecraft"
+    - name: "Propulsion"
+      description: "Rocket and jet engines"
+    - name: "Aerodynamics"
+      description: "Airflow study"
+    - name: "Guidance and Control"
+      description: "Flight control systems"
 
 - slug: btech-agricultural-engg
   name: B.Tech in Agricultural Engineering
@@ -149,6 +167,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Farm Machinery"
+      description: "Tractors and tools"
+    - name: "Irrigation Engineering"
+      description: "Water for crops"
+    - name: "Food Processing"
+      description: "Post-harvest technology"
+    - name: "Soil and Water Conservation"
+      description: "Protects farmland"
 
 - slug: btech-ai-ds
   name: B.Tech in Artificial Intelligence and Data Science
@@ -199,6 +226,17 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Machine Learning"
+      description: "Trains models"
+    - name: "Data Science"
+      description: "Finds patterns in data"
+    - name: "Computer Vision"
+      description: "Understands images"
+    - name: "Language Technology"
+      description: "Works with text and speech"
+    - name: "Data Analytics"
+      description: "Supports business decisions"
 
 - slug: btech-automobile
   name: B.Tech / B.E. in Automobile Engineering
@@ -249,6 +287,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Vehicle Design"
+      description: "Cars and bikes"
+    - name: "Engine and Powertrain"
+      description: "What moves the vehicle"
+    - name: "Electric Vehicles"
+      description: "Batteries and motors"
+    - name: "Testing and Quality"
+      description: "Safety checks"
 
 - slug: btech-biomedical
   name: B.Tech in Biomedical Engineering
@@ -299,6 +346,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Medical Devices"
+      description: "Designs health equipment"
+    - name: "Medical Imaging"
+      description: "Scan technology"
+    - name: "Rehabilitation Engineering"
+      description: "Artificial limbs and aids"
+    - name: "Clinical Engineering"
+      description: "Manages hospital equipment"
 
 - slug: btech-biotech
   name: B.Tech in Biotechnology
@@ -349,6 +405,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Genetic Engineering"
+      description: "Gene-level work"
+    - name: "Bioprocess Engineering"
+      description: "Large-scale production"
+    - name: "Bioinformatics"
+      description: "Computing for biology"
+    - name: "Pharma Biotechnology"
+      description: "Vaccines and medicines"
 
 - slug: btech-chemical
   name: B.Tech / B.E. in Chemical Engineering
@@ -399,6 +464,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Petrochemicals"
+      description: "Fuels and plastics"
+    - name: "Process Design"
+      description: "Plant design"
+    - name: "Polymer Engineering"
+      description: "Plastics and rubber"
+    - name: "Environment and Safety"
+      description: "Safe, clean plants"
 
 - slug: btech-civil
   name: B.Tech / B.E. in Civil Engineering
@@ -454,6 +528,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: engineering
+  specialisations:
+    - name: "Structural Engineering"
+      description: "Buildings and bridges"
+    - name: "Transportation Engineering"
+      description: "Roads and rail"
+    - name: "Geotechnical Engineering"
+      description: "Soil and foundations"
+    - name: "Water Resources"
+      description: "Dams and irrigation"
+    - name: "Construction Management"
+      description: "Runs building projects"
 
 - slug: btech-cse
   name: B.Tech / B.E. in Computer Science and Engineering
@@ -515,6 +600,19 @@
   lastVerified: null
   verifiedBy: null
   collegeList: engineering
+  specialisations:
+    - name: "Software Development"
+      description: "Builds apps and websites"
+    - name: "Artificial Intelligence"
+      description: "Systems that learn from data"
+    - name: "Cyber Security"
+      description: "Protects systems from attacks"
+    - name: "Cloud and DevOps"
+      description: "Runs software on servers"
+    - name: "Data Engineering"
+      description: "Manages large data"
+    - name: "Game Development"
+      description: "Builds games"
 
 - slug: btech-dairy-tech
   name: B.Tech in Dairy Technology
@@ -564,6 +662,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Milk Processing"
+      description: "Milk and milk products"
+    - name: "Quality Assurance"
+      description: "Safety testing"
+    - name: "Dairy Plant Management"
+      description: "Runs plants"
+    - name: "Product Development"
+      description: "New dairy foods"
 
 - slug: btech-ece
   name: B.Tech / B.E. in Electronics and Communication Engineering
@@ -619,6 +726,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: engineering
+  specialisations:
+    - name: "Chip Design"
+      description: "Designs microchips"
+    - name: "Embedded Systems"
+      description: "Programs devices"
+    - name: "Telecommunication"
+      description: "Mobile and satellite networks"
+    - name: "Signal Processing"
+      description: "Audio, image and radar signals"
+    - name: "Internet of Things"
+      description: "Connected devices"
 
 - slug: btech-electrical
   name: B.Tech / B.E. in Electrical Engineering
@@ -669,6 +787,17 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Power Systems"
+      description: "Generation and grid"
+    - name: "Renewable Energy"
+      description: "Solar and wind"
+    - name: "Electric Vehicles"
+      description: "Motors and batteries"
+    - name: "Control and Automation"
+      description: "Industrial control"
+    - name: "Electrical Design"
+      description: "Wiring and safety for buildings"
 
 - slug: btech-environmental
   name: B.Tech in Environmental Engineering
@@ -719,6 +848,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Water Treatment"
+      description: "Clean water and waste water"
+    - name: "Solid Waste Management"
+      description: "Handles garbage"
+    - name: "Air Pollution Control"
+      description: "Cleaner air"
+    - name: "Impact Assessment"
+      description: "Studies project effects"
 
 - slug: btech-food-tech
   name: B.Tech in Food Technology
@@ -769,6 +907,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Food Processing"
+      description: "Turns raw food into products"
+    - name: "Food Safety and Quality"
+      description: "Testing and standards"
+    - name: "Product Development"
+      description: "New foods"
+    - name: "Packaging Technology"
+      description: "Keeps food fresh"
 
 - slug: btech-instrumentation
   name: B.Tech in Instrumentation and Control Engineering
@@ -819,6 +966,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Process Automation"
+      description: "Controls plants"
+    - name: "Sensors and Measurement"
+      description: "Measuring devices"
+    - name: "Control Systems"
+      description: "PLC and SCADA"
+    - name: "Biomedical Instruments"
+      description: "Health devices"
 
 - slug: btech-it
   name: B.Tech / B.E. in Information Technology
@@ -869,6 +1025,17 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Web and App Development"
+      description: "Builds online products"
+    - name: "Network Administration"
+      description: "Keeps networks running"
+    - name: "Cyber Security"
+      description: "Protects systems"
+    - name: "Cloud Computing"
+      description: "Manages cloud services"
+    - name: "IT Consulting"
+      description: "Advises businesses"
 
 - slug: btech-marine
   name: B.Tech in Marine Engineering
@@ -918,6 +1085,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Ship Engine Operations"
+      description: "Works on board"
+    - name: "Ship Design and Repair"
+      description: "Shipyards"
+    - name: "Offshore Engineering"
+      description: "Sea platforms"
+    - name: "Marine Surveying"
+      description: "Inspects ships"
 
 - slug: btech-mechanical
   name: B.Tech / B.E. in Mechanical Engineering
@@ -974,6 +1150,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: engineering
+  specialisations:
+    - name: "Design Engineering"
+      description: "Designs machine parts"
+    - name: "Thermal Engineering"
+      description: "Engines, heating and cooling"
+    - name: "Manufacturing"
+      description: "Factory processes"
+    - name: "Automotive"
+      description: "Vehicles"
+    - name: "Robotics"
+      description: "Moving machines"
 
 - slug: btech-mechatronics
   name: B.Tech in Mechatronics Engineering
@@ -1024,6 +1211,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Robotics"
+      description: "Builds robots"
+    - name: "Industrial Automation"
+      description: "Smart factories"
+    - name: "Embedded Control"
+      description: "Programs machines"
+    - name: "Automotive Electronics"
+      description: "Vehicle systems"
 
 - slug: btech-metallurgy
   name: B.Tech in Metallurgical and Materials Engineering
@@ -1074,6 +1270,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Metals Production"
+      description: "Steel and other metals"
+    - name: "Materials Science"
+      description: "New materials"
+    - name: "Welding and Foundry"
+      description: "Joining and casting"
+    - name: "Failure Analysis"
+      description: "Finds why parts break"
 
 - slug: btech-mining
   name: B.Tech in Mining Engineering
@@ -1123,6 +1328,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Mine Planning"
+      description: "Designs mines"
+    - name: "Mine Safety"
+      description: "Protects workers"
+    - name: "Mineral Processing"
+      description: "Separates minerals"
+    - name: "Rock Mechanics"
+      description: "Ground stability"
 
 - slug: btech-petroleum
   name: B.Tech in Petroleum Engineering
@@ -1173,6 +1387,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Drilling Engineering"
+      description: "Oil and gas wells"
+    - name: "Reservoir Engineering"
+      description: "Underground reserves"
+    - name: "Production Engineering"
+      description: "Brings out oil and gas"
+    - name: "Refining"
+      description: "Makes fuels"
 
 - slug: btech-production
   name: B.Tech in Production and Industrial Engineering
@@ -1223,6 +1446,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Manufacturing Planning"
+      description: "Plans factory work"
+    - name: "Quality Engineering"
+      description: "Cuts defects"
+    - name: "Supply Chain"
+      description: "Materials movement"
+    - name: "CNC and Automation"
+      description: "Computer-run machines"
 
 - slug: btech-robotics
   name: B.Tech in Robotics and Automation
@@ -1273,6 +1505,15 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Industrial Robotics"
+      description: "Factory robots"
+    - name: "Autonomous Systems"
+      description: "Drones and self-driving"
+    - name: "Medical Robotics"
+      description: "Surgical and care robots"
+    - name: "Automation Programming"
+      description: "Controls robot lines"
 
 - slug: btech-textile
   name: B.Tech in Textile Technology
@@ -1323,3 +1564,12 @@
     - M.Tech / M.E. (usually through GATE)
     - MBA
   collegeList: engineering
+  specialisations:
+    - name: "Fibre and Yarn Technology"
+      description: "Makes yarn"
+    - name: "Fabric Manufacturing"
+      description: "Weaving and knitting"
+    - name: "Textile Processing"
+      description: "Dyeing and finishing"
+    - name: "Technical Textiles"
+      description: "Medical and safety fabrics"

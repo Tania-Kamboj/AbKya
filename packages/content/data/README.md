@@ -31,3 +31,8 @@ npm run content:check
 In a list file every course starts with `- slug:`, and the lines below it are indented by two spaces.
 Streams, categories, exams, colleges and switch rules are still one item per file, named after `slug`. Mark `status: published` only after a second person has checked every fact
 against an official source, and fill in `lastVerified` and `verifiedBy`.
+
+## Specialisations and ordering
+
+- `specialisations` (name and description) on a degree or diploma lists the directions a student can move into. It is shown on the detail page and is searchable.
+- The order of fields and courses for each stream is set in `apps/web/src/features/explore/relevance.ts`.

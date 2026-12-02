@@ -46,6 +46,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Bread and Cake Making"
+      description: "Bakery work"
+    - name: "Confectionery"
+      description: "Chocolates and sweets"
+    - name: "Home Bakery"
+      description: "Own business"
 
 - slug: dip-cabin-crew
   name: Diploma in Aviation Hospitality (Cabin Crew)
@@ -93,6 +100,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Domestic Cabin Crew"
+      description: "Needs airline selection"
+    - name: "International Cabin Crew"
+      description: "Needs airline selection"
+    - name: "Airport Customer Service"
+      description: "Ground roles"
 
 - slug: dip-event-management
   name: Diploma in Event Management
@@ -138,6 +152,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Weddings"
+      description: "Planning"
+    - name: "Corporate Events"
+      description: "Conferences"
+    - name: "Stage Shows"
+      description: "Production support"
 
 - slug: dip-fnb-service
   name: Diploma in Food and Beverage Service
@@ -185,6 +206,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Restaurant Service"
+      description: "Guests"
+    - name: "Banquet Service"
+      description: "Functions"
+    - name: "Beverage Service"
+      description: "Within legal age rules"
 
 - slug: dip-food-production
   name: Diploma in Food Production
@@ -230,6 +258,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Indian Cuisine"
+      description: "Kitchen work"
+    - name: "Continental Cuisine"
+      description: "Kitchen work"
+    - name: "Catering"
+      description: "Own service"
 
 - slug: dip-front-office
   name: Diploma in Front Office Operations
@@ -276,6 +311,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Hotel Reception"
+      description: "Check-in"
+    - name: "Reservations"
+      description: "Bookings"
+    - name: "Guest Relations"
+      description: "Help desk"
 
 - slug: dip-ground-staff
   name: Diploma in Airport Ground Operations
@@ -323,6 +365,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Passenger Check-in"
+      description: "Airport counters"
+    - name: "Boarding Gate"
+      description: "Passenger flow"
+    - name: "Baggage Services"
+      description: "Tracking"
 
 - slug: dip-hotel-management
   name: Diploma in Hotel Management
@@ -376,6 +425,15 @@
       requirements:
         - Pass a recognised diploma of the length the institute asks for
       admission: Only some institutes offer lateral entry. Ask them directly.
+  specialisations:
+    - name: "Kitchen"
+      description: "Food production"
+    - name: "Service"
+      description: "Restaurants"
+    - name: "Front Office"
+      description: "Reception"
+    - name: "Housekeeping"
+      description: "Rooms"
 
 - slug: dip-housekeeping
   name: Diploma in Housekeeping Operations
@@ -423,6 +481,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Hotel Housekeeping"
+      description: "Rooms"
+    - name: "Hospital Housekeeping"
+      description: "Hygiene"
+    - name: "Facility Services"
+      description: "Offices"
 
 - slug: dip-travel-tourism
   name: Diploma in Travel and Tourism
@@ -468,3 +533,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Ticketing"
+      description: "Air and rail"
+    - name: "Tour Guiding"
+      description: "Visitors"
+    - name: "Visa Support"
+      description: "Documents"

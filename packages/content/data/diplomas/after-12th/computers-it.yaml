@@ -47,6 +47,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Cloud Support"
+      description: "Servers"
+    - name: "DevOps Support"
+      description: "Releases"
+    - name: "Cloud Security Support"
+      description: "Access checks"
 
 - slug: dip-computer-applications
   name: Diploma in Computer Applications
@@ -99,6 +106,13 @@
       requirements:
         - Pass a recognised diploma that the university accepts for lateral entry
       admission: Only some universities offer lateral entry.
+  specialisations:
+    - name: "Office Software"
+      description: "Documents"
+    - name: "Programming Basics"
+      description: "Simple software"
+    - name: "IT Support"
+      description: "Users"
 
 - slug: dip-cyber-security
   name: Diploma in Cyber Security
@@ -146,6 +160,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Security Monitoring"
+      description: "Alerts"
+    - name: "Security Testing Support"
+      description: "With permission"
+    - name: "Cyber Awareness Training"
+      description: "Users"
 
 - slug: dip-data-analytics
   name: Diploma in Data Analytics
@@ -193,6 +214,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Reporting"
+      description: "Spreadsheets"
+    - name: "Dashboards"
+      description: "Visual tools"
+    - name: "Data Cleaning"
+      description: "Prepares data"
 
 - slug: dip-dtp
   name: Diploma in Desktop Publishing
@@ -240,6 +268,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Page Layout"
+      description: "Books and papers"
+    - name: "Print Design"
+      description: "Cards and banners"
+    - name: "Typing and Formatting"
+      description: "Documents"
 
 - slug: dip-mobile-apps
   name: Diploma in Mobile App Development
@@ -286,6 +321,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Android Apps"
+      description: "Phone apps"
+    - name: "Cross-platform Apps"
+      description: "One code for many phones"
+    - name: "App Testing"
+      description: "Finds bugs"
 
 - slug: dip-networking
   name: Diploma in Computer Hardware and Networking
@@ -333,6 +375,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Network Setup"
+      description: "Cables and routers"
+    - name: "Network Support"
+      description: "Troubleshooting"
+    - name: "Server Support"
+      description: "Basic administration"
 
 - slug: dip-software-dev
   name: Diploma in Software Development
@@ -379,6 +428,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Web Development"
+      description: "Websites"
+    - name: "App Development"
+      description: "Phone apps"
+    - name: "Software Testing"
+      description: "Quality"
 
 - slug: dip-web-design
   name: Diploma in Web Design
@@ -425,3 +481,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Page Design"
+      description: "Layouts"
+    - name: "Front-end Development"
+      description: "What users see"
+    - name: "Website Maintenance"
+      description: "Updates"

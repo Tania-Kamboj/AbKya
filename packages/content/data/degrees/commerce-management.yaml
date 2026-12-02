@@ -47,6 +47,17 @@
     - M.A. / M.Sc Economics
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Economic Research"
+      description: "Studies the economy"
+    - name: "Policy Analysis"
+      description: "Government schemes"
+    - name: "Financial Economics"
+      description: "Markets"
+    - name: "Data Analysis"
+      description: "Uses statistics"
+    - name: "Development Economics"
+      description: "Poverty and growth"
 
 - slug: bba
   name: Bachelor of Business Administration
@@ -99,6 +110,17 @@
   status: draft
   lastVerified: null
   verifiedBy: null
+  specialisations:
+    - name: "Marketing"
+      description: "Brands and sales"
+    - name: "Finance"
+      description: "Money and investment"
+    - name: "Human Resources"
+      description: "Hiring and people"
+    - name: "Operations"
+      description: "Daily running of business"
+    - name: "Entrepreneurship"
+      description: "Starts a business"
 
 - slug: bba-banking
   name: BBA in Banking and Insurance
@@ -154,6 +176,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Retail Banking"
+      description: "Branch and customer work"
+    - name: "Credit Analysis"
+      description: "Checks loan risk"
+    - name: "Insurance"
+      description: "Policies and claims"
+    - name: "Wealth Management"
+      description: "Guides investments with required licences"
 
 - slug: bba-digital-marketing
   name: BBA in Digital Marketing
@@ -209,6 +240,17 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Search Marketing"
+      description: "Brings visitors from search"
+    - name: "Social Media"
+      description: "Builds audiences"
+    - name: "Content Marketing"
+      description: "Writing and video"
+    - name: "Performance Ads"
+      description: "Paid campaigns"
+    - name: "Marketing Analytics"
+      description: "Measures results"
 
 - slug: bba-entrepreneurship
   name: BBA in Entrepreneurship
@@ -264,6 +306,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Startup Founding"
+      description: "Builds a new business"
+    - name: "Family Business"
+      description: "Grows an existing one"
+    - name: "Social Enterprise"
+      description: "Business for social good"
+    - name: "Startup Operations"
+      description: "Early team roles"
 
 - slug: bba-finance
   name: BBA in Finance
@@ -319,6 +370,17 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Investment Analysis"
+      description: "Studies shares and bonds"
+    - name: "Corporate Finance"
+      description: "Raises and plans funds"
+    - name: "Banking"
+      description: "Lending and services"
+    - name: "Risk Management"
+      description: "Limits losses"
+    - name: "Fintech"
+      description: "Technology in finance"
 
 - slug: bba-hospital-admin
   name: BBA in Hospital Administration
@@ -374,6 +436,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Hospital Operations"
+      description: "Daily running"
+    - name: "Quality and Accreditation"
+      description: "Standards"
+    - name: "Health Insurance"
+      description: "Claims desk"
+    - name: "Patient Services"
+      description: "Front office and experience"
 
 - slug: bba-hr
   name: BBA in Human Resource Management
@@ -428,6 +499,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Recruitment"
+      description: "Hiring"
+    - name: "Training and Development"
+      description: "Builds skills"
+    - name: "Payroll and Benefits"
+      description: "Pay"
+    - name: "Employee Relations"
+      description: "Workplace issues"
 
 - slug: bba-international-business
   name: BBA in International Business
@@ -482,6 +562,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Export and Import"
+      description: "Trade documents"
+    - name: "Global Marketing"
+      description: "Sells abroad"
+    - name: "Foreign Exchange"
+      description: "Currency work"
+    - name: "Global Supply Chain"
+      description: "Moves goods"
 
 - slug: bba-logistics
   name: BBA in Logistics and Supply Chain
@@ -537,6 +626,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Warehousing"
+      description: "Storage"
+    - name: "Transport Management"
+      description: "Moves goods"
+    - name: "Procurement"
+      description: "Buying"
+    - name: "E-commerce Logistics"
+      description: "Delivery networks"
 
 - slug: bba-marketing
   name: BBA in Marketing
@@ -591,6 +689,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Brand Management"
+      description: "Builds brands"
+    - name: "Sales Management"
+      description: "Leads sales"
+    - name: "Market Research"
+      description: "Studies customers"
+    - name: "Digital Marketing"
+      description: "Online promotion"
 
 - slug: bba-retail
   name: BBA in Retail Management
@@ -645,6 +752,15 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Store Management"
+      description: "Runs a store"
+    - name: "Merchandising"
+      description: "Chooses and displays stock"
+    - name: "E-commerce"
+      description: "Online selling"
+    - name: "Retail Buying"
+      description: "Sources products"
 
 - slug: bcom
   name: Bachelor of Commerce
@@ -700,6 +816,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: college
+  specialisations:
+    - name: "Accounting and Audit"
+      description: "Keeps and checks accounts"
+    - name: "Taxation"
+      description: "Income tax and GST"
+    - name: "Banking and Insurance"
+      description: "Banks and insurers"
+    - name: "Financial Analysis"
+      description: "Studies investments"
+    - name: "Corporate Finance"
+      description: "Company money planning"
 
 - slug: bcom-hons
   name: Bachelor of Commerce (Honours)
@@ -748,6 +875,17 @@
     - MBA
     - CA, CS or CMA
   collegeList: college
+  specialisations:
+    - name: "Accounting and Audit"
+      description: "Keeps and checks accounts"
+    - name: "Taxation"
+      description: "Income tax and GST"
+    - name: "Banking and Insurance"
+      description: "Banks and insurers"
+    - name: "Financial Analysis"
+      description: "Studies investments"
+    - name: "Corporate Finance"
+      description: "Company money planning"
 
 - slug: bfia
   name: Bachelor of Financial and Investment Analysis
@@ -795,6 +933,17 @@
     - M.A. / M.Sc Economics
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Investment Analysis"
+      description: "Studies shares and bonds"
+    - name: "Corporate Finance"
+      description: "Raises and plans funds"
+    - name: "Banking"
+      description: "Lending and services"
+    - name: "Risk Management"
+      description: "Limits losses"
+    - name: "Fintech"
+      description: "Technology in finance"
 
 - slug: bms
   name: Bachelor of Management Studies
@@ -850,6 +999,17 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Marketing"
+      description: "Brands and sales"
+    - name: "Finance"
+      description: "Money and investment"
+    - name: "Human Resources"
+      description: "Hiring and people"
+    - name: "Operations"
+      description: "Daily running of business"
+    - name: "Entrepreneurship"
+      description: "Starts a business"
 
 - slug: bsc-actuarial
   name: B.Sc in Actuarial Science
@@ -896,6 +1056,15 @@
     - M.A. / M.Sc Economics
     - MBA
   collegeList: college
+  specialisations:
+    - name: "Life Insurance"
+      description: "Prices life policies"
+    - name: "Health and General Insurance"
+      description: "Risk pricing"
+    - name: "Pensions"
+      description: "Retirement funds"
+    - name: "Risk Analytics"
+      description: "Measures uncertainty"
 
 - slug: ipm
   name: Integrated Programme in Management (IPM)
@@ -951,3 +1120,12 @@
   higherStudies:
     - MBA
     - Postgraduate diploma in management
+  specialisations:
+    - name: "Consulting"
+      description: "Solves business problems"
+    - name: "Finance"
+      description: "Banking and investment"
+    - name: "Marketing"
+      description: "Brands"
+    - name: "Product and Operations"
+      description: "Builds and runs products"

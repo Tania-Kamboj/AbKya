@@ -52,6 +52,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Social Anthropology"
+      description: "Cultures and communities"
+    - name: "Biological Anthropology"
+      description: "Human evolution"
+    - name: "Tribal Development"
+      description: "Community work"
+    - name: "Forensic Anthropology"
+      description: "Identification support"
 
 - slug: ba-archaeology
   name: B.A. in Archaeology and Ancient History
@@ -105,6 +114,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Excavation"
+      description: "Field digging and records"
+    - name: "Museum Studies"
+      description: "Cares for collections"
+    - name: "Heritage Conservation"
+      description: "Protects monuments"
+    - name: "Epigraphy"
+      description: "Reads old inscriptions"
 
 - slug: ba-chinese
   name: B.A. in Chinese
@@ -157,6 +175,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Translation"
+      description: "Written translation"
+    - name: "Interpretation"
+      description: "Spoken translation"
+    - name: "Teaching"
+      description: "Language teacher"
+    - name: "International Business Support"
+      description: "Works with foreign clients"
+    - name: "Tourism"
+      description: "Guides and travel companies"
 
 - slug: ba-criminology
   name: B.A. in Criminology
@@ -209,6 +238,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Forensic Support"
+      description: "Crime evidence"
+    - name: "Correctional Work"
+      description: "Prison and reform programmes"
+    - name: "Victim Support"
+      description: "Helps affected people"
+    - name: "Security and Risk"
+      description: "Private sector safety"
 
 - slug: ba-defence-studies
   name: B.A. in Defence and Strategic Studies
@@ -262,6 +300,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Strategic Studies"
+      description: "Security policy"
+    - name: "Armed Forces"
+      description: "Officer entry through exams"
+    - name: "Security Analysis"
+      description: "Think tanks"
+    - name: "Disaster Management"
+      description: "Emergency planning"
 
 - slug: ba-english
   name: B.A. in English
@@ -314,6 +361,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Content Writing"
+      description: "Brands and websites"
+    - name: "Editing and Publishing"
+      description: "Books"
+    - name: "Journalism"
+      description: "News"
+    - name: "Teaching"
+      description: "English teacher"
+    - name: "Translation"
+      description: "Between languages"
 
 - slug: ba-french
   name: B.A. in French
@@ -366,6 +424,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Translation"
+      description: "Written translation"
+    - name: "Interpretation"
+      description: "Spoken translation"
+    - name: "Teaching"
+      description: "Language teacher"
+    - name: "International Business Support"
+      description: "Works with foreign clients"
+    - name: "Tourism"
+      description: "Guides and travel companies"
 
 - slug: ba-geography
   name: B.A. in Geography
@@ -418,6 +487,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "GIS and Remote Sensing"
+      description: "Digital maps"
+    - name: "Urban Planning"
+      description: "Cities, after further study"
+    - name: "Environmental Studies"
+      description: "Land and climate"
+    - name: "Disaster Management"
+      description: "Risk planning"
 
 - slug: ba-german
   name: B.A. in German
@@ -470,6 +548,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Translation"
+      description: "Written translation"
+    - name: "Interpretation"
+      description: "Spoken translation"
+    - name: "Teaching"
+      description: "Language teacher"
+    - name: "International Business Support"
+      description: "Works with foreign clients"
+    - name: "Tourism"
+      description: "Guides and travel companies"
 
 - slug: ba-hindi
   name: B.A. in Hindi
@@ -522,6 +611,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Teaching"
+      description: "School and college teaching"
+    - name: "Translation"
+      description: "Between languages"
+    - name: "Writing and Editing"
+      description: "Books and media"
+    - name: "Official Language Work"
+      description: "Government offices"
+    - name: "Research"
+      description: "Literature study"
 
 - slug: ba-history
   name: B.A. in History
@@ -574,6 +674,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Teaching"
+      description: "History teacher"
+    - name: "Museums and Archives"
+      description: "Keeps records"
+    - name: "Heritage Tourism"
+      description: "Guides and planning"
+    - name: "Research"
+      description: "Historical study"
 
 - slug: ba-home-science
   name: B.A. / B.Sc in Home Science
@@ -627,6 +736,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Nutrition"
+      description: "Food and health"
+    - name: "Child Development"
+      description: "Early years"
+    - name: "Textile and Clothing"
+      description: "Fabric work"
+    - name: "Resource Management"
+      description: "Home and community"
 
 - slug: ba-japanese
   name: B.A. in Japanese
@@ -679,6 +797,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Translation"
+      description: "Written translation"
+    - name: "Interpretation"
+      description: "Spoken translation"
+    - name: "Teaching"
+      description: "Language teacher"
+    - name: "International Business Support"
+      description: "Works with foreign clients"
+    - name: "Tourism"
+      description: "Guides and travel companies"
 
 - slug: ba-liberal-arts
   name: B.A. in Liberal Arts
@@ -732,6 +861,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Public Policy"
+      description: "Government and society"
+    - name: "Media and Writing"
+      description: "Content"
+    - name: "Management"
+      description: "Business roles"
+    - name: "Research"
+      description: "Further study in a chosen subject"
 
 - slug: ba-linguistics
   name: B.A. in Linguistics
@@ -784,6 +922,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Computational Linguistics"
+      description: "Language technology"
+    - name: "Language Documentation"
+      description: "Preserves languages"
+    - name: "Translation"
+      description: "Between languages"
+    - name: "Speech Research"
+      description: "Study of sounds"
 
 - slug: ba-philosophy
   name: B.A. in Philosophy
@@ -836,6 +983,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Ethics"
+      description: "Policy and organisations"
+    - name: "Teaching"
+      description: "College teaching"
+    - name: "Logic and Reasoning"
+      description: "Law and research paths"
+    - name: "Writing"
+      description: "Ideas and public debate"
 
 - slug: ba-political-science
   name: B.A. in Political Science
@@ -889,6 +1045,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Public Policy"
+      description: "Government schemes"
+    - name: "Political Research"
+      description: "Surveys and campaigns"
+    - name: "International Relations"
+      description: "Foreign affairs"
+    - name: "Journalism"
+      description: "Political reporting"
 
 - slug: ba-psychology
   name: B.A. in Psychology
@@ -941,6 +1106,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: college
+  specialisations:
+    - name: "Clinical Psychology"
+      description: "Mental health, after further study"
+    - name: "Counselling"
+      description: "Guides people"
+    - name: "School Psychology"
+      description: "Supports students"
+    - name: "Organisational Psychology"
+      description: "Workplaces"
+    - name: "Sports Psychology"
+      description: "Athletes"
 
 - slug: ba-public-administration
   name: B.A. in Public Administration
@@ -994,6 +1170,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Civil Services"
+      description: "Government officer through exams"
+    - name: "Local Governance"
+      description: "Panchayat and municipal work"
+    - name: "Public Policy"
+      description: "Studies schemes"
+    - name: "NGO Management"
+      description: "Runs programmes"
 
 - slug: ba-rural-development
   name: B.A. in Rural Development
@@ -1047,6 +1232,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "NGO Programmes"
+      description: "Field projects"
+    - name: "Microfinance"
+      description: "Small loans"
+    - name: "Panchayati Raj"
+      description: "Village governance"
+    - name: "CSR"
+      description: "Company social projects"
 
 - slug: ba-sanskrit
   name: B.A. in Sanskrit
@@ -1099,6 +1293,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Teaching"
+      description: "School and college teaching"
+    - name: "Translation"
+      description: "Between languages"
+    - name: "Writing and Editing"
+      description: "Books and media"
+    - name: "Official Language Work"
+      description: "Government offices"
+    - name: "Research"
+      description: "Literature study"
 
 - slug: ba-sociology
   name: B.A. in Sociology
@@ -1152,6 +1357,15 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Social Research"
+      description: "Surveys and studies"
+    - name: "Social Work"
+      description: "Community support"
+    - name: "Human Resources"
+      description: "Workplaces"
+    - name: "Development Sector"
+      description: "NGOs"
 
 - slug: ba-spanish
   name: B.A. in Spanish
@@ -1204,6 +1418,17 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Translation"
+      description: "Written translation"
+    - name: "Interpretation"
+      description: "Spoken translation"
+    - name: "Teaching"
+      description: "Language teacher"
+    - name: "International Business Support"
+      description: "Works with foreign clients"
+    - name: "Tourism"
+      description: "Guides and travel companies"
 
 - slug: ba-urdu
   name: B.A. in Urdu
@@ -1256,3 +1481,14 @@
     - B.Ed
     - PhD routes
   collegeList: college
+  specialisations:
+    - name: "Teaching"
+      description: "School and college teaching"
+    - name: "Translation"
+      description: "Between languages"
+    - name: "Writing and Editing"
+      description: "Books and media"
+    - name: "Official Language Work"
+      description: "Government offices"
+    - name: "Research"
+      description: "Literature study"

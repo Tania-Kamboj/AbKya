@@ -51,6 +51,13 @@
         - Pass a diploma recognised by the state agricultural university
         - Minimum marks set by the university
       admission: State agricultural university admission, where seats for diploma holders exist.
+  specialisations:
+    - name: "Crop Production"
+      description: "Farming methods"
+    - name: "Farm Input Sales"
+      description: "Seeds and fertiliser"
+    - name: "Extension Support"
+      description: "Guides farmers"
 
 - slug: dip-dairy
   name: Diploma in Dairy Technology
@@ -95,6 +102,13 @@
   governmentExamsAfter:
     - Agriculture and horticulture assistant recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Dairy Farm Management"
+      description: "Milk animals"
+    - name: "Milk Processing"
+      description: "Plants"
+    - name: "Quality Testing"
+      description: "Milk checks"
 
 - slug: dip-fisheries
   name: Diploma in Fisheries
@@ -139,6 +153,13 @@
   governmentExamsAfter:
     - Agriculture and horticulture assistant recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Fish Farming"
+      description: "Ponds"
+    - name: "Hatchery Work"
+      description: "Fish seed"
+    - name: "Fish Processing"
+      description: "Cold chain"
 
 - slug: dip-food-processing
   name: Diploma in Food Processing
@@ -182,6 +203,13 @@
   governmentExamsAfter:
     - Agriculture and horticulture assistant recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Production"
+      description: "Food units"
+    - name: "Quality Control"
+      description: "Checks"
+    - name: "Preservation"
+      description: "Pickles, juices and packing"
 
 - slug: dip-horticulture
   name: Diploma in Horticulture
@@ -226,6 +254,13 @@
   governmentExamsAfter:
     - Agriculture and horticulture assistant recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Nursery Management"
+      description: "Raises plants"
+    - name: "Landscaping"
+      description: "Gardens"
+    - name: "Greenhouse Farming"
+      description: "Protected crops"
 
 - slug: dip-organic-farming
   name: Diploma in Organic Farming
@@ -271,6 +306,13 @@
   governmentExamsAfter:
     - Agriculture and horticulture assistant recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Organic Production"
+      description: "Chemical-free crops"
+    - name: "Compost Making"
+      description: "Natural manure"
+    - name: "Certification Support"
+      description: "Farm records"
 
 - slug: dip-poultry
   name: Diploma in Poultry Management
@@ -315,3 +357,10 @@
   governmentExamsAfter:
     - Agriculture and horticulture assistant recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Layer and Broiler Farming"
+      description: "Eggs and meat"
+    - name: "Hatchery Work"
+      description: "Chicks"
+    - name: "Feed and Health"
+      description: "Flock care"

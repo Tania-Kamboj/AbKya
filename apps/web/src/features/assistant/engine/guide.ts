@@ -1,5 +1,6 @@
 // The button-by-button questions.
 import { STREAMS } from "@app/shared";
+import { rankCards } from "../../explore/relevance";
 import type { Card, GuideState, Knowledge, Reply } from "./types";
 import { INTERESTS } from "./words";
 
@@ -22,7 +23,7 @@ export function guide(state: GuideState, k: Knowledge): Reply {
   if (state.level === "10th") {
     return {
       text: ["After Class 10 you can pick a stream for Class 11 and 12, or start a diploma or ITI trade right away."],
-      cards: k.cards.filter((c) => c.type === "stream"),
+      cards: rankCards(k.cards.filter((c) => c.type === "stream"), "after-10th"),
       links: [{ label: "Diplomas and ITI after 10th", to: "/after-10th?tab=diploma" }, { label: "Open After 10th", to: "/after-10th" }],
     };
   }
@@ -48,7 +49,7 @@ export function guide(state: GuideState, k: Knowledge): Reply {
         .map((x) => ({ label: `${KIND_LABEL[x.kind]} (${x.count})`, step: { ...state, kind: x.kind } })),
     };
   }
-  const result = found.filter((c) => c.type === state.kind);
+  const result = rankCards(found.filter((c) => c.type === state.kind), stream.slug);
   return {
     text: [`${result.length} ${KIND_LABEL[state.kind].toLowerCase()} match ${interest.label.toLowerCase()} after ${stream.short}. Here are some to begin with.`],
     cards: result.slice(0, 6),

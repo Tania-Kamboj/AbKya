@@ -14,6 +14,9 @@ export const verified = {
   status: z.enum(["draft", "review", "published"]).default("draft"),
 };
 
+/** Branches a student can move into with this course, e.g. criminal law. */
+export const specialisations = z.array(z.object({ name: text, description: text })).default([]);
+
 export const base = {
   ...verified,
   slug,

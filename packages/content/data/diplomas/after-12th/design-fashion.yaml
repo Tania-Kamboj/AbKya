@@ -54,6 +54,15 @@
         - A diploma of the duration and field named in the admission notice (NIFT lists its own accepted
           diplomas)
       admission: Lateral entry test held by the institute, such as NIFT's lateral entry admission.
+  specialisations:
+    - name: "Garment Design"
+      description: "Clothing"
+    - name: "Pattern Making"
+      description: "Cutting patterns"
+    - name: "Boutique"
+      description: "Own business"
+    - name: "Styling"
+      description: "Looks"
 
 - slug: dip-fine-arts
   name: Diploma in Fine Arts
@@ -100,6 +109,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Painting"
+      description: "Artwork"
+    - name: "Illustration"
+      description: "Books"
+    - name: "Art Classes"
+      description: "Teaching"
 
 - slug: dip-graphic-design
   name: Diploma in Graphic Design
@@ -147,6 +163,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Branding"
+      description: "Logos"
+    - name: "Social Media Design"
+      description: "Posts"
+    - name: "Print Design"
+      description: "Posters and packaging"
 
 - slug: dip-interior-design
   name: Diploma in Interior Design
@@ -193,6 +216,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Home Interiors"
+      description: "Houses"
+    - name: "Modular Kitchen Design"
+      description: "Kitchens"
+    - name: "Shop Interiors"
+      description: "Retail spaces"
 
 - slug: dip-jewellery-design
   name: Diploma in Jewellery Design
@@ -239,6 +269,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Hand Sketching"
+      description: "Concepts"
+    - name: "Jewellery CAD"
+      description: "Digital models"
+    - name: "Gem Study"
+      description: "Stones"
 
 - slug: dip-product-design
   name: Diploma in Product Design
@@ -285,6 +322,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Concept Sketching"
+      description: "Ideas"
+    - name: "3D Modelling"
+      description: "Digital forms"
+    - name: "Prototype Making"
+      description: "Models"
 
 - slug: dip-textile-design
   name: Diploma in Textile Design
@@ -331,6 +375,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Print Design"
+      description: "Patterns"
+    - name: "Weaving"
+      description: "Fabric structure"
+    - name: "Home Textiles"
+      description: "Furnishings"
 
 - slug: dip-ux-design
   name: Diploma in UI/UX Design
@@ -377,3 +428,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Wireframing"
+      description: "Screen plans"
+    - name: "Interface Design"
+      description: "Visuals"
+    - name: "Usability Testing"
+      description: "Checks with users"

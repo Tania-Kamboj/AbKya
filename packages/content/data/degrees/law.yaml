@@ -64,6 +64,29 @@
   lastVerified: null
   verifiedBy: null
   collegeList: law
+  specialisations:
+    - name: "Criminal Law"
+      description: "Defends or prosecutes people in cases like theft, fraud or violence"
+    - name: "Family and Divorce Law"
+      description: "Handles divorce, child custody, maintenance and family property"
+    - name: "Civil Litigation"
+      description: "Takes property, contract and money disputes to civil courts"
+    - name: "Corporate Law"
+      description: "Advises companies on deals, contracts and compliance"
+    - name: "Cyber Law"
+      description: "Works on online fraud, data privacy and digital evidence"
+    - name: "Tax Law"
+      description: "Advises and argues cases on income tax and GST"
+    - name: "Intellectual Property Law"
+      description: "Protects patents, trademarks and copyright"
+    - name: "Labour and Employment Law"
+      description: "Handles disputes between employers and workers"
+    - name: "Constitutional Law"
+      description: "Argues rights and public interest cases in higher courts"
+    - name: "Environmental Law"
+      description: "Works on pollution, forest and land-use cases"
+    - name: "Judiciary"
+      description: "Becomes a civil judge or magistrate after the judicial services exam"
 
 - slug: bba-llb
   name: Integrated B.B.A. LL.B.
@@ -114,6 +137,29 @@
   higherStudies:
     - LL.M
   collegeList: law
+  specialisations:
+    - name: "Criminal Law"
+      description: "Defends or prosecutes people in cases like theft, fraud or violence"
+    - name: "Family and Divorce Law"
+      description: "Handles divorce, child custody, maintenance and family property"
+    - name: "Civil Litigation"
+      description: "Takes property, contract and money disputes to civil courts"
+    - name: "Corporate Law"
+      description: "Advises companies on deals, contracts and compliance"
+    - name: "Cyber Law"
+      description: "Works on online fraud, data privacy and digital evidence"
+    - name: "Tax Law"
+      description: "Advises and argues cases on income tax and GST"
+    - name: "Intellectual Property Law"
+      description: "Protects patents, trademarks and copyright"
+    - name: "Labour and Employment Law"
+      description: "Handles disputes between employers and workers"
+    - name: "Constitutional Law"
+      description: "Argues rights and public interest cases in higher courts"
+    - name: "Environmental Law"
+      description: "Works on pollution, forest and land-use cases"
+    - name: "Judiciary"
+      description: "Becomes a civil judge or magistrate after the judicial services exam"
 
 - slug: bcom-llb
   name: Integrated B.Com. LL.B.
@@ -164,6 +210,29 @@
   higherStudies:
     - LL.M
   collegeList: law
+  specialisations:
+    - name: "Criminal Law"
+      description: "Defends or prosecutes people in cases like theft, fraud or violence"
+    - name: "Family and Divorce Law"
+      description: "Handles divorce, child custody, maintenance and family property"
+    - name: "Civil Litigation"
+      description: "Takes property, contract and money disputes to civil courts"
+    - name: "Corporate Law"
+      description: "Advises companies on deals, contracts and compliance"
+    - name: "Cyber Law"
+      description: "Works on online fraud, data privacy and digital evidence"
+    - name: "Tax Law"
+      description: "Advises and argues cases on income tax and GST"
+    - name: "Intellectual Property Law"
+      description: "Protects patents, trademarks and copyright"
+    - name: "Labour and Employment Law"
+      description: "Handles disputes between employers and workers"
+    - name: "Constitutional Law"
+      description: "Argues rights and public interest cases in higher courts"
+    - name: "Environmental Law"
+      description: "Works on pollution, forest and land-use cases"
+    - name: "Judiciary"
+      description: "Becomes a civil judge or magistrate after the judicial services exam"
 
 - slug: bsc-llb
   name: Integrated B.Sc. LL.B.
@@ -209,3 +278,26 @@
   higherStudies:
     - LL.M
   collegeList: law
+  specialisations:
+    - name: "Criminal Law"
+      description: "Defends or prosecutes people in cases like theft, fraud or violence"
+    - name: "Family and Divorce Law"
+      description: "Handles divorce, child custody, maintenance and family property"
+    - name: "Civil Litigation"
+      description: "Takes property, contract and money disputes to civil courts"
+    - name: "Corporate Law"
+      description: "Advises companies on deals, contracts and compliance"
+    - name: "Cyber Law"
+      description: "Works on online fraud, data privacy and digital evidence"
+    - name: "Tax Law"
+      description: "Advises and argues cases on income tax and GST"
+    - name: "Intellectual Property Law"
+      description: "Protects patents, trademarks and copyright"
+    - name: "Labour and Employment Law"
+      description: "Handles disputes between employers and workers"
+    - name: "Constitutional Law"
+      description: "Argues rights and public interest cases in higher courts"
+    - name: "Environmental Law"
+      description: "Works on pollution, forest and land-use cases"
+    - name: "Judiciary"
+      description: "Becomes a civil judge or magistrate after the judicial services exam"

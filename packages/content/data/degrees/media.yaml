@@ -48,6 +48,15 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "Copywriting"
+      description: "Ad words"
+    - name: "Art Direction"
+      description: "Ad visuals"
+    - name: "Public Relations"
+      description: "Reputation"
+    - name: "Media Planning"
+      description: "Where ads run"
 
 - slug: ba-film-making
   name: B.A. / B.Sc in Film Making
@@ -96,6 +105,17 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "Direction"
+      description: "Leads the film"
+    - name: "Cinematography"
+      description: "Camera"
+    - name: "Editing"
+      description: "Cuts the story"
+    - name: "Screenwriting"
+      description: "Scripts"
+    - name: "Production"
+      description: "Budget and planning"
 
 - slug: ba-photography
   name: B.A. in Photography
@@ -144,6 +164,17 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "Wedding Photography"
+      description: "Events"
+    - name: "Fashion Photography"
+      description: "Shoots"
+    - name: "Photojournalism"
+      description: "News"
+    - name: "Wildlife Photography"
+      description: "Nature"
+    - name: "Product Photography"
+      description: "Brands"
 
 - slug: bjmc
   name: Bachelor of Journalism and Mass Communication
@@ -199,6 +230,17 @@
   status: draft
   lastVerified: null
   verifiedBy: null
+  specialisations:
+    - name: "Print and Digital Journalism"
+      description: "News writing"
+    - name: "TV and Radio"
+      description: "Anchoring and production"
+    - name: "Public Relations"
+      description: "Brand communication"
+    - name: "Advertising"
+      description: "Campaigns"
+    - name: "Social Media"
+      description: "Online content"
 
 - slug: bmm
   name: Bachelor of Mass Media
@@ -248,6 +290,17 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "Print and Digital Journalism"
+      description: "News writing"
+    - name: "TV and Radio"
+      description: "Anchoring and production"
+    - name: "Public Relations"
+      description: "Brand communication"
+    - name: "Advertising"
+      description: "Campaigns"
+    - name: "Social Media"
+      description: "Online content"
 
 - slug: bsc-animation
   name: B.Sc in Animation and VFX
@@ -296,6 +349,17 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "2D Animation"
+      description: "Drawn motion"
+    - name: "3D Animation"
+      description: "Digital characters"
+    - name: "Visual Effects"
+      description: "Film effects"
+    - name: "Video Editing"
+      description: "Post-production"
+    - name: "Game Art"
+      description: "Game visuals"
 
 - slug: bsc-multimedia
   name: B.Sc in Multimedia
@@ -344,6 +408,17 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "2D Animation"
+      description: "Drawn motion"
+    - name: "3D Animation"
+      description: "Digital characters"
+    - name: "Visual Effects"
+      description: "Film effects"
+    - name: "Video Editing"
+      description: "Post-production"
+    - name: "Game Art"
+      description: "Game visuals"
 
 - slug: bsc-sound-engineering
   name: B.Sc in Sound Recording and Engineering
@@ -392,3 +467,12 @@
   higherStudies:
     - MA in Mass Communication
     - MBA
+  specialisations:
+    - name: "Studio Recording"
+      description: "Music studios"
+    - name: "Live Sound"
+      description: "Concerts"
+    - name: "Film Sound"
+      description: "Dubbing and effects"
+    - name: "Broadcast Audio"
+      description: "Radio and TV"

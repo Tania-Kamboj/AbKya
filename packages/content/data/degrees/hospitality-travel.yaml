@@ -49,6 +49,15 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Airport Operations"
+      description: "Terminal work"
+    - name: "Airline Management"
+      description: "Airline business"
+    - name: "Air Cargo"
+      description: "Freight"
+    - name: "Ground Services"
+      description: "Passenger handling"
 
 - slug: bba-event
   name: BBA in Event Management
@@ -97,6 +106,15 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Wedding Planning"
+      description: "Weddings"
+    - name: "Corporate Events"
+      description: "Conferences"
+    - name: "Live Shows"
+      description: "Concerts"
+    - name: "Exhibitions"
+      description: "Trade fairs"
 
 - slug: bhm
   name: Bachelor of Hotel Management
@@ -145,6 +163,17 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Food Production"
+      description: "Kitchen and chef work"
+    - name: "Food and Beverage Service"
+      description: "Restaurants"
+    - name: "Front Office"
+      description: "Guest handling"
+    - name: "Housekeeping"
+      description: "Rooms and upkeep"
+    - name: "Hotel Sales and Events"
+      description: "Bookings and banquets"
 
 - slug: bsc-culinary
   name: B.Sc in Culinary Arts
@@ -193,6 +222,15 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Chef"
+      description: "Professional kitchens"
+    - name: "Bakery and Pastry"
+      description: "Breads and desserts"
+    - name: "Food Styling"
+      description: "Food for photos"
+    - name: "Own Food Business"
+      description: "Cafe or cloud kitchen"
 
 - slug: bsc-hospitality
   name: B.Sc in Hospitality and Hotel Administration
@@ -242,6 +280,17 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Food Production"
+      description: "Kitchen and chef work"
+    - name: "Food and Beverage Service"
+      description: "Restaurants"
+    - name: "Front Office"
+      description: "Guest handling"
+    - name: "Housekeeping"
+      description: "Rooms and upkeep"
+    - name: "Hotel Sales and Events"
+      description: "Bookings and banquets"
 
 - slug: bsc-hotel-catering
   name: B.Sc in Catering Science and Hotel Management
@@ -291,6 +340,17 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Food Production"
+      description: "Kitchen and chef work"
+    - name: "Food and Beverage Service"
+      description: "Restaurants"
+    - name: "Front Office"
+      description: "Guest handling"
+    - name: "Housekeeping"
+      description: "Rooms and upkeep"
+    - name: "Hotel Sales and Events"
+      description: "Bookings and banquets"
 
 - slug: bsc-nautical
   name: B.Sc in Nautical Science
@@ -335,6 +395,15 @@
     - Coast Guard entries where eligible
   higherStudies:
     - Professional licences from DGCA or DG Shipping
+  specialisations:
+    - name: "Deck Officer"
+      description: "Navigates ships"
+    - name: "Cargo Operations"
+      description: "Loading safety"
+    - name: "Maritime Safety"
+      description: "Rules and rescue"
+    - name: "Port Operations"
+      description: "Shore jobs"
 
 - slug: bttm
   name: Bachelor of Travel and Tourism Management
@@ -384,6 +453,15 @@
   higherStudies:
     - Master's in hospitality or tourism
     - MBA
+  specialisations:
+    - name: "Tour Operations"
+      description: "Plans trips"
+    - name: "Travel Consultancy"
+      description: "Bookings and visas"
+    - name: "Adventure Tourism"
+      description: "Outdoor trips"
+    - name: "Destination Marketing"
+      description: "Promotes places"
 
 - slug: commercial-pilot
   name: Commercial Pilot Licence Training
@@ -429,3 +507,12 @@
     - Coast Guard entries where eligible
   higherStudies:
     - Professional licences from DGCA or DG Shipping
+  specialisations:
+    - name: "Airline Pilot"
+      description: "Passenger flights"
+    - name: "Cargo Pilot"
+      description: "Freight flights"
+    - name: "Charter Pilot"
+      description: "Private flights"
+    - name: "Flight Instructor"
+      description: "Trains pilots, with an added rating"

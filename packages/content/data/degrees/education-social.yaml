@@ -52,6 +52,15 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Sports Marketing"
+      description: "Sponsorships"
+    - name: "Event Management"
+      description: "Tournaments"
+    - name: "Athlete Management"
+      description: "Supports players"
+    - name: "Facility Management"
+      description: "Stadiums and gyms"
 
 - slug: beled
   name: Bachelor of Elementary Education
@@ -104,6 +113,15 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Primary Teaching"
+      description: "School classes"
+    - name: "Curriculum Design"
+      description: "Learning material"
+    - name: "Education Technology"
+      description: "Digital lessons"
+    - name: "School Counselling"
+      description: "With further study"
 
 - slug: bped
   name: Bachelor of Physical Education and Sports
@@ -155,6 +173,15 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "School Sports Teacher"
+      description: "Physical education"
+    - name: "Coaching"
+      description: "Trains teams"
+    - name: "Fitness Training"
+      description: "Gyms"
+    - name: "Sports Administration"
+      description: "Runs programmes"
 
 - slug: bsc-special-education
   name: Integrated Special Education Degree
@@ -207,6 +234,15 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Learning Disabilities"
+      description: "Reading and learning support"
+    - name: "Intellectual Disabilities"
+      description: "Skill teaching"
+    - name: "Visual Impairment"
+      description: "Teaching with Braille"
+    - name: "Hearing Impairment"
+      description: "Sign and speech support"
 
 - slug: bsc-sports-science
   name: B.Sc in Sports Science
@@ -258,6 +294,15 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Strength and Conditioning"
+      description: "Athlete fitness"
+    - name: "Sports Biomechanics"
+      description: "Movement study"
+    - name: "Sports Nutrition"
+      description: "Athlete diet, with further study"
+    - name: "Performance Analysis"
+      description: "Match data"
 
 - slug: bsc-yoga
   name: B.A. / B.Sc in Yoga
@@ -309,6 +354,15 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Yoga Teaching"
+      description: "Classes"
+    - name: "Yoga Therapy"
+      description: "Health support"
+    - name: "Corporate Wellness"
+      description: "Office programmes"
+    - name: "Wellness Centre"
+      description: "Runs a studio"
 
 - slug: bsw
   name: Bachelor of Social Work
@@ -360,6 +414,17 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Community Development"
+      description: "Local programmes"
+    - name: "Child Welfare"
+      description: "Protects children"
+    - name: "Medical Social Work"
+      description: "Supports patients"
+    - name: "Correctional Social Work"
+      description: "Rehabilitation"
+    - name: "CSR"
+      description: "Company social projects"
 
 - slug: itep
   name: Integrated Teacher Education Programme (B.A./B.Sc./B.Com. B.Ed.)
@@ -412,3 +477,12 @@
     - Sports quota and coaching posts
   higherStudies:
     - Master's in the same field
+  specialisations:
+    - name: "Foundational Stage Teaching"
+      description: "Early classes"
+    - name: "Middle School Teaching"
+      description: "Subject classes"
+    - name: "Secondary Teaching"
+      description: "Higher classes"
+    - name: "Education Research"
+      description: "Further study"

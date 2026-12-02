@@ -17,8 +17,8 @@ export function toCards(c: Content): Card[] {
   });
   return [
     ...c.streams.map((s) => card("stream", s, { streams: [s.slug], levels: ["after-10th"] })),
-    ...c.degrees.map((d) => card("degree", d, { streams: d.eligibleStreams, levels: ["after-12th"], category: d.category, duration: d.duration, exams: d.entranceExams, entryAfter: d.entryAfter })),
-    ...c.diplomas.map((d) => card("diploma", d, { streams: d.eligibleStreams, levels: [d.level], duration: d.duration, exams: d.entranceExams, field: d.field })),
+    ...c.degrees.map((d) => card("degree", d, { streams: d.eligibleStreams, levels: ["after-12th"], category: d.category, specialisations: d.specialisations.map((x) => x.name), duration: d.duration, exams: d.entranceExams, entryAfter: d.entryAfter })),
+    ...c.diplomas.map((d) => card("diploma", d, { streams: d.eligibleStreams, levels: [d.level], duration: d.duration, exams: d.entranceExams, field: d.field, specialisations: d.specialisations.map((x) => x.name) })),
     ...c.exams.map((e) => card("exam", e, { streams: e.eligibleStreams, levels: e.levels, scope: e.scope })),
   ];
 }

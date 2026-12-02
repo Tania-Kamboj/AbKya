@@ -5,6 +5,7 @@ import { useIndex } from "../../features/content/useContent";
 import { withIndex } from "../../features/content/withIndex";
 import { degreesFor } from "../../features/explore/filters";
 import { useStream } from "../../features/explore/hooks/useStream";
+import { rankCategories } from "../../features/explore/relevance";
 import { NotFound } from "../errors/NotFound";
 
 export function Graduation() {
@@ -17,7 +18,7 @@ export function Graduation() {
       <h1 className="mb-6">Pick a <em>field</em></h1>
       {withIndex((data) => {
         const degrees = degreesFor(data.cards, stream.slug);
-        const categories = data.categories.map((c) => ({ ...c, count: degrees.filter((d) => d.category === c.slug).length })).filter((c) => c.count);
+        const categories = rankCategories(data.categories, stream.slug).map((c) => ({ ...c, count: degrees.filter((d) => d.category === c.slug).length })).filter((c) => c.count);
         if (!categories.length) return <Empty>We have not added degrees for this stream yet.</Empty>;
         return (
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

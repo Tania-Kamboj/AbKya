@@ -48,6 +48,15 @@
     - M.Sc in the same field
     - Agri-business management
   collegeList: agriculture
+  specialisations:
+    - name: "Aquaculture"
+      description: "Fish farming"
+    - name: "Fisheries Management"
+      description: "Protects fish stocks"
+    - name: "Fish Processing"
+      description: "Seafood quality"
+    - name: "Fish Health"
+      description: "Disease control"
 
 - slug: bsc-agriculture
   name: B.Sc (Hons) Agriculture
@@ -102,6 +111,17 @@
   lastVerified: null
   verifiedBy: null
   collegeList: agriculture
+  specialisations:
+    - name: "Agronomy"
+      description: "Crop growing"
+    - name: "Soil Science"
+      description: "Soil health"
+    - name: "Plant Breeding"
+      description: "Better seeds"
+    - name: "Agribusiness"
+      description: "Farm business"
+    - name: "Plant Protection"
+      description: "Pests and diseases"
 
 - slug: bsc-food-science
   name: B.Sc in Food Science and Quality
@@ -149,6 +169,15 @@
     - M.Sc in the same field
     - Agri-business management
   collegeList: agriculture
+  specialisations:
+    - name: "Food Quality"
+      description: "Safety testing"
+    - name: "Product Development"
+      description: "New foods"
+    - name: "Nutrition"
+      description: "Food value"
+    - name: "Packaging"
+      description: "Shelf life"
 
 - slug: bsc-forestry
   name: B.Sc (Hons) Forestry
@@ -197,6 +226,15 @@
     - M.Sc in the same field
     - Agri-business management
   collegeList: agriculture
+  specialisations:
+    - name: "Forest Management"
+      description: "Protects forests"
+    - name: "Wildlife Management"
+      description: "Animal conservation"
+    - name: "Agroforestry"
+      description: "Trees on farms"
+    - name: "Wood Technology"
+      description: "Timber use"
 
 - slug: bsc-horticulture
   name: B.Sc (Hons) Horticulture
@@ -245,6 +283,15 @@
     - M.Sc in the same field
     - Agri-business management
   collegeList: agriculture
+  specialisations:
+    - name: "Fruit Science"
+      description: "Orchards"
+    - name: "Vegetable Science"
+      description: "Vegetable crops"
+    - name: "Floriculture"
+      description: "Flowers"
+    - name: "Landscaping"
+      description: "Gardens"
 
 - slug: bsc-sericulture
   name: B.Sc in Sericulture
@@ -293,3 +340,12 @@
     - M.Sc in the same field
     - Agri-business management
   collegeList: agriculture
+  specialisations:
+    - name: "Silkworm Rearing"
+      description: "Raises silkworms"
+    - name: "Mulberry Cultivation"
+      description: "Feed crop"
+    - name: "Silk Processing"
+      description: "Reeling and quality"
+    - name: "Extension Work"
+      description: "Guides farmers"

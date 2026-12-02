@@ -52,6 +52,13 @@
       requirements:
         - Pass a recognised diploma that the university accepts
       admission: Only some universities offer lateral entry.
+  specialisations:
+    - name: "2D Animation"
+      description: "Drawn motion"
+    - name: "3D Animation"
+      description: "Digital models"
+    - name: "Compositing"
+      description: "Combines effects"
 
 - slug: dip-dance
   name: Diploma in Dance
@@ -97,6 +104,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Performer"
+      description: "Shows"
+    - name: "Choreography Support"
+      description: "Dance creation"
+    - name: "Dance Classes"
+      description: "Teaching"
 
 - slug: dip-film-making
   name: Diploma in Film Making
@@ -143,6 +157,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Direction Assistance"
+      description: "On set"
+    - name: "Camera"
+      description: "Shooting"
+    - name: "Editing"
+      description: "Post-production"
 
 - slug: dip-game-development
   name: Diploma in Game Development
@@ -189,6 +210,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Game Programming"
+      description: "Code"
+    - name: "Game Art"
+      description: "Visuals"
+    - name: "Game Testing"
+      description: "Finds bugs"
 
 - slug: dip-journalism
   name: Diploma in Journalism
@@ -235,6 +263,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Reporting"
+      description: "News"
+    - name: "Content Writing"
+      description: "Digital media"
+    - name: "Anchoring"
+      description: "Camera or radio"
+    - name: "Public Relations"
+      description: "Communication"
 
 - slug: dip-mass-communication
   name: Diploma in Mass Communication
@@ -281,6 +318,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Reporting"
+      description: "News"
+    - name: "Content Writing"
+      description: "Digital media"
+    - name: "Anchoring"
+      description: "Camera or radio"
+    - name: "Public Relations"
+      description: "Communication"
 
 - slug: dip-music
   name: Diploma in Music
@@ -326,6 +372,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Performer"
+      description: "Shows"
+    - name: "Music Classes"
+      description: "Teaching"
+    - name: "Studio Work"
+      description: "Recording"
 
 - slug: dip-photography
   name: Diploma in Photography
@@ -371,6 +424,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Event Photography"
+      description: "Weddings and functions"
+    - name: "Product Photography"
+      description: "Online sellers"
+    - name: "Photo Editing"
+      description: "Retouching"
 
 - slug: dip-public-relations
   name: Diploma in Advertising and Public Relations
@@ -417,6 +477,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Media Relations"
+      description: "Press"
+    - name: "Event Publicity"
+      description: "Promotion"
+    - name: "Online Reputation"
+      description: "Brand image"
 
 - slug: dip-radio-anchoring
   name: Diploma in Radio Jockeying and Anchoring
@@ -463,6 +530,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Radio Jockey"
+      description: "Live shows"
+    - name: "Event Hosting"
+      description: "Stage"
+    - name: "Voice Over"
+      description: "Ads and videos"
 
 - slug: dip-sound-engineering
   name: Diploma in Sound Engineering
@@ -509,6 +583,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Studio Recording"
+      description: "Music"
+    - name: "Live Sound"
+      description: "Events"
+    - name: "Audio Editing"
+      description: "Video and podcasts"
 
 - slug: dip-theatre
   name: Diploma in Theatre Arts
@@ -555,6 +636,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Acting"
+      description: "Stage"
+    - name: "Backstage"
+      description: "Lights and sets"
+    - name: "Drama Workshops"
+      description: "Teaching support"
 
 - slug: dip-video-editing
   name: Diploma in Video Editing
@@ -601,3 +689,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Social Media Video"
+      description: "Short clips"
+    - name: "Wedding Films"
+      description: "Events"
+    - name: "Motion Graphics"
+      description: "Titles and effects"

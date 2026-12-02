@@ -45,6 +45,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Accounts Assistant"
+      description: "Books and entries"
+    - name: "GST Filing Support"
+      description: "Returns"
+    - name: "Payroll Support"
+      description: "Salaries"
 
 - slug: dip-banking-finance
   name: Diploma in Banking and Finance
@@ -91,6 +98,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Banking Operations"
+      description: "Customer service"
+    - name: "Loan Documentation"
+      description: "Files"
+    - name: "Investment Support"
+      description: "Fund and broking firms"
 
 - slug: dip-business-admin
   name: Diploma in Business Administration
@@ -137,6 +151,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Office Administration"
+      description: "Daily work"
+    - name: "Sales Coordination"
+      description: "Orders"
+    - name: "Operations Support"
+      description: "Processes"
 
 - slug: dip-digital-marketing
   name: Diploma in Digital Marketing
@@ -184,6 +205,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Social Media"
+      description: "Pages and posts"
+    - name: "Search Optimisation"
+      description: "Better search visibility"
+    - name: "Paid Ads"
+      description: "Campaigns"
+    - name: "Content Creation"
+      description: "Writing and video"
 
 - slug: dip-ecommerce
   name: Diploma in E-Commerce
@@ -229,6 +259,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Online Store Management"
+      description: "Listings and orders"
+    - name: "Seller Support"
+      description: "Marketplaces"
+    - name: "Digital Promotion"
+      description: "Online ads"
 
 - slug: dip-hospital-admin
   name: Diploma in Hospital Administration
@@ -276,6 +313,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Front Office"
+      description: "Patient registration"
+    - name: "Billing and Insurance"
+      description: "Claims"
+    - name: "Medical Records"
+      description: "Files"
 
 - slug: dip-hr
   name: Diploma in Human Resource Management
@@ -321,6 +365,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Recruitment Support"
+      description: "Hiring"
+    - name: "Payroll"
+      description: "Salaries"
+    - name: "Training Coordination"
+      description: "Sessions"
 
 - slug: dip-import-export
   name: Diploma in Export Import Management
@@ -367,6 +418,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Documentation"
+      description: "Shipping papers"
+    - name: "Customs Support"
+      description: "Clearance work"
+    - name: "Freight Forwarding"
+      description: "Cargo booking"
 
 - slug: dip-insurance
   name: Diploma in Insurance
@@ -413,6 +471,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Policy Sales"
+      description: "With the required licence"
+    - name: "Claims Support"
+      description: "Processing"
+    - name: "Underwriting Support"
+      description: "Risk files"
 
 - slug: dip-logistics
   name: Diploma in Logistics and Supply Chain
@@ -458,6 +523,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Warehouse Operations"
+      description: "Stock"
+    - name: "Transport Coordination"
+      description: "Deliveries"
+    - name: "Inventory Control"
+      description: "Records"
 
 - slug: dip-marketing
   name: Diploma in Marketing and Sales
@@ -504,6 +576,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Field Sales"
+      description: "Meets customers"
+    - name: "Market Research Support"
+      description: "Surveys"
+    - name: "Brand Promotion"
+      description: "Campaigns"
 
 - slug: dip-office-management
   name: Diploma in Office Management and Secretarial Practice
@@ -550,6 +629,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Office Executive"
+      description: "Administration"
+    - name: "Personal Assistant"
+      description: "Schedules"
+    - name: "Records Handling"
+      description: "Files"
 
 - slug: dip-retail
   name: Diploma in Retail Management
@@ -595,6 +681,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Store Supervision"
+      description: "Floor work"
+    - name: "Billing"
+      description: "Counter"
+    - name: "Visual Merchandising"
+      description: "Displays"
 
 - slug: dip-stock-market
   name: Diploma in Financial Markets
@@ -642,6 +735,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Broking Support"
+      description: "Client accounts"
+    - name: "Research Support"
+      description: "Company study"
+    - name: "Back Office"
+      description: "Trade records"
 
 - slug: dip-taxation
   name: Diploma in Taxation
@@ -688,3 +788,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Income Tax Support"
+      description: "Returns"
+    - name: "GST Support"
+      description: "Filing"
+    - name: "Tax Records"
+      description: "Accounts firms"

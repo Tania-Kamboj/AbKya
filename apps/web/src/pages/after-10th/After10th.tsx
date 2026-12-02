@@ -3,6 +3,7 @@ import { Page } from "../../components/layout/Page";
 import { useIndex } from "../../features/content/useContent";
 import { withIndex } from "../../features/content/withIndex";
 import { CardGrid } from "../../features/explore/components/CardGrid";
+import { rankCards } from "../../features/explore/relevance";
 
 export function After10th() {
   const q = useIndex();
@@ -17,7 +18,7 @@ export function After10th() {
           <button key={key} role="tab" aria-selected={tab === key} className={`btn ${tab === key ? "btn-primary" : "glass"}`} onClick={() => setParams({ tab: key }, { replace: true })}>{label}</button>
         ))}
       </div>
-      {withIndex((data) => <CardGrid cards={data.cards.filter((c) => c.type === tab && c.levels.includes("after-10th"))} crumbs={[{ label: "After 10th", to: `/after-10th?tab=${tab}` }]} />, q)}
+      {withIndex((data) => <CardGrid cards={rankCards(data.cards.filter((c) => c.type === tab && c.levels.includes("after-10th")), "after-10th")} crumbs={[{ label: "After 10th", to: `/after-10th?tab=${tab}` }]} />, q)}
     </Page>
   );
 }

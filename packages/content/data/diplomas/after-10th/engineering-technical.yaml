@@ -42,6 +42,15 @@
   verifiedBy: null
   field: Engineering & Technical
   lateralEntry: []
+  specialisations:
+    - name: "House and Industrial Wiring"
+      description: "Installations"
+    - name: "Motor and Panel Work"
+      description: "Repairs"
+    - name: "Solar Installation"
+      description: "Rooftop systems"
+    - name: "Own Electrical Service"
+      description: "Self-employment"
 
 - aliases:
     - polytechnic
@@ -98,6 +107,15 @@
       yearsLeft: 3 years
       requirements: *a1
       admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+  specialisations:
+    - name: "Site Supervision"
+      description: "Manages construction work"
+    - name: "Surveying"
+      description: "Measures land"
+    - name: "Draughting"
+      description: "Building drawings"
+    - name: "Quantity Estimation"
+      description: "Material and cost"
 
 - aliases:
     - polytechnic
@@ -154,6 +172,15 @@
       yearsLeft: 3 years
       requirements: *a1
       admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+  specialisations:
+    - name: "Software Support"
+      description: "Applications"
+    - name: "Networking"
+      description: "Sets up networks"
+    - name: "Web Development"
+      description: "Websites"
+    - name: "Hardware Service"
+      description: "Repairs"
 
 - aliases:
     - polytechnic
@@ -210,6 +237,15 @@
       yearsLeft: 3 years
       requirements: *a1
       admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+  specialisations:
+    - name: "Electronics Service"
+      description: "Repairs devices"
+    - name: "Embedded Systems"
+      description: "Controllers"
+    - name: "Telecom"
+      description: "Network equipment"
+    - name: "Industrial Electronics"
+      description: "Plant controls"
 
 - aliases:
     - polytechnic
@@ -271,3 +307,12 @@
       yearsLeft: 3 years
       requirements: *a1
       admission: State lateral entry test or merit counselling, such as the ECET or LEET held in several states.
+  specialisations:
+    - name: "Production"
+      description: "Factory shop floor"
+    - name: "CAD Draughting"
+      description: "Part drawings"
+    - name: "Maintenance"
+      description: "Machine care"
+    - name: "Automobile Service"
+      description: "Vehicles"

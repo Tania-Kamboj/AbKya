@@ -46,6 +46,13 @@
   verifiedBy: null
   field: Languages, Education & Social
   lateralEntry: []
+  specialisations:
+    - name: "Primary Teaching"
+      description: "Young classes"
+    - name: "Upper Primary Path"
+      description: "With further study"
+    - name: "Education NGOs"
+      description: "Learning programmes"
 
 - slug: dip-chinese
   name: Diploma in Chinese
@@ -92,6 +99,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Translation"
+      description: "Documents"
+    - name: "Interpretation Support"
+      description: "Spoken help"
+    - name: "Language Tutoring"
+      description: "Teaching"
+    - name: "Tourism and Customer Support"
+      description: "Foreign clients"
 
 - slug: dip-ecce
   name: Diploma in Early Childhood Care and Education
@@ -138,6 +154,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Preschool Teaching"
+      description: "Young children"
+    - name: "Daycare Management"
+      description: "Runs centres"
+    - name: "Activity Planning"
+      description: "Learning through play"
 
 - slug: dip-fitness-trainer
   name: Diploma in Fitness Training
@@ -183,6 +206,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Gym Trainer"
+      description: "Strength and fitness"
+    - name: "Personal Training"
+      description: "One to one"
+    - name: "Group Classes"
+      description: "Dance and aerobics"
 
 - slug: dip-french
   name: Diploma in French
@@ -229,6 +259,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Translation"
+      description: "Documents"
+    - name: "Interpretation Support"
+      description: "Spoken help"
+    - name: "Language Tutoring"
+      description: "Teaching"
+    - name: "Tourism and Customer Support"
+      description: "Foreign clients"
 
 - slug: dip-german
   name: Diploma in German
@@ -274,6 +313,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Translation"
+      description: "Documents"
+    - name: "Interpretation Support"
+      description: "Spoken help"
+    - name: "Language Tutoring"
+      description: "Teaching"
+    - name: "Tourism and Customer Support"
+      description: "Foreign clients"
 
 - slug: dip-japanese
   name: Diploma in Japanese
@@ -320,6 +368,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Translation"
+      description: "Documents"
+    - name: "Interpretation Support"
+      description: "Spoken help"
+    - name: "Language Tutoring"
+      description: "Teaching"
+    - name: "Tourism and Customer Support"
+      description: "Foreign clients"
 
 - slug: dip-library-science
   name: Diploma in Library Science
@@ -367,6 +424,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "School Library"
+      description: "Manages books"
+    - name: "Digital Library"
+      description: "Online catalogues"
+    - name: "Records Management"
+      description: "Archives"
 
 - slug: dip-physical-education
   name: Diploma in Physical Education
@@ -413,6 +477,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "School Sports Support"
+      description: "Games periods"
+    - name: "Coaching Assistance"
+      description: "Teams"
+    - name: "Fitness Centres"
+      description: "Training support"
 
 - slug: dip-social-work
   name: Diploma in Social Work
@@ -458,6 +529,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Community Outreach"
+      description: "Field work"
+    - name: "NGO Programmes"
+      description: "Project support"
+    - name: "Counselling Support"
+      description: "Helps counsellors"
 
 - slug: dip-spanish
   name: Diploma in Spanish
@@ -504,6 +582,15 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Translation"
+      description: "Documents"
+    - name: "Interpretation Support"
+      description: "Spoken help"
+    - name: "Language Tutoring"
+      description: "Teaching"
+    - name: "Tourism and Customer Support"
+      description: "Foreign clients"
 
 - slug: dip-translation
   name: Diploma in Translation
@@ -550,6 +637,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Document Translation"
+      description: "Written work"
+    - name: "Subtitling"
+      description: "Video"
+    - name: "Localisation"
+      description: "Apps and websites"
 
 - slug: dip-yoga
   name: Diploma in Yoga
@@ -595,3 +689,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Yoga Instructor"
+      description: "Classes"
+    - name: "School Yoga"
+      description: "Students"
+    - name: "Wellness Centres"
+      description: "Programmes"

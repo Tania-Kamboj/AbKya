@@ -42,6 +42,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Skin Care"
+      description: "Facials and treatments"
+    - name: "Salon Management"
+      description: "Runs a salon"
+    - name: "Bridal Services"
+      description: "Events"
 
 - slug: dip-fire-safety
   name: Diploma in Fire and Industrial Safety
@@ -85,6 +92,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Fire Safety Support"
+      description: "Industry"
+    - name: "Safety Audit Support"
+      description: "Checks"
+    - name: "Emergency Training"
+      description: "Drills"
 
 - slug: dip-hair-styling
   name: Diploma in Hair Design
@@ -128,6 +142,13 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Salon Stylist"
+      description: "Cuts and styling"
+    - name: "Hair Colouring"
+      description: "Colour work"
+    - name: "Event Styling"
+      description: "Bridal and shoots"
 
 - slug: dip-makeup
   name: Diploma in Makeup Artistry
@@ -171,3 +192,10 @@
   entranceExams: []
   governmentExamsAfter: []
   lateralEntry: []
+  specialisations:
+    - name: "Bridal Makeup"
+      description: "Weddings"
+    - name: "Film and TV Makeup"
+      description: "Sets"
+    - name: "Fashion Makeup"
+      description: "Shoots"

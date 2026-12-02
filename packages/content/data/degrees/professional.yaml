@@ -52,6 +52,17 @@
     - Company law and finance posts
   higherStudies:
     - Can be studied alongside B.Com or another degree
+  specialisations:
+    - name: "Audit"
+      description: "Checks company accounts"
+    - name: "Direct Tax"
+      description: "Income tax"
+    - name: "Indirect Tax"
+      description: "GST and customs"
+    - name: "Forensic Accounting"
+      description: "Investigates fraud"
+    - name: "Management Consulting"
+      description: "Advises businesses"
 
 - slug: cma
   name: Cost and Management Accountancy (CMA)
@@ -104,6 +115,15 @@
     - Company law and finance posts
   higherStudies:
     - Can be studied alongside B.Com or another degree
+  specialisations:
+    - name: "Cost Accounting"
+      description: "Controls costs"
+    - name: "Management Accounting"
+      description: "Reports for managers"
+    - name: "Cost Audit"
+      description: "Checks cost records"
+    - name: "Financial Planning"
+      description: "Budgets"
 
 - slug: cs
   name: Company Secretary (CS)
@@ -156,3 +176,12 @@
     - Company law and finance posts
   higherStudies:
     - Can be studied alongside B.Com or another degree
+  specialisations:
+    - name: "Corporate Compliance"
+      description: "Follows company law"
+    - name: "Corporate Governance"
+      description: "Advises the board"
+    - name: "Securities Law"
+      description: "Stock market rules"
+    - name: "Mergers Support"
+      description: "Company restructuring"

@@ -33,9 +33,9 @@ if (existing.some((i) => i.slug === slug) || (type === "exam" && existsSync(file
 }
 const item =
   type === "degree"
-    ? { ...common, category: rest[0], eligibleStreams: ["pcm"], duration: "", eligibility: "", entranceExams: [], coreSubjects: [""], governmentExamsAfter: [], higherStudies: [] }
+    ? { ...common, category: rest[0], eligibleStreams: ["pcm"], duration: "", eligibility: "", entranceExams: [], coreSubjects: [""], governmentExamsAfter: [], higherStudies: [], specialisations: [] }
     : type === "diploma"
-      ? { ...common, level: rest[0], field: existing[0]?.field ?? "", eligibleStreams: [], duration: "", eligibility: "", admissionRoute: "", entranceExams: [], coreSubjects: [""], governmentExamsAfter: [], lateralEntry: [] }
+      ? { ...common, level: rest[0], field: existing[0]?.field ?? "", eligibleStreams: [], duration: "", eligibility: "", admissionRoute: "", entranceExams: [], coreSubjects: [""], governmentExamsAfter: [], lateralEntry: [], specialisations: [] }
       : { ...common, fullName: "", conductingBody: "", officialWebsite: "https://", scope: "national", levels: ["after-12th"], eligibleStreams: [], frequency: "", usualMonths: "", mode: "", eligibility: "", subjects: [], prepStrategy: [""] };
 
 mkdirSync(dirname(file), { recursive: true });

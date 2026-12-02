@@ -48,6 +48,15 @@
         - Pass D.Pharm from a Pharmacy Council of India approved institute
         - Meet the Class 12 subject and marks rules of the university
       admission: University or state lateral entry admission.
+  specialisations:
+    - name: "Retail Pharmacy"
+      description: "Medical store, with registration"
+    - name: "Hospital Pharmacy"
+      description: "Dispensing"
+    - name: "Medical Representative"
+      description: "Product information for doctors"
+    - name: "Pharma Production Support"
+      description: "Factory work"
 
 - slug: dip-anaesthesia
   name: Diploma in Anaesthesia Technology
@@ -88,6 +97,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Operation Theatre Support"
+      description: "Helps the anaesthetist"
+    - name: "ICU Support"
+      description: "Equipment care"
+    - name: "Emergency Support"
+      description: "Airway equipment"
 
 - slug: dip-anm
   name: Auxiliary Nurse Midwifery (ANM)
@@ -129,6 +145,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Maternal Care"
+      description: "Mothers and newborns"
+    - name: "Immunisation"
+      description: "Vaccine drives"
+    - name: "Village Health Work"
+      description: "Community care"
 
 - slug: dip-blood-bank
   name: Diploma in Blood Transfusion Technology
@@ -169,6 +192,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Blood Collection"
+      description: "Donor handling"
+    - name: "Blood Testing"
+      description: "Grouping and screening"
+    - name: "Component Preparation"
+      description: "Plasma and platelets"
 
 - slug: dip-cardiac
   name: Diploma in ECG and Cardiac Technology
@@ -209,6 +239,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "ECG"
+      description: "Heart tracing"
+    - name: "Cath Lab Support"
+      description: "Procedures"
+    - name: "Stress Testing"
+      description: "Exercise tests"
 
 - slug: dip-dental-hygienist
   name: Diploma in Dental Hygiene
@@ -250,6 +287,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Teeth Cleaning Support"
+      description: "Preventive care"
+    - name: "Dental Health Education"
+      description: "Community camps"
+    - name: "Clinic Assistance"
+      description: "Helps the dentist"
 
 - slug: dip-dental-mechanic
   name: Diploma in Dental Mechanics
@@ -290,6 +334,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Dentures"
+      description: "Artificial teeth"
+    - name: "Crowns and Bridges"
+      description: "Fixed work"
+    - name: "Orthodontic Appliances"
+      description: "Braces parts"
 
 - slug: dip-dialysis
   name: Diploma in Dialysis Technology
@@ -330,6 +381,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Haemodialysis"
+      description: "Runs machines"
+    - name: "Patient Monitoring"
+      description: "During sessions"
+    - name: "Machine Care"
+      description: "Cleaning and safety"
 
 - slug: dip-emt
   name: Diploma in Emergency Medical Technology
@@ -371,6 +429,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Ambulance Care"
+      description: "First aid on the way"
+    - name: "Emergency Room Support"
+      description: "Casualty"
+    - name: "Industrial Medical Support"
+      description: "Factories"
 
 - slug: dip-nutrition
   name: Diploma in Nutrition and Dietetics
@@ -411,6 +476,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Hospital Diet Support"
+      description: "Patient meals"
+    - name: "Community Nutrition"
+      description: "Programmes"
+    - name: "Fitness Centre Support"
+      description: "Basic diet guidance"
 
 - slug: dip-ophthalmic
   name: Diploma in Ophthalmic Technology
@@ -458,6 +530,13 @@
         - Pass the diploma from a recognised institute
         - Class 12 science as required by the university
       admission: University admission, where lateral entry is offered.
+  specialisations:
+    - name: "Vision Testing"
+      description: "Checks eyesight"
+    - name: "Optical Dispensing"
+      description: "Spectacle fitting"
+    - name: "Eye Camp Support"
+      description: "Community screening"
 
 - slug: dip-ot-technician
   name: Diploma in Operation Theatre Technology
@@ -505,6 +584,13 @@
         - Pass the diploma from a recognised institute
         - Class 12 science as required by the university
       admission: University admission, where lateral entry is offered.
+  specialisations:
+    - name: "Theatre Preparation"
+      description: "Instruments ready"
+    - name: "Sterilisation"
+      description: "Infection safety"
+    - name: "Surgical Assistance"
+      description: "Helps the team"
 
 - slug: dip-physiotherapy
   name: Diploma in Physiotherapy Assistance
@@ -545,6 +631,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Therapy Assistance"
+      description: "Helps the physiotherapist"
+    - name: "Sports Rehab Support"
+      description: "Athletes"
+    - name: "Home Care Support"
+      description: "Patients at home"
 
 - slug: dip-radiology
   name: Diploma in Radiology and Imaging Technology
@@ -592,6 +685,13 @@
         - Pass the diploma from a recognised institute
         - Class 12 science as required by the university
       admission: University admission, where lateral entry is offered.
+  specialisations:
+    - name: "X-ray"
+      description: "Takes images"
+    - name: "CT Support"
+      description: "Scan room"
+    - name: "MRI Support"
+      description: "Scan room"
 
 - slug: dip-sanitary-inspector
   name: Diploma in Health and Sanitary Inspection
@@ -632,6 +732,13 @@
   governmentExamsAfter:
     - Government hospital technician recruitment
   lateralEntry: []
+  specialisations:
+    - name: "Public Health Inspection"
+      description: "Cleanliness checks"
+    - name: "Food Hygiene"
+      description: "Eating places"
+    - name: "Waste Management"
+      description: "Civic work"
 
 - aliases:
     - lab technician
@@ -680,6 +787,15 @@
         - Pass DMLT with Class 12 science
         - Only universities that offer lateral entry accept diploma holders
       admission: University admission. Confirm lateral entry is offered before you apply.
+  specialisations:
+    - name: "Pathology Lab"
+      description: "Blood and urine tests"
+    - name: "Microbiology Support"
+      description: "Infection tests"
+    - name: "Biochemistry Support"
+      description: "Routine tests"
+    - name: "Sample Collection"
+      description: "Patient samples"
 
 - aliases:
     - nursing
@@ -732,3 +848,10 @@
         - Registration with a State Nursing Council
         - Work experience where the university asks for it
       admission: State or university entrance test.
+  specialisations:
+    - name: "Public Health Inspection"
+      description: "Cleanliness checks"
+    - name: "Food Hygiene"
+      description: "Eating places"
+    - name: "Waste Management"
+      description: "Civic work"

@@ -45,6 +45,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Audiology"
+      description: "Hearing tests and hearing aids"
+    - name: "Speech Therapy"
+      description: "Speech and language problems"
+    - name: "Cochlear Implant Rehabilitation"
+      description: "Training after implants"
+    - name: "Swallowing Therapy"
+      description: "Helps patients swallow safely"
 
 - slug: bot
   name: Bachelor of Occupational Therapy
@@ -91,6 +100,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Paediatric Occupational Therapy"
+      description: "Children with development delays"
+    - name: "Neuro Rehabilitation"
+      description: "Daily skills after stroke or injury"
+    - name: "Mental Health"
+      description: "Supports daily functioning"
+    - name: "Hand Therapy"
+      description: "Recovery of hand use"
 
 - slug: bpharm
   name: Bachelor of Pharmacy
@@ -140,6 +158,19 @@
   lastVerified: null
   verifiedBy: null
   collegeList: pharmacy
+  specialisations:
+    - name: "Pharmacology"
+      description: "Studies how drugs act"
+    - name: "Pharmaceutics"
+      description: "Designs tablets and other medicine forms"
+    - name: "Clinical Research"
+      description: "Tests new medicines"
+    - name: "Drug Regulatory Affairs"
+      description: "Gets medicines approved"
+    - name: "Hospital and Retail Pharmacy"
+      description: "Dispenses and counsels patients"
+    - name: "Quality Control"
+      description: "Checks medicine safety"
 
 - slug: bpt
   name: Bachelor of Physiotherapy
@@ -182,6 +213,17 @@
   status: draft
   lastVerified: null
   verifiedBy: null
+  specialisations:
+    - name: "Orthopaedic Physiotherapy"
+      description: "Bone and joint recovery"
+    - name: "Neuro Physiotherapy"
+      description: "Stroke and nerve patients"
+    - name: "Sports Physiotherapy"
+      description: "Athlete injuries"
+    - name: "Cardio-respiratory Physiotherapy"
+      description: "Heart and lung recovery"
+    - name: "Paediatric Physiotherapy"
+      description: "Children"
 
 - slug: bsc-anaesthesia
   name: B.Sc in Anaesthesia Technology
@@ -228,6 +270,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Cardiac Anaesthesia Support"
+      description: "Heart surgery teams"
+    - name: "Neuro Anaesthesia Support"
+      description: "Brain surgery teams"
+    - name: "ICU Technology"
+      description: "Ventilators and monitoring"
+    - name: "Pain Clinic Support"
+      description: "Pain management units"
 
 - slug: bsc-cardiac-tech
   name: B.Sc in Cardiac Care Technology
@@ -274,6 +325,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Cath Lab Technology"
+      description: "Assists angiography and stents"
+    - name: "Echocardiography"
+      description: "Heart ultrasound"
+    - name: "Perfusion"
+      description: "Runs the heart-lung machine"
+    - name: "ECG and Stress Testing"
+      description: "Records heart activity"
 
 - slug: bsc-dialysis
   name: B.Sc in Dialysis Technology
@@ -320,6 +380,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Haemodialysis"
+      description: "Runs dialysis machines"
+    - name: "Peritoneal Dialysis"
+      description: "Supports home dialysis"
+    - name: "Transplant Support"
+      description: "Helps kidney transplant teams"
+    - name: "Unit Management"
+      description: "Runs a dialysis centre"
 
 - slug: bsc-emergency-care
   name: B.Sc in Emergency Medical Technology
@@ -366,6 +435,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Ambulance Care"
+      description: "Treatment on the way to hospital"
+    - name: "Trauma Care"
+      description: "Accident victims"
+    - name: "Emergency Room"
+      description: "Casualty teams"
+    - name: "Disaster Response"
+      description: "Relief work"
 
 - slug: bsc-mlt
   name: B.Sc in Medical Laboratory Technology
@@ -412,6 +490,17 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Clinical Biochemistry"
+      description: "Sugar, liver and other tests"
+    - name: "Microbiology"
+      description: "Finds infections"
+    - name: "Haematology"
+      description: "Blood cell tests"
+    - name: "Histopathology"
+      description: "Tissue samples"
+    - name: "Blood Banking"
+      description: "Safe blood supply"
 
 - slug: bsc-nursing
   name: B.Sc in Nursing
@@ -458,6 +547,19 @@
   status: draft
   lastVerified: null
   verifiedBy: null
+  specialisations:
+    - name: "Critical Care Nursing"
+      description: "Works in ICUs"
+    - name: "Paediatric Nursing"
+      description: "Child care"
+    - name: "Midwifery and Obstetric Nursing"
+      description: "Pregnancy and childbirth"
+    - name: "Psychiatric Nursing"
+      description: "Mental health"
+    - name: "Community Health Nursing"
+      description: "Villages and public health"
+    - name: "Nursing Education"
+      description: "Teaches future nurses"
 
 - slug: bsc-nutrition
   name: B.Sc in Nutrition and Dietetics
@@ -504,6 +606,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Clinical Dietetics"
+      description: "Diet plans for patients"
+    - name: "Sports Nutrition"
+      description: "Food for athletes"
+    - name: "Public Health Nutrition"
+      description: "Community programmes"
+    - name: "Food Industry"
+      description: "Product and label work"
 
 - slug: bsc-optometry
   name: Bachelor of Optometry
@@ -550,6 +661,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Contact Lens Practice"
+      description: "Fits lenses"
+    - name: "Low Vision Care"
+      description: "Helps people with weak sight"
+    - name: "Paediatric Optometry"
+      description: "Eye care for children"
+    - name: "Optical Business"
+      description: "Runs an optical store"
 
 - slug: bsc-ott
   name: B.Sc in Operation Theatre Technology
@@ -596,6 +716,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "General Surgery Theatre"
+      description: "Prepares instruments"
+    - name: "Cardiac Theatre"
+      description: "Heart surgery support"
+    - name: "Orthopaedic Theatre"
+      description: "Bone surgery support"
+    - name: "Sterile Supply"
+      description: "Instrument cleaning and safety"
 
 - slug: bsc-physician-assistant
   name: B.Sc Physician Assistant
@@ -642,6 +771,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Emergency Medicine"
+      description: "Assists doctors in casualty"
+    - name: "Surgery Assistance"
+      description: "Before, during and after operations"
+    - name: "Critical Care"
+      description: "ICU support"
+    - name: "Primary Care"
+      description: "Clinics and health centres"
 
 - slug: bsc-radiology
   name: B.Sc in Radiology and Imaging Technology
@@ -687,6 +825,17 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "CT Scan"
+      description: "Operates CT machines"
+    - name: "MRI"
+      description: "Operates MRI machines"
+    - name: "X-ray and Mammography"
+      description: "Basic and breast imaging"
+    - name: "Ultrasound Support"
+      description: "Assists scan units"
+    - name: "Radiotherapy"
+      description: "Cancer radiation treatment"
 
 - slug: bsc-respiratory
   name: B.Sc in Respiratory Therapy
@@ -733,6 +882,15 @@
   higherStudies:
     - Master's in the same field
     - Hospital administration
+  specialisations:
+    - name: "Ventilator Care"
+      description: "Breathing support in ICUs"
+    - name: "Lung Function Testing"
+      description: "Breathing tests"
+    - name: "Sleep Studies"
+      description: "Sleep breathing problems"
+    - name: "Newborn Respiratory Care"
+      description: "Premature babies"
 
 - slug: post-basic-bsc-nursing
   name: Post Basic B.Sc in Nursing
@@ -776,3 +934,16 @@
   higherStudies:
     - M.Sc Nursing
   entryAfter: diploma
+  specialisations:
+    - name: "Critical Care Nursing"
+      description: "Works in ICUs"
+    - name: "Paediatric Nursing"
+      description: "Child care"
+    - name: "Midwifery and Obstetric Nursing"
+      description: "Pregnancy and childbirth"
+    - name: "Psychiatric Nursing"
+      description: "Mental health"
+    - name: "Community Health Nursing"
+      description: "Villages and public health"
+    - name: "Nursing Education"
+      description: "Teaches future nurses"

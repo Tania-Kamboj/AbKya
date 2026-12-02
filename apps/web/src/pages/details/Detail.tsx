@@ -133,6 +133,13 @@ export function Detail({ type }: { type: ItemType }) {
           </>
         )}
 
+        {(degree || diploma) && (degree ?? diploma)!.specialisations.length > 0 && (
+          <Section title="Specialisations you can move into">
+            <p className="mb-4 text-muted">Different directions this course can take you. Many need further study, training or experience.</p>
+            <ul className="grid gap-3 sm:grid-cols-2">{(degree ?? diploma)!.specialisations.map((s) => <li key={s.name} className="rounded-2xl bg-surface-2 p-4"><h3 className="!text-lg">{s.name}</h3><p className="text-muted">{s.description}</p></li>)}</ul>
+          </Section>
+        )}
+
         <RouteMap steps={routeSteps(type, item, cards)} />
 
         {item.careers.length > 0 && (

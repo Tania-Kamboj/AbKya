@@ -48,6 +48,15 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Advertising Art"
+      description: "Campaign visuals"
+    - name: "Illustration"
+      description: "Books and media"
+    - name: "Typography"
+      description: "Letter design"
+    - name: "Animation"
+      description: "Moving art"
 
 - slug: bfa-painting
   name: Bachelor of Fine Arts in Painting
@@ -96,6 +105,17 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Fine Artist"
+      description: "Own artwork"
+    - name: "Mural Art"
+      description: "Wall paintings"
+    - name: "Illustration"
+      description: "Books and media"
+    - name: "Art Teaching"
+      description: "Schools and studios"
+    - name: "Art Restoration"
+      description: "Repairs paintings, after training"
 
 - slug: bfa-printmaking
   name: Bachelor of Fine Arts in Printmaking
@@ -144,6 +164,15 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Studio Printmaking"
+      description: "Own editions"
+    - name: "Textile Printing"
+      description: "Fabric designs"
+    - name: "Illustration"
+      description: "Publishing"
+    - name: "Art Teaching"
+      description: "Studios and schools"
 
 - slug: bfa-sculpture
   name: Bachelor of Fine Arts in Sculpture
@@ -192,6 +221,15 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Public Art"
+      description: "Large installations"
+    - name: "Set and Model Making"
+      description: "Films and events"
+    - name: "Product Modelling"
+      description: "Prototypes"
+    - name: "Art Teaching"
+      description: "Schools"
 
 - slug: bpa-dance
   name: Bachelor of Performing Arts in Dance
@@ -240,6 +278,15 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Performer"
+      description: "Stage shows"
+    - name: "Choreography"
+      description: "Creates dances"
+    - name: "Dance Teaching"
+      description: "Schools and academies"
+    - name: "Dance Therapy"
+      description: "Wellbeing, after training"
 
 - slug: bpa-music-instrumental
   name: Bachelor of Performing Arts in Instrumental Music
@@ -288,6 +335,17 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Performer"
+      description: "Concerts and shows"
+    - name: "Composer"
+      description: "Creates music"
+    - name: "Music Teacher"
+      description: "Schools and classes"
+    - name: "Studio Work"
+      description: "Session recording"
+    - name: "Music Production"
+      description: "Records and mixes"
 
 - slug: bpa-music-vocal
   name: Bachelor of Performing Arts in Vocal Music
@@ -336,6 +394,17 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Performer"
+      description: "Concerts and shows"
+    - name: "Composer"
+      description: "Creates music"
+    - name: "Music Teacher"
+      description: "Schools and classes"
+    - name: "Studio Work"
+      description: "Session recording"
+    - name: "Music Production"
+      description: "Records and mixes"
 
 - slug: bpa-theatre
   name: Bachelor of Performing Arts in Theatre
@@ -384,3 +453,14 @@
   higherStudies:
     - Master's in the same art
     - B.Ed
+  specialisations:
+    - name: "Acting"
+      description: "Stage and screen"
+    - name: "Direction"
+      description: "Leads productions"
+    - name: "Script Writing"
+      description: "Plays and shows"
+    - name: "Stagecraft"
+      description: "Lights, sets and sound"
+    - name: "Drama Teaching"
+      description: "Schools"
